@@ -1,0 +1,223 @@
+{
+ "note": "post hoc recomputation of the design-time (17-model) per-rule admission decomposition; first-branch attribution under a fixed order; schema-coded triples only",
+ "n_docs": 100,
+ "n_gold": 3655,
+ "models": [
+  "Falcon3-1B",
+  "Qwen2.5-0.5B",
+  "Qwen2.5-1.5B",
+  "Qwen2.5-7B",
+  "GLM-4-9B",
+  "Gemma3-4b",
+  "Phi-4-mini",
+  "Falcon3-7B",
+  "Llama-3.2-1B",
+  "Llama-3.1-8B",
+  "deepseek-coder",
+  "Qwen2.5-3B",
+  "Qwen3-8B",
+  "Falcon3-3B",
+  "Gemma3-1b",
+  "Llama-3.2-3B",
+  "Mistral-Nemo"
+ ],
+ "base_F1_17": 0.255097,
+ "admission_threshold_half_F1": 0.127549,
+ "variants": {
+  "registered": {
+   "F1": 0.276626,
+   "closure_minus_cafe_ci": [
+    0.011226,
+    0.03247
+   ],
+   "branches": {
+    "R1_p131x2": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083,
+     "passes_half_F1": true
+    },
+    "R2a_p1376": {
+     "added": 9,
+     "correct": 7,
+     "precision": 0.7778,
+     "passes_half_F1": true
+    },
+    "R2b_p36": {
+     "added": 15,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    },
+    "R3_p22": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714,
+     "passes_half_F1": true
+    },
+    "R4_p25": {
+     "added": 2,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    }
+   },
+   "total_added": 188,
+   "total_correct": 92,
+   "rule_groups": {
+    "R1": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083,
+     "passes_half_F1": true
+    },
+    "R2 (capital rule, both arms)": {
+     "added": 24,
+     "correct": 7,
+     "precision": 0.2917,
+     "passes_half_F1": true
+    },
+    "R3": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714,
+     "passes_half_F1": true
+    },
+    "R4": {
+     "added": 2,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    }
+   }
+  },
+  "drop_p36": {
+   "F1": 0.277284,
+   "closure_minus_cafe_ci": [
+    0.011781,
+    0.03312
+   ],
+   "branches": {
+    "R1_p131x2": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083,
+     "passes_half_F1": true
+    },
+    "R2a_p1376": {
+     "added": 9,
+     "correct": 7,
+     "precision": 0.7778,
+     "passes_half_F1": true
+    },
+    "R3_p22": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714,
+     "passes_half_F1": true
+    },
+    "R4_p25": {
+     "added": 2,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    }
+   },
+   "total_added": 173,
+   "total_correct": 92,
+   "rule_groups": {
+    "R1": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083,
+     "passes_half_F1": true
+    },
+    "R2 (capital rule, both arms)": {
+     "added": 9,
+     "correct": 7,
+     "precision": 0.7778,
+     "passes_half_F1": true
+    },
+    "R3": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714,
+     "passes_half_F1": true
+    },
+    "R4": {
+     "added": 2,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    }
+   }
+  },
+  "fix_p36": {
+   "F1": 0.278974,
+   "closure_minus_cafe_ci": [
+    0.0135,
+    0.034807
+   ],
+   "branches": {
+    "R1_p131x2": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083,
+     "passes_half_F1": true
+    },
+    "R2a_p1376": {
+     "added": 9,
+     "correct": 7,
+     "precision": 0.7778,
+     "passes_half_F1": true
+    },
+    "R2b_p36": {
+     "added": 12,
+     "correct": 7,
+     "precision": 0.5833,
+     "passes_half_F1": true
+    },
+    "R3_p22": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714,
+     "passes_half_F1": true
+    },
+    "R4_p25": {
+     "added": 2,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    }
+   },
+   "total_added": 185,
+   "total_correct": 99,
+   "rule_groups": {
+    "R1": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083,
+     "passes_half_F1": true
+    },
+    "R2 (capital rule, both arms)": {
+     "added": 21,
+     "correct": 14,
+     "precision": 0.6667,
+     "passes_half_F1": true
+    },
+    "R3": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714,
+     "passes_half_F1": true
+    },
+    "R4": {
+     "added": 2,
+     "correct": 0,
+     "precision": 0.0,
+     "passes_half_F1": false
+    }
+   }
+  }
+ }
+}

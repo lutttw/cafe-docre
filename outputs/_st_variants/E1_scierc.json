@@ -1,0 +1,35 @@
+{
+ "schema": "SciERC",
+ "n_docs": 100,
+ "frozen": {
+  "P": 0.1665,
+  "R": 0.2836,
+  "F1": 0.2098
+ },
+ "E1": {
+  "P": 0.1704,
+  "R": 0.2909,
+  "F1": 0.2149
+ },
+ "E1_minus_frozen_F1_ci": [
+  0.0002,
+  0.0102
+ ],
+ "kept": {
+  "frozen": 1634,
+  "E1": 1637
+ },
+ "correct": {
+  "frozen": 272,
+  "E1": 279
+ },
+ "live_views_distribution": {
+  "20": 24,
+  "19": 22,
+  "21": 21,
+  "18": 19,
+  "22": 5,
+  "17": 5
+ },
+ "support_from": "SciERC dev-50 extractor scores (label-free)"
+}

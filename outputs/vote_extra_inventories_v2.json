@@ -1,0 +1,131 @@
+{
+ "note": "post hoc, exploratory; document-level paired percentile bootstrap, 2,000 resamples, seed 0",
+ "selection_note": "best single view = the maximum over the 24 views on the test documents (post hoc selection, which favours the single-view side); n_single_views_above_vote counts every view and is free of that selection",
+ "scierc_registered": {
+  "n_docs": 100,
+  "n_gold": 959,
+  "single_view_F1": [
+   0.012174,
+   0.002047,
+   0.0,
+   0.028021,
+   0.006785,
+   0.020833,
+   0.096639,
+   0.065952,
+   0.070015,
+   0.138229,
+   0.087655,
+   0.142248,
+   0.074528,
+   0.078722,
+   0.115082,
+   0.028076,
+   0.018735,
+   0.118502,
+   0.139945,
+   0.145272,
+   0.215054,
+   0.102362,
+   0.091511,
+   0.111039
+  ],
+  "best_single_view": 0.215054,
+  "vote>=2": {
+   "F1": 0.172216,
+   "vote_minus_best_single_ci": [
+    -0.076273,
+    -0.011641
+   ],
+   "vote_minus_best_single_point": -0.042837,
+   "n_single_views_above": 1,
+   "n_docs_with_predictions": 100
+  },
+  "vote>=3": {
+   "F1": 0.212641,
+   "vote_minus_best_single_ci": [
+    -0.037372,
+    0.02884
+   ],
+   "vote_minus_best_single_point": -0.002413,
+   "n_single_views_above": 1,
+   "n_docs_with_predictions": 100
+  },
+  "verdict": "not separable at 95%"
+ },
+ "scierc_strict_gate_only": {
+  "best_single_view": 0.199344,
+  "vote>=2": {
+   "F1": 0.165817,
+   "vote_minus_best_single_ci": [
+    -0.06592,
+    -0.003102
+   ],
+   "vote_minus_best_single_point": -0.033527,
+   "n_single_views_above": 1,
+   "n_docs_with_predictions": 100
+  },
+  "vote>=3": {
+   "F1": 0.194332,
+   "vote_minus_best_single_ci": [
+    -0.040288,
+    0.027572
+   ],
+   "vote_minus_best_single_point": -0.005012,
+   "n_single_views_above": 1,
+   "n_docs_with_predictions": 100
+  }
+ },
+ "biored": {
+  "n_docs": 100,
+  "n_gold": 1163,
+  "single_view_F1": [
+   0.011085,
+   0.0,
+   0.001663,
+   0.04486,
+   0.006159,
+   0.0032,
+   0.064151,
+   0.030443,
+   0.029132,
+   0.125324,
+   0.079902,
+   0.095238,
+   0.115406,
+   0.094398,
+   0.085193,
+   0.112026,
+   0.096898,
+   0.069495,
+   0.128744,
+   0.110196,
+   0.082625,
+   0.12367,
+   0.085352,
+   0.0208
+  ],
+  "best_single_view": 0.128744,
+  "vote>=2": {
+   "F1": 0.153494,
+   "vote_minus_best_single_ci": [
+    -0.014824,
+    0.064438
+   ],
+   "vote_minus_best_single_point": 0.024749,
+   "n_single_views_above": 0,
+   "n_docs_with_predictions": 100
+  },
+  "vote>=3": {
+   "F1": 0.162209,
+   "vote_minus_best_single_ci": [
+    -0.011499,
+    0.075192
+   ],
+   "vote_minus_best_single_point": 0.033464,
+   "n_single_views_above": 0,
+   "n_docs_with_predictions": 100
+  },
+  "verdict": "not separable at 95%"
+ }
+}

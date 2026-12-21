@@ -1,0 +1,33 @@
+{
+ "name": "_selftest_identity",
+ "verdict": "REJECT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.1968,
+   "delta": 0.0,
+   "paired_ci_variant_minus_frozen": [
+    0.0,
+    0.0
+   ],
+   "variant_P": 0.2882,
+   "variant_R": 0.1494,
+   "kept": 1804,
+   "correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2043,
+   "delta": 0.0,
+   "paired_ci_variant_minus_frozen": [
+    0.0,
+    0.0
+   ],
+   "variant_P": 0.3106,
+   "variant_R": 0.1522,
+   "kept": 2405,
+   "correct": 747
+  }
+ },
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000 resamples)"
+}

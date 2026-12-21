@@ -54,7 +54,19 @@ FACTS["t1swap"] = T1SW
 K1DEP = json.load(open(P2 / "paper" / "fact_extra" / "deploy100_comparator.json", encoding="utf-8"))
 K1REC = json.load(open(P2 / "paper" / "fact_extra" / "recall_operating_points.json", encoding="utf-8"))
 K1COST = json.load(open(P2 / "paper" / "fact_extra" / "cost_arithmetic_inputs.json", encoding="utf-8"))
+K1LK = json.load(open(P2 / "paper" / "fact_extra" / "pred100_link_bookkeeping.json", encoding="utf-8"))
 FACTS["k1dep"], FACTS["k1rec"], FACTS["k1cost"] = K1DEP, K1REC, K1COST
+# ---- ScientistTwo 产出入稿（E1 规则族扩展 / I6 天花板 / 宽工作点区间）----
+STV = P2 / "paper" / "fact_extra" / "_st_variants"
+for _k, _f in (("stE1", "E1_I3_plus_labelfree_typegate.json"), ("stI3", "I3_liveness_normalised.json"),
+                ("stC1", "I6_C1_labelfree_support.json"), ("stI6", "I6_type_feasibility_gate.json"),
+                ("stSC", "E1_scierc.json"), ("stVS", "E1_minus_I3.json"), ("stWIDE", "wide_point_ci.json")):
+    FACTS[_k] = json.load(open(STV / _f, encoding="utf-8"))
+# ---- KBS 第二轮评审修订（K2）入稿工件 ----
+for _k, _f in (("k2fce", "frontier_cis_extra.json"), ("k2vote", "vote_extra_inventories_v2.json"), ("k2ds", "ds_model_level.json"),
+               ("k2cb17", "closure_branches_dev17.json"), ("k2bioc", "biored_components.json"), ("k2lk", "pred100_link_bookkeeping.json"),
+               ("k2tv", "k2_text_values.json")):
+    FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 FACTS["t1swapdev"] = json.load(open(P2 / "paper" / "fact_extra" / "pool_swap_dev_preview.json", encoding="utf-8"))
 _amc = open(P2 / "docs" / "validation_prereg_amendment_C_20261205.md", encoding="utf-8").read()
 FACTS["t1invalid"] = {"views_h": float(re.search(r"24 个视图文件 ([\d.]+) 小时", _amc).group(1)),
@@ -349,7 +361,7 @@ N_DOCS = FACTS["holdout_power"]["n_docs"]
 E += [
     ("abstract headline", f"{q(H[V1]['F1'])} against {q(H[B1]['F1'])} for the extractor alone "
                           f"(100 documents; 95\\% interval [{q(CI[V1]['diff_vs_B1_ci'][0])}, {q(CI[V1]['diff_vs_B1_ci'][1])}])"),
-    ("abstract deployment", f"micro F1 falls to {q(DEPS[V1]['F1'])} on 100 documents"),
+    ("abstract deployment", f"micro F1 falls to {q(DEPS[V1]['F1'])}, the full system no longer separates"),
     ("abstract biored promise", "clears its preregistered gate on SciERC (0.210 against 0.139)"),
     ("abstract closes gate", "where consensus-only voting matches it; post hoc it beats the extractor on BioRED (0.078 against 0.030)"),
     ("results primary", f"CAFE reaches {q(H[V1]['F1'])} document-wise micro F1 against {q(H[B1]['F1'])}"),
@@ -387,7 +399,7 @@ E += [
               and cmp(B0, B1)["n_for_observed"] > N_DOCS and cmp(V1, B4)["n_for_observed"] > N_DOCS) else "VIOLATION"),
     ("discussion mirror gold", f"{p0(MD['gold_bidirectional_rate'])}\\% have their mirror in the gold as well, and for {MD['entries_at_1.00']} of the {MD['mirror_table_entries']} table entries the rate is 1.00"),
     ("discussion mirror exceptions", f"\\emph{{located in}}/\\emph{{contains}} at {q(MD['entries_below_1.00']['P131/P150'], 2)}, the father--mother--child family at {q(MD['entries_below_1.00']['P22/P25-P40'], 2)} and \\emph{{part of}}/\\emph{{has part}} at {q(MD['entries_below_1.00']['P361/P527'], 2)}"),
-    ("discussion mirror models", f"over the {MD['models_with_output']} models with non-empty output on Re-DocRED, {q(MD['model_bidirectional_rate_min'], 0)}--{q(100 * MD['model_bidirectional_rate_max'], 1)}\\% of their predicted triples"),
+    ("discussion mirror models", f"over the {MD['models_with_output']} models that predict triples on mirrored relations, {q(MD['model_bidirectional_rate_min'], 0)}--{q(100 * MD['model_bidirectional_rate_max'], 1)}\\% of those predicted triples"),
     ("discussion mirror gain", f"for {MD['mirror_gain']['positive']} of {MD['mirror_gain']['n']} models (relative gain {q(MD['mirror_gain']['min_pct'], 1)}\\% to {q(MD['mirror_gain']['max_pct'], 1)}\\%)"),
     ("discussion mirror filter", f"(${q(MD['filter_loss']['max_pct'], 0)}$\\% to ${q(MD['filter_loss']['min_pct'], 0)}$\\%)"),
     ("method closure dev", f"the four rules add {CL['passes1']['added']} triples, {CL['passes1']['gold']} of them correct, and raise F1 from {q(FACTS['dev_ref']['v1'])} to {q(FACTS['dev_ref']['v1.1'])}"),
@@ -726,7 +738,7 @@ E += [
     # §6 五族 + 模型台账（#14）
     ("s6 families defined", "constrained generations merged into one set, schema-closed"),
     ("s6 unconstrained family", "free generation with no inventory given"),
-    ("s6 pools chain", "the development pool is 17 models; 15 of them produce non-empty constrained output"),
+    ("s6 pools chain", "the development pool is 17 models, all with constrained output on Re-DocRED"),
     ("s6 vote protocol fixed", "The vote protocol is fixed per inventory"),
     ("s6 kappa mode footnote", "The frozen $\\kappa$ (6) is the mode (12 of 25) of the cross-fitting choices, not the "
      "development optimum ($\\kappa = 3$ scores $+0.005$)"
@@ -748,7 +760,7 @@ E += [
     ("s8 deployment seconds", "rule layer (selection, mirror, closure) applies in seconds per document"),
     ("s8 offline batch", "an offline batch process, not a low-latency service"),
     ("s8 privacy", "All models run locally; documents never leave the deployment machine"),
-    ("s8 smoke reuse", "doubles as a production acceptance check"),
+    ("s8 smoke reuse", "doubles as an acceptance check against unintended regressions"),
     ("s8 dev pool cost", f"The 17-model development pool cost {round(_devpool / 3600)} GPU hours and the SciERC "
      f"test-set views {round(_scierccost / 3600)} GPU hours, metered the same way"
      if round(_devpool / 3600) == 119 and round(_scierccost / 3600) == 16 else
@@ -761,7 +773,8 @@ E += [
     ("s3 top tie rule", "if several relations share the pair's maximum score, all of them satisfy"),
     ("s3 top zero pair", "a pair on which the extractor scored nothing has no"),
     ("s3 kappa0 42pct", "is 42\\%"),
-    ("s3 fallback never fired", "that mode never fired in any evaluated set"),
+    ("s3 fallback never fired", "That case never arose in any evaluated set"),   # I4 #12: 实现无空集回退分支，稿已对齐
+    ("s3 fallback returns empty", "when the extractor emits nothing the rule returns the empty set"),
     ("s3 worked example scierc", "The SciERC transfer is the worked example of this checklist executed end to end"),
     ("s3 closure alg pointer", "the registered closure extension is given in Appendix~J"),
     ("s3 closure once semantics", "consequents added during the pass do not seed further inference"),
@@ -777,7 +790,7 @@ E += [
     ("s2 umbrella structures", "with three different noise structures"),
     ("s2 atlop canonical", "are the canonical ATLOP"),
     ("s2 doczsre eacl", "(EACL 2026)"),
-    ("s2 doczsre protocol", "sampled unseen relations, a ranking protocol and macro-averaged scores"),
+    ("s2 doczsre protocol", "samples sets of unseen relations, selects the best-scoring label per entity pair and reports macro-averaged scores"),
     ("s2 kg positioning", "Knowledge-graph construction pipelines pair such extraction with schema knowledge at scale"),
     # 附录（#8/#36/#27）
     ("app baselines b3 em", "EM posterior (60 iterations, stop when the posterior moves less than"),
@@ -786,14 +799,16 @@ E += [
     ("app frontier caption", "The four thresholds are those named in the text"),
     ("app frontier tau rows", chr(10).join(
         f"{t} & {q(FRONT['dev']['curve_extractor_only'][int(round(float(t) * 20)) - 1])} & {q(FRONT['dev']['curve_top1_mirror'][int(round(float(t) * 20)) - 1])} & "
+        f"$[{q(FACTS['k2fce']['dev']['by_tau'][f'tau={t}']['v1_minus_variant_ci'][0], 4, True)}, {q(FACTS['k2fce']['dev']['by_tau'][f'tau={t}']['v1_minus_variant_ci'][1], 4, True)}]$ & "
         f"{q(FRONT['rdhold2']['curve_extractor_only'][int(round(float(t) * 20)) - 1])} & {q(FRONT['rdhold2']['curve_top1_mirror'][int(round(float(t) * 20)) - 1])} & "
         f"$[{q(FCM['rdhold2'][f'tau={float(t)}']['v1_minus_mirror_ci'][0], 3, True)}, {q(FCM['rdhold2'][f'tau={float(t)}']['v1_minus_mirror_ci'][1], 3, True)}]$ & "
         f"{q(FRONT['rdhold3']['curve_extractor_only'][int(round(float(t) * 20)) - 1])} & {q(FRONT['rdhold3']['curve_top1_mirror'][int(round(float(t) * 20)) - 1])} & "
         f"$[{q(FCM['rdhold3'][f'tau={float(t)}']['v1_minus_mirror_ci'][0], 3, True)}, {q(FCM['rdhold3'][f'tau={float(t)}']['v1_minus_mirror_ci'][1], 3, True)}]$ & "
-        f"{q(FRONT['scierc2']['curve_extractor_only'][int(round(float(t) * 20)) - 1])} & {q(FRONT['scierc2']['curve_top1_mirror'][int(round(float(t) * 20)) - 1])} \\\\"
+        f"{q(FRONT['scierc2']['curve_extractor_only'][int(round(float(t) * 20)) - 1])} & {q(FRONT['scierc2']['curve_top1_mirror'][int(round(float(t) * 20)) - 1])} & "
+        f"$[{q(FACTS['k2fce']['scierc']['by_tau'][f'tau={t}']['v1_minus_variant_ci'][0], 3, True)}, {q(FACTS['k2fce']['scierc']['by_tau'][f'tau={t}']['v1_minus_variant_ci'][1], 3, True)}]$ \\\\"
         for t in ("0.25", "0.30", "0.35", "0.40"))),
-    ("app frontier cafe row", f"CAFE & {q(FRONT['dev']['cafe_reference'])} & & {q(H[V1]['F1'])} & & & "
-     f"{q(H3[V1]['F1'])} & & & {q(SCI[SCIEF]['F1'])} & \\"),
+    ("app frontier cafe row", f"CAFE & {q(FRONT['dev']['cafe_reference'])} & & & {q(H[V1]['F1'])} & & & "
+     f"{q(H3[V1]['F1'])} & & & {q(SCI[SCIEF]['F1'])} & & \\"),
     # 修正案表/台账静态行
     ("s4 amend row F", "preregisters batch 3; executes SciERC and B5; adds a seven-model SciERC sensitivity arm"),
     ("s4 amend row B", "removes inverse completion from the primary system"),
@@ -814,7 +829,7 @@ E += [("triage table rows", chr(10).join(
     ("dep mentions", f"{DEPL['pred_entities']:,} predicted mentions"),
     ("dep linked", f"of which {DEPL['linkable_pred_entities']} ({q(DEPL['linked_share'] * 100, 1)}\\%) link to a gold entity"),
     ("dep coverage", f"covering {q(_cov100 * 100, 1)}\\% of the gold entities"),
-    ("dep drops", f"drops {DEPL['triple_drops']['frozen rule (+mirror)']} of {DEPL['triples_before_mapping']['frozen rule (+mirror)']:,} kept triples"),
+    ("dep drops", f"mapping to the gold namespace drops {K1LK['systems']['frozen rule (+mirror)']['dropped_unlinkable']} of the {K1LK['systems']['frozen rule (+mirror)']['before_mapping']:,} kept triples and merges {K1LK['systems']['frozen rule (+mirror)']['merged_as_duplicates']} that resolve to the same gold entities"),
     ("dep F1", f"a micro F1 of {q(DEPS[V1]['F1'])} against {q(H[V1]['F1'])}"),
     ("dep loss", f"loss of about ${q(H[V1]['F1'] / DEPS[V1]['F1'], 1)}\\times$,"),
     ("dep recall", f"({q(H[V1]['R'])}$\\to${q(DEPS[V1]['R'])}"),
@@ -916,12 +931,11 @@ E += [
      and abs(_pooled["ci"][0] - 0.0295) < 0.0001 and abs(_pooled["ci"][1] - 0.0516) < 0.0001 else "VIOLATION"),
     ("T1 EB3 holm", "retain Holm-adjusted $p \\le 0.004$"),
     ("T1 EB3 holm values", "OK" if _pholm <= 0.0044 and len(T1PLD["holm_batch3"]) == 8 else "VIOLATION"),
-    ("T1 EA6 calibration", "on BioRED the best single view (0.129) falls below the three-vote output (0.162), "
-     "while on SciERC the best single view (0.199) already tops every vote (0.194)"),
-    ("T1 EA6 values", "OK" if T1VOTE["biored"]["best_single_view"]["F1"] == 0.1287
+    ("T1 EA6 values", "OK" if (T1VOTE["biored"]["best_single_view"]["F1"] == 0.1287
      and T1VOTE["biored"]["vote_rules"]["vote>=3"]["F1"] == 0.1622
-     and T1VOTE["scierc2"]["best_single_view"]["F1"] == 0.1993
-     and T1VOTE["scierc2"]["vote_rules"]["vote>=3"]["F1"] == 0.1943 else "VIOLATION"),
+     and abs(FACTS["k2vote"]["scierc_registered"]["best_single_view"] - 0.2151) < 1e-4
+     and abs(FACTS["k2vote"]["scierc_registered"]["vote>=3"]["F1"] - 0.2126) < 1e-4
+     and abs(FACTS["k2vote"]["scierc_strict_gate_only"]["vote>=3"]["F1"] - T1VOTE["scierc2"]["vote_rules"]["vote>=3"]["F1"]) < 1e-4) else "VIOLATION"),
     ("T1 curve shift", "shifts the curve by at most 0.002 at every $k$"),
     ("T1 curve shift bound", "OK" if _cshift <= 0.0024 and _cshift > 0 else "VIOLATION"),
     ("T1 cost gate sentence", "The preregistration also registered a cost gate; it is not a statistical gate, was judged not met under amendment~C"),
@@ -936,7 +950,7 @@ E += [
     ("K1 R5 deploy cafe", f"the frozen rule keeps {K1DEP['systems']['frozen rule (+mirror)']['kept']} at {q(K1DEP['systems']['frozen rule (+mirror)']['P'])} ({q(K1DEP['systems']['frozen rule (+mirror)']['readings_per_correct'], 1)})"),
     ("K1 R5 trade count", f"trading {K1DEP['systems']['GLiDRE@0.3 (B1)']['correct'] - K1DEP['systems']['frozen rule (+mirror)']['correct']} correct triples for about half the reading"),
     ("K1 R5 s6 ratio", f"readings per correct triple against {q(K1DEP['systems']['GLiDRE@0.3 (B1)']['readings_per_correct'], 1)} for the plain extractor"),
-    ("K1 R5 savings pct", f"roughly half the reading at {round(100 * (1 - K1DEP['reading_cost_ratio_cafe_over_bare']))}\\% fewer correct triples"),
+    # ("K1 R5 savings pct") 2026-12-22 删除：原检查拿阅读节省率核对"正确三元组减少比例"，量的对象错了；由下面的 K2 W07 取代
     # ---- KBS R1：R6 recall 工作点（从 recall_operating_points.json 重建）----
     ("K1 R6 wide recall", f"it reaches a recall of {q(K1REC['sets']['rdhold2']['wide (a=0.30, kappa=3)']['R'])} and {q(K1REC['sets']['rdhold3']['wide (a=0.30, kappa=3)']['R'])} against the extractor's {q(K1REC['sets']['rdhold2']['GLiDRE@0.3 (extractor alone)']['R'])} and {q(K1REC['sets']['rdhold3']['GLiDRE@0.3 (extractor alone)']['R'])}"),
     ("K1 R6 wide precision", f"at a precision of {q(K1REC['sets']['rdhold2']['wide (a=0.30, kappa=3)']['P'])} and {q(K1REC['sets']['rdhold3']['wide (a=0.30, kappa=3)']['P'])} against {q(K1REC['sets']['rdhold2']['GLiDRE@0.3 (extractor alone)']['P'])} and {q(K1REC['sets']['rdhold3']['GLiDRE@0.3 (extractor alone)']['P'])}"),
@@ -947,6 +961,21 @@ E += [
     ("K1 R7 readings", f"a reviewer still reads {q(K1COST['points']['CAFE default (gold entities)']['readings_per_correct'], 1)} candidates per correct triple"),
     ("K1 R7 gold per doc", f"for about {q(K1COST['gold_per_doc'], 1)} gold triples"),
     ("K1 R7 annot range", f"{q(K1COST['annotation_cost_per_triple_at_T_doc']['30'], 2)} to {q(K1COST['annotation_cost_per_triple_at_T_doc']['180'], 2)} minutes per triple"),
+    ("ST E1 headline", f"together they reach {q(FACTS['stE1']['batches']['rdhold2']['variant_F1'])} and {q(FACTS['stE1']['batches']['rdhold3']['variant_F1'])} (paired differences"),
+    ("ST E1 gates", "OK" if all(FACTS["stE1"]["batches"][b]["paired_ci_variant_minus_frozen"][0] > 0 for b in ("rdhold2", "rdhold3")) else "VIOLATION"),
+    ("ST I3 headline", f"gives micro F1 {q(FACTS['stI3']['batches']['rdhold2']['variant_F1'])} and {q(FACTS['stI3']['batches']['rdhold3']['variant_F1'])} against the frozen"),
+    ("ST C1 labelfree", f"on the development documents (no annotation read) gives {q(FACTS['stC1']['batches']['rdhold2']['variant_F1'])} and {q(FACTS['stC1']['batches']['rdhold3']['variant_F1'])}"),
+    ("ST I6 counterexample", f"would give {q(FACTS['stI6']['batches']['rdhold2']['variant_F1'])} and {q(FACTS['stI6']['batches']['rdhold3']['variant_F1'])}, but that support set covers 97"),
+    ("ST I6 leakage proven", "OK" if (FACTS["stI6"]["batches"]["rdhold2"]["delta"] - FACTS["stC1"]["batches"]["rdhold2"]["delta"]) > 0.015
+     and (FACTS["stI6"]["batches"]["rdhold3"]["delta"] - FACTS["stC1"]["batches"]["rdhold3"]["delta"]) > 0.015 else "VIOLATION"),
+    ("ST E1 > I3 both batches", "OK" if all(FACTS["stVS"][b]["E1_minus_I3_ci"][0] > 0 for b in ("rdhold2", "rdhold3")) else "VIOLATION"),
+    ("ST SciERC not separable", f"({q(FACTS['stSC']['E1']['F1'])} against {q(FACTS['stSC']['frozen']['F1'])}"),
+    ("ST SciERC CI contains near-zero lower bound", "OK" if 0 <= FACTS["stSC"]["E1_minus_frozen_F1_ci"][0] < 0.001 else "VIOLATION"),
+    ("ST live views range", f"ranges from {min(FACTS['stVS'][b]['live_views_min'] for b in ('rdhold2', 'rdhold3'))} to {max(FACTS['stVS'][b]['live_views_max'] for b in ('rdhold2', 'rdhold3'))} (mean"),
+    ("ST I2 wide interval", f"Its F1 advantage over the frozen point is not separable at this resolution (paired differences $[{q(FACTS['stWIDE']['batches']['rdhold2']['paired_ci_variant_minus_frozen'][0])}, +{q(FACTS['stWIDE']['batches']['rdhold2']['paired_ci_variant_minus_frozen'][1])[1:]}]$"),
+    ("ST wide both contain zero", "OK" if all(FACTS["stWIDE"]["batches"][b]["paired_ci_variant_minus_frozen"][0] < 0 < FACTS["stWIDE"]["batches"][b]["paired_ci_variant_minus_frozen"][1]
+                                               for b in ("rdhold2", "rdhold3")) else "VIOLATION"),
+    ("ST I6 ceiling sentence", "a type-feasibility gate that reads no annotation recovers only about 0.003 F1"),
     ("K1 R7 deploy gpu", f"{q(K1COST['points']['CAFE default (deployment, NER)']['gpu_minutes_per_correct'], 1)} GPU-minutes. The method therefore"),
     ("T1 SWAP headline", f"CAFE reaches {q(T1SW['rdhold2']['frozen rule (+mirror)']['F1'])} and "
                           f"{q(T1SW['rdhold3']['frozen rule (+mirror)']['F1'])} against the registered 0.197 and 0.204"),
@@ -983,6 +1012,115 @@ for _k, _lbl in enumerate(_lbl_fp):
     _n = (_fp["same_pair_wrong_relation"]["n"], _fp["reversed_pair"]["n"], _fp["wrong_entity_pair"]["n"])[_k]
     E += [(f"tab:errors FP row {_k}", f"\\quad {_lbl} & {_n:,} & {q(_n / _ED['fp'] * 100, 1)}\\%")]
 
+
+# ================= KBS 第二轮评审修订（K2）靶向检查：每个入稿新数字一条，期望串从工件字段拼出 =================
+_F, _V, _D, _C, _B, _L, _TV = (FACTS[k] for k in ("k2fce", "k2vote", "k2ds", "k2cb17", "k2bioc", "k2lk", "k2tv"))
+_d30 = _F["dev"]["by_tau"]["tau=0.30"]
+_s50 = _F["scierc"]["by_tau"]["tau=0.50"]
+_sc, _bi = _V["scierc_registered"], _V["biored"]
+_sc3, _bi3 = _sc["vote>=3"], _bi["vote>=3"]
+_scF = _sc["single_view_F1"]
+_M = lambda s: _D["sets"][s]["arms"]["M"]
+_reg = _C["variants"]["registered"]
+_rg = _reg["rule_groups"]
+_R2 = _rg["R2 (capital rule, both arms)"]
+_CBR = json.load(open(P2 / "paper" / "fact_extra" / "closure_branches.json", encoding="utf-8"))
+_RPV = json.load(open(P2 / "paper" / "fact_extra" / "rev_pairs.json", encoding="utf-8"))["pairs"]
+_lk = _L["systems"]["frozen rule (+mirror)"]
+_bt = _TV["break_even_reading_time_reviewer_time_only"]
+_mc = _TV["dev_pool_model_counts"]
+E += [
+    # ---- W01（R1）第三腿 ----
+    ("K2 W01 dev sentence", f"the interval at the variant's best threshold contains zero (difference {sd(_d30['v1_minus_variant_point'])} $[{q(_d30['v1_minus_variant_ci'][0], 3, True)}, {q(_d30['v1_minus_variant_ci'][1], 3, True)}]$ at $\\tau = 0.30$"),
+    ("K2 W01 SciERC sentence", f"against CAFE's 0.210 (difference {sd(_s50['v1_minus_variant_point'])} $[{q(_s50['v1_minus_variant_ci'][0], 3, True)}, {q(_s50['v1_minus_variant_ci'][1], 3, True)}]$), every interval lies above zero"),
+    ("K2 W01 two of four", "on two of the four document sets and level with it on the development documents by point estimate"),
+    ("K2 W01 gates", "OK" if (_F["dev"]["variant_best_tau"] == 0.30 and _d30["v1_minus_variant_ci"][0] < 0 < _d30["v1_minus_variant_ci"][1]
+                            and _F["dev"]["by_tau"]["tau=0.25"]["v1_minus_variant_ci"][0] < 0
+                            and _F["scierc"]["variant_best_tau"] == 0.50
+                            and all(v["v1_minus_variant_ci"][0] > 0 for v in _F["scierc"]["by_tau"].values())) else "VIOLATION"),
+    ("K2 W01 no stale wording", "OK" if ("on three of the four document sets" not in body and "resting on point estimates" not in body
+                                       and "reliable margin" not in body) else "stale third-leg wording present"),
+    # ---- W02（R2）SciERC 投票口径 ----
+    ("K2 W02 table G.2 SciERC row", f"SciERC test & {q(max(_scF[2::3]))} (few-shot) & {q(max(_scF[0::3]))} & {q(max(_scF[1::3]))} & {q(max(_scF[2::3]))} & {q(_sc['vote>=2']['F1'])} / {q(_sc3['F1'])} \\\\"),
+    ("K2 W02 appendix G", f"vote minus best single view {sd(_sc3['vote_minus_best_single_point'])} $[{q(_sc3['vote_minus_best_single_ci'][0], 3, True)}, {q(_sc3['vote_minus_best_single_ci'][1], 3, True)}]$ on SciERC, where {_sc3['n_single_views_above']} of the 24 views exceeds the three-vote output; {sd(_bi3['vote_minus_best_single_point'])} $[{q(_bi3['vote_minus_best_single_ci'][0], 3, True)}, {q(_bi3['vote_minus_best_single_ci'][1], 3, True)}]$ on BioRED, where {_bi3['n_single_views_above']} do"),
+    ("K2 W02 discussion", f"the three-vote output lies above the best single view on BioRED ({q(_bi3['F1'])} against {q(_bi['best_single_view'])}) and below it on SciERC ({q(_sc3['F1'])} against {q(_sc['best_single_view'])}), but both differences have paired intervals that contain zero"),
+    ("K2 W02 gates", "OK" if (_sc3["vote_minus_best_single_ci"][0] < 0 < _sc3["vote_minus_best_single_ci"][1]
+                            and _bi3["vote_minus_best_single_ci"][0] < 0 < _bi3["vote_minus_best_single_ci"][1]
+                            and _sc3["n_single_views_above"] == 1 and _bi3["n_single_views_above"] == 0
+                            and abs(_sc3["F1"] - SCI["LLM-only vote>=3"]["F1"]) < 1e-6) else "VIOLATION"),
+    ("K2 W02 Table 4 caption", "resolved as registered in amendment E: a name that matches no inventory entry is resolved to any mention text of that entity"),
+    ("K2 W02 no stale wording", "OK" if ("tops every vote" not in body and "strong-single regime" not in body
+                                       and "calibrate the boundary" not in body) else "stale principle-(ii) wording present"),
+    # ---- W04（R4）BioRED ----
+    ("K2 W04 BioRED measured", f"{_B['mirror']['total_reverse_same_relation_gold']} of the {format(_B['train_dev_gold_triples'], ',')} training and development gold triples carry a reverse annotation"),
+    ("K2 W04 BioRED gate", "OK" if (_B["mirror"]["verdict"] == "empty by measurement" and _B["mirror"]["total_reverse_same_relation_gold"] == 4
+                                  and _B["train_dev_gold_triples"] == 5340 and _B["closure"]["rules"] == []) else "VIOLATION"),
+    ("K2 W04 exercised scope", "were exercised end to end on SciERC, and on BioRED as far as the frozen arm"),
+    ("K2 W04 no stale wording", "OK" if "empty by construction" not in body else "stale 'by construction' present"),
+    # ---- W05（R5）Dawid--Skene 粒度 ----
+    ("K2 W05 DS batches", f"({q(_M('rdhold2')['F1'])} and {q(_M('rdhold3')['F1'])} against CAFE's 0.197 and 0.204; paired differences {sd(_D['sets']['rdhold2']['cafe_F1'] - _M('rdhold2')['F1'])} $[{q(_M('rdhold2')['cafe_minus_arm_ci'][0], 3, True)}, {q(_M('rdhold2')['cafe_minus_arm_ci'][1], 3, True)}]$ and {sd(_D['sets']['rdhold3']['cafe_F1'] - _M('rdhold3')['F1'])} $[{q(_M('rdhold3')['cafe_minus_arm_ci'][0], 3, True)}, {q(_M('rdhold3')['cafe_minus_arm_ci'][1], 3, True)}]$)"),
+    ("K2 W05 DS BioRED", f"the model-level arm reaches {q(_M('biored')['F1'])} against CAFE's {q(_D['sets']['biored']['cafe_F1'])} (difference {sd(_D['sets']['biored']['cafe_F1'] - _M('biored')['F1'])} $[{q(_M('biored')['cafe_minus_arm_ci'][0], 3, True)}, {q(_M('biored')['cafe_minus_arm_ci'][1], 3, True)}]$)"),
+    ("K2 W05 caption", "The Dawid--Skene row uses the 24 views as voters with thresholds frozen at their development values; a one-vote-per-model variant is reported in"),
+    ("K2 W05 baselines row", "thresholds frozen at their development values; voters: the 24 views"),
+    ("K2 W05 conclusion", "on BioRED, post hoc, a Dawid--Skene arm with one vote per model outscores the frozen rule"),
+    ("K2 W05 gates", "OK" if (abs(_D["sets"]["dev"]["arms"]["V"]["F1"] - FACTS["dev_ref"]["DS rule"]) < 1e-4
+                            and abs(_D["sets"]["rdhold2"]["arms"]["V"]["F1"] - FACTS["holdout"]["Dawid-Skene evidence rule (B3)"]["F1"]) < 1e-4
+                            and abs(_D["sets"]["rdhold3"]["arms"]["V"]["F1"] - FACTS["holdout3"]["Dawid-Skene evidence rule (B3)"]["F1"]) < 1e-4
+                            and all(_D["sets"][s]["arms"]["M"]["cafe_minus_arm_ci"][0] > 0 for s in ("dev", "rdhold2", "rdhold3", "scierc"))
+                            and _D["sets"]["biored"]["arms"]["M"]["cafe_minus_arm_ci"][1] < 0
+                            and _D["sets"]["biored"]["arms"]["M-fsm"]["cafe_minus_arm_ci"][1] < 0) else "VIOLATION"),
+    # ---- W06（R6）闭包准入 ----
+    ("K2 W06 design-time decomposition", f"the four rules add {_reg['total_added']} triples, {_reg['total_correct']} of them correct: transitivity {_rg['R1']['added']} added and {_rg['R1']['correct']} correct (precision {q(_rg['R1']['precision'], 2)}), the capital rule {_R2['added']} and {_R2['correct']} ({q(_R2['precision'], 2)}), shared father {_rg['R3']['added']} and {_rg['R3']['correct']} ({q(_rg['R3']['precision'], 2)}), shared mother {_rg['R4']['added']} and {_rg['R4']['correct']}"),
+    ("K2 W06 capital arm", f"(its capital arm as registered adds {_reg['branches']['R2b_p36']['added']}, none correct)"),
+    ("K2 W06 R4 scored sets", "The shared-mother rule adds %s triples on the development set and the two batches, none of them correct."
+     % ", ".join(str(_CBR[b]["branches_registered"].get("R4_p25", {"added": 0})["added"]) for b in ("dev", "rdhold2", "rdhold3"))),
+    ("K2 W06 gates", "OK" if (_rg["R4"]["passes_half_F1"] is False
+                            and all(_rg[k]["passes_half_F1"] for k in ("R1", "R2 (capital rule, both arms)", "R3"))
+                            and _reg["total_added"] == 188 and _reg["total_correct"] == 92
+                            and abs(_C["base_F1_17"] - FACTS["dev_ref"]["v1_17"]) < 1e-4
+                            and all(_CBR[b]["branches_registered"].get("R4_p25", {"correct": 0})["correct"] == 0 for b in ("dev", "rdhold2", "rdhold3"))) else "VIOLATION"),
+    # ---- W07（S1）部署经济学 ----
+    ("K2 W07 deployment pct", f"roughly half the reading at {q(_TV['deployment_fewer_correct_pct'], 0)}\\% fewer correct triples ({_TV['deployment_fewer_correct']} of {_TV['deployment_correct_bare_extractor']})"),
+    ("K2 W07 break-even", f"priced in reviewer time alone it is cheaper whenever a reading takes less than {q(_bt['T_doc=30'], 2)} to {q(_bt['T_doc=180'], 2)} minutes"),
+    ("K2 W07 same-clock assumption", "so, counting a GPU-minute and a reviewer-minute on the same clock, the candidate route is cheaper only"),
+    ("K2 W07 gates", "OK" if (round(_TV["deployment_fewer_correct_pct"]) == 11 and _TV["deployment_correct_cafe"] == 142
+                            and _TV["deployment_correct_bare_extractor"] == 159 and _TV["deployment_fewer_correct"] == 17) else "VIOLATION"),
+    ("K2 W07 no stale 44", "OK" if "44\\% fewer" not in body else "stale 44% present"),
+    # ---- W08（S2①）映射去重 ----
+    ("K2 W08 mapping", f"mapping to the gold namespace drops {_lk['dropped_unlinkable']} of the {_lk['before_mapping']:,} kept triples and merges {_lk['merged_as_duplicates']} that resolve to the same gold entities"),
+    ("K2 W08 gate", "OK" if (_lk["before_mapping"] == 1090 and _lk["after_mapping"] == 717 and _lk["merged_as_duplicates"] == 197
+                           and _lk["kept"] == K1DEP["systems"]["frozen rule (+mirror)"]["kept"]
+                           and _L["systems"]["GLiDRE@0.3 (B1)"]["kept"] == K1DEP["systems"]["GLiDRE@0.3 (B1)"]["kept"]) else "VIOLATION"),
+    # ---- W09–W20 ----
+    ("K2 W09 FP share scope", "wrong entity pairs (64.5\\% of false positives on the first batch)"),
+    ("K2 W10 Holm family", "the six beyond the registered gates, including the entailment judge"),
+    ("K2 W10 gate", "OK" if (len(T1PLD["holm_batch3"]) == 8
+                           and sum(1 for k in T1PLD["holm_batch3"] if "closure" in k) == 2
+                           and not any("GLiDRE@0.3 (B1)" in k and "closure" not in k for k in T1PLD["holm_batch3"])) else "VIOLATION"),
+    ("K2 W11 conclusion quantifier", "beats the extractor alone at both of its thresholds and the no-evidence backbone, with every paired interval entirely above zero"),
+    ("K2 W12 Table N.2 note", "Differences quoted in the text are computed on unrounded values."),
+    ("K2 W13 AUC count", "across the 17 models (16 with computable confidence on Re-DocRED) the AUC ranges"),
+    ("K2 W13 bidirectionality denominator", "the 15 models that predict triples on mirrored relations"),
+    ("K2 W13 pools paragraph", "the development pool is 17 models, all with constrained output on Re-DocRED; the confidence analysis uses the 16 with computable confidence scores, and the bidirectionality measurement the 15 that predict on relations with a schema mirror"),
+    ("K2 W13 gate", "OK" if (_mc["pool"] == 17 and _mc["with_constrained_output_on_dev100"] == 17
+                           and _mc["with_computable_confidence"] == 16 and _mc["with_predictions_on_mirrored_relations"] == 15) else "VIOLATION"),
+    ("K2 W15 closure condition", "closed for seven of the ten mirror-table entries"),
+    ("K2 W15 gate", "OK" if (len(_RPV) == 10 and sum(1 for v in _RPV.values() if v["rate"] == 1.0) == 7) else "VIOLATION"),
+    ("K2 W16 HacRED role", "HacRED's 100 development documents are not an evaluation set"),
+    ("K2 W17 smoke gate", "an intended change---model, prompt or decoder---requires recalibrating the floors on the development documents first"),
+    ("K2 W18 abstract deployment", "In an unregistered 100-document measurement under deployment conditions---entities predicted by a zero-shot named-entity recogniser, its second half added post hoc---micro F1 falls to 0.071, the full system no longer separates"),
+    ("K2 W18 abstract gold entities", "Transplanted unchanged, still with gold entities, the rule clears its preregistered gate on SciERC"),
+    ("K2 W18 conclusion marker", "in that unregistered measurement (its second half added post hoc) the model evidence remains entirely above zero"),
+    ("K2 W18 no stale marker", "OK" if "the second half is post hoc" not in body else "stale post-hoc marker present"),
+    ("K2 W20 DocZSRE-SI", "selects the best-scoring label per entity pair and reports macro-averaged scores"),
+    # ---- 投稿打包（W03）----
+    ("K2 W03 package", "OK" if ("REPO-URL-PENDING" not in TEX and TEX.count("\\todo{") == 0
+                              and "https://github.com/lutttw/cafe-docre" in body
+                              and "\\emailauthor{luhao@aeu.edu.cn}{Hao Lu}" in TEX
+                              and "\\csgdef{mark@corau1}{1}" in TEX) else "placeholder, repository URL or corresponding-author data missing"),
+    ("K2 W03 cover letter", "OK" if ("luhao@aeu.edu.cn" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")
+                                 and "being finalized" not in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")) else "VIOLATION"),
+]
 
 fails = [(name, exp) for name, exp in E if exp != "OK" and (exp == "VIOLATION" or exp not in body)]
 print(f"\n[targeted] checks: {len(E)}; missing/violated: {len(fails)}")

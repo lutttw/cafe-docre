@@ -1,0 +1,38 @@
+{
+ "name": "I6_C2b_pairs_only",
+ "verdict": "ACCEPT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.1998,
+   "delta": 0.003,
+   "paired_ci_variant_minus_frozen": [
+    0.0019,
+    0.0044
+   ],
+   "variant_P": 0.3014,
+   "variant_R": 0.1494,
+   "kept": 1725,
+   "correct": 520,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.207,
+   "delta": 0.0027,
+   "paired_ci_variant_minus_frozen": [
+    0.0019,
+    0.0038
+   ],
+   "variant_P": 0.3234,
+   "variant_R": 0.1522,
+   "kept": 2310,
+   "correct": 747,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "any relation allowed on a seen type pair",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

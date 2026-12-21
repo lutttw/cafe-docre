@@ -1,0 +1,149 @@
+{
+ "source": "derive_scierc_components.py (schema + train/dev gold only; the test set is not read)",
+ "train_dev_gold_triples": 3611,
+ "mirror": {
+  "rule": "append the inverse of a kept triple only if the reverse direction is also gold on train+dev",
+  "per_relation": {
+   "COMPARE": {
+    "n": 189,
+    "reverse_same_relation_gold": 6,
+    "reverse_pair_has_any_gold_relation": 8,
+    "rate_same": 0.0317,
+    "rate_any": 0.0423
+   },
+   "CONJUNCTION": {
+    "n": 450,
+    "reverse_same_relation_gold": 2,
+    "reverse_pair_has_any_gold_relation": 4,
+    "rate_same": 0.0044,
+    "rate_any": 0.0089
+   },
+   "EVALUATE-FOR": {
+    "n": 351,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 2,
+    "rate_same": 0.0,
+    "rate_any": 0.0057
+   },
+   "FEATURE-OF": {
+    "n": 203,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "HYPONYM-OF": {
+    "n": 342,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "PART-OF": {
+    "n": 203,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 1,
+    "rate_same": 0.0,
+    "rate_any": 0.0049
+   },
+   "USED-FOR": {
+    "n": 1873,
+    "reverse_same_relation_gold": 4,
+    "reverse_pair_has_any_gold_relation": 9,
+    "rate_same": 0.0021,
+    "rate_any": 0.0048
+   }
+  },
+  "schema_definitions": {
+   "COMPARE": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   },
+   "CONJUNCTION": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   },
+   "EVALUATE-FOR": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   },
+   "FEATURE-OF": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   },
+   "HYPONYM-OF": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   },
+   "PART-OF": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   },
+   "USED-FOR": {
+    "declared_symmetric": false,
+    "declared_inverse": null,
+    "note": "SciERC defines no inverse or symmetric relation; the type rules allow every type on both sides and carry no direction information"
+   }
+  },
+  "relations_with_reverse_gold": [
+   "COMPARE",
+   "CONJUNCTION",
+   "EVALUATE-FOR",
+   "PART-OF",
+   "USED-FOR"
+  ],
+  "table": {},
+  "verdict": "EMPTY",
+  "reverse_same_total": 12,
+  "reverse_any_total": 24,
+  "highest_rate_any": {
+   "relation": "USED-FOR",
+   "rate": 0.0048
+  },
+  "reason": "reverse pair carries a gold relation in 24 / 3611 gold triples (0.66%), same relation reversed in 12 / 3611; the highest per-relation rate is USED-FOR 9 / 1873 (0.5%). On Re-DocRED the entries admitted to the mirror table had rates of 0.33 to 1.00 (0.50 overall); here the reverse direction is the exception, so appending it would create almost only false positives -> mirror table is EMPTY"
+ },
+ "closure": {
+  "rule": "admit a rule only if its added triples are gold often enough to pay for themselves (precision > about half of F1)",
+  "candidates_on_gold": {
+   "transitivity HYPONYM-OF": {
+    "triggered_added": 2,
+    "of_which_gold": 0,
+    "precision": 0.0
+   },
+   "transitivity PART-OF": {
+    "triggered_added": 9,
+    "of_which_gold": 0,
+    "precision": 0.0
+   },
+   "inverse of HYPONYM-OF -> HYPONYM-OF": {
+    "triggered_added": 342,
+    "of_which_gold": 0,
+    "precision": 0.0
+   },
+   "inverse of PART-OF -> PART-OF": {
+    "triggered_added": 203,
+    "of_which_gold": 0,
+    "precision": 0.0
+   },
+   "inverse of COMPARE -> COMPARE": {
+    "triggered_added": 183,
+    "of_which_gold": 0,
+    "precision": 0.0
+   },
+   "inverse of CONJUNCTION -> CONJUNCTION": {
+    "triggered_added": 448,
+    "of_which_gold": 0,
+    "precision": 0.0
+   }
+  },
+  "rules": [],
+  "verdict": "EMPTY",
+  "reason": "no candidate rule pays for itself on the gold of train+dev: the transitivity rules fire rarely (HYPONYM-OF 2, PART-OF 9) with precision 0, and every inverse rule has precision 0 -> closure rules EMPTY"
+ }
+}

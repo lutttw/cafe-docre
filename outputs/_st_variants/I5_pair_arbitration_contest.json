@@ -1,0 +1,38 @@
+{
+ "name": "I5_pair_arbitration_contest",
+ "verdict": "ACCEPT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.2004,
+   "delta": 0.0036,
+   "paired_ci_variant_minus_frozen": [
+    -0.0004,
+    0.008
+   ],
+   "variant_P": 0.2783,
+   "variant_R": 0.1566,
+   "kept": 1958,
+   "correct": 545,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2088,
+   "delta": 0.0045,
+   "paired_ci_variant_minus_frozen": [
+    0.0009,
+    0.0086
+   ],
+   "variant_P": 0.297,
+   "variant_R": 0.161,
+   "kept": 2660,
+   "correct": 790,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "contest arm, >=3 votes strict max",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

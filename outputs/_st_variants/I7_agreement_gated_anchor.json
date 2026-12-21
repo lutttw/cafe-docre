@@ -1,0 +1,38 @@
+{
+ "name": "I7_agreement_gated_anchor",
+ "verdict": "REJECT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.1919,
+   "delta": -0.0049,
+   "paired_ci_variant_minus_frozen": [
+    -0.0102,
+    0.0007
+   ],
+   "variant_P": 0.2719,
+   "variant_R": 0.1482,
+   "kept": 1898,
+   "correct": 516,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2029,
+   "delta": -0.0014,
+   "paired_ci_variant_minus_frozen": [
+    -0.0063,
+    0.0039
+   ],
+   "variant_P": 0.2936,
+   "variant_R": 0.1551,
+   "kept": 2592,
+   "correct": 761,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "g_ref=0.295 lambda=0.5 (dev)",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

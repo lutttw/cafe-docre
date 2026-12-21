@@ -1,0 +1,33 @@
+{
+ "source": "exp_k2_text_values.py (post hoc arithmetic on reported counts; no new measurement)",
+ "readings_per_correct_triple": 3.4692307692307693,
+ "annotation_minutes_per_triple": {
+  "30": 0.24789356984478936,
+  "60": 0.4957871396895787,
+  "120": 0.9944567627494457,
+  "180": 1.4902439024390244
+ },
+ "break_even_reading_time_reviewer_time_only": {
+  "T_doc=30": 0.24789356984478936,
+  "T_doc=60": 0.4957871396895787,
+  "T_doc=120": 0.9944567627494457,
+  "T_doc=180": 1.4902439024390244
+ },
+ "break_even_reading_time_same_clock": {
+  "T_doc=30": -0.7811529933481153,
+  "T_doc=60": -0.5332594235033259,
+  "T_doc=120": -0.034589800443458885,
+  "T_doc=180": 0.4611973392461197
+ },
+ "deployment_correct_cafe": 142,
+ "deployment_correct_bare_extractor": 159,
+ "deployment_fewer_correct": 17,
+ "deployment_fewer_correct_pct": 10.691823899371066,
+ "deployment_reading_saving_pct": 44.46130500758725,
+ "dev_pool_model_counts": {
+  "pool": 17,
+  "with_constrained_output_on_dev100": 17,
+  "with_computable_confidence": 16,
+  "with_predictions_on_mirrored_relations": 15
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "note": "post hoc, exploratory; same construction as frontier_cis.py; verdict read at the variant's best threshold only",
+ "taus": [
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55
+ ],
+ "dev": {
+  "n_docs": 100,
+  "n_gold": 3655,
+  "v1_F1": 0.225362,
+  "by_tau": {
+   "tau=0.25": {
+    "variant_F1": 0.215281,
+    "v1_minus_variant_ci": [
+     -0.000496,
+     0.021641
+    ],
+    "v1_minus_variant_point": 0.010081
+   },
+   "tau=0.30": {
+    "variant_F1": 0.217888,
+    "v1_minus_variant_ci": [
+     -0.002545,
+     0.018409
+    ],
+    "v1_minus_variant_point": 0.007475
+   },
+   "tau=0.35": {
+    "variant_F1": 0.215132,
+    "v1_minus_variant_ci": [
+     0.000118,
+     0.020736
+    ],
+    "v1_minus_variant_point": 0.010231
+   },
+   "tau=0.40": {
+    "variant_F1": 0.215076,
+    "v1_minus_variant_ci": [
+     7.9e-05,
+     0.020918
+    ],
+    "v1_minus_variant_point": 0.010287
+   },
+   "tau=0.45": {
+    "variant_F1": 0.208252,
+    "v1_minus_variant_ci": [
+     0.006744,
+     0.027952
+    ],
+    "v1_minus_variant_point": 0.01711
+   },
+   "tau=0.50": {
+    "variant_F1": 0.206808,
+    "v1_minus_variant_ci": [
+     0.007855,
+     0.029073
+    ],
+    "v1_minus_variant_point": 0.018555
+   },
+   "tau=0.55": {
+    "variant_F1": 0.202105,
+    "v1_minus_variant_ci": [
+     0.013512,
+     0.032995
+    ],
+    "v1_minus_variant_point": 0.023257
+   }
+  },
+  "backbone_F1": 0.195151,
+  "variant_best_tau": 0.3,
+  "verdict_at_variant_best": "not separable"
+ },
+ "scierc": {
+  "n_docs": 100,
+  "n_gold": 959,
+  "v1_F1": 0.209796,
+  "by_tau": {
+   "tau=0.25": {
+    "variant_F1": 0.145382,
+    "v1_minus_variant_ci": [
+     0.048145,
+     0.079791
+    ],
+    "v1_minus_variant_point": 0.064414
+   },
+   "tau=0.30": {
+    "variant_F1": 0.150604,
+    "v1_minus_variant_ci": [
+     0.043167,
+     0.074535
+    ],
+    "v1_minus_variant_point": 0.059191
+   },
+   "tau=0.35": {
+    "variant_F1": 0.15312,
+    "v1_minus_variant_ci": [
+     0.040414,
+     0.072252
+    ],
+    "v1_minus_variant_point": 0.056676
+   },
+   "tau=0.40": {
+    "variant_F1": 0.153282,
+    "v1_minus_variant_ci": [
+     0.040635,
+     0.072724
+    ],
+    "v1_minus_variant_point": 0.056514
+   },
+   "tau=0.45": {
+    "variant_F1": 0.160543,
+    "v1_minus_variant_ci": [
+     0.033797,
+     0.064667
+    ],
+    "v1_minus_variant_point": 0.049252
+   },
+   "tau=0.50": {
+    "variant_F1": 0.16392,
+    "v1_minus_variant_ci": [
+     0.030258,
+     0.061512
+    ],
+    "v1_minus_variant_point": 0.045875
+   },
+   "tau=0.55": {
+    "variant_F1": 0.163919,
+    "v1_minus_variant_ci": [
+     0.029556,
+     0.061998
+    ],
+    "v1_minus_variant_point": 0.045877
+   }
+  },
+  "variant_best_tau": 0.5,
+  "verdict_at_variant_best": "above zero"
+ }
+}

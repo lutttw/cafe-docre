@@ -1,0 +1,38 @@
+{
+ "name": "I2_monotone_frontier",
+ "verdict": "REJECT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.2031,
+   "delta": 0.0063,
+   "paired_ci_variant_minus_frozen": [
+    -0.0011,
+    0.0142
+   ],
+   "variant_P": 0.2572,
+   "variant_R": 0.1678,
+   "kept": 2271,
+   "correct": 584,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2035,
+   "delta": -0.0008,
+   "paired_ci_variant_minus_frozen": [
+    -0.0077,
+    0.0065
+   ],
+   "variant_P": 0.2668,
+   "variant_R": 0.1644,
+   "kept": 3025,
+   "correct": 807,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "frontier fitted on dev grid: (0.45, 0.2, 3)",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

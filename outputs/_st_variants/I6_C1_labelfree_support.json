@@ -1,0 +1,38 @@
+{
+ "name": "I6_C1_labelfree_support",
+ "verdict": "ACCEPT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.1998,
+   "delta": 0.0031,
+   "paired_ci_variant_minus_frozen": [
+    0.0013,
+    0.0049
+   ],
+   "variant_P": 0.3066,
+   "variant_R": 0.1482,
+   "kept": 1683,
+   "correct": 516,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2072,
+   "delta": 0.0029,
+   "paired_ci_variant_minus_frozen": [
+    0.0015,
+    0.0044
+   ],
+   "variant_P": 0.3292,
+   "variant_R": 0.1512,
+   "kept": 2254,
+   "correct": 742,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "support from extractor scores only; no gold read",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

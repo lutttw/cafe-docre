@@ -1,0 +1,38 @@
+{
+ "name": "I6_original",
+ "verdict": "ACCEPT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.2192,
+   "delta": 0.0224,
+   "paired_ci_variant_minus_frozen": [
+    0.0167,
+    0.0281
+   ],
+   "variant_P": 0.4303,
+   "variant_R": 0.1471,
+   "kept": 1190,
+   "correct": 512,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2265,
+   "delta": 0.0222,
+   "paired_ci_variant_minus_frozen": [
+    0.0184,
+    0.0263
+   ],
+   "variant_P": 0.4548,
+   "variant_R": 0.1508,
+   "kept": 1627,
+   "correct": 740,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

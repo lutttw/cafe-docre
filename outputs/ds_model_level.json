@@ -1,0 +1,252 @@
+{
+ "note": "post hoc, exploratory; DS_P frozen for V / M / M-fsm; M-refit = coordinate descent on the development documents from DS_P (not cross-fitted; optimistic bound); document-level paired bootstrap 2,000 seed 0",
+ "DS_P": [
+  0.5,
+  0.02,
+  0.05,
+  0.05,
+  0.3,
+  0.9
+ ],
+ "sets": {
+  "dev": {
+   "n_docs": 100,
+   "cafe_F1": 0.225362,
+   "arms": {
+    "V": {
+     "F1": 0.136702,
+     "cafe_minus_arm_ci": [
+      0.070771,
+      0.107317
+     ]
+    },
+    "M": {
+     "F1": 0.146108,
+     "cafe_minus_arm_ci": [
+      0.061861,
+      0.097154
+     ],
+     "arm_minus_view_level_ci": [
+      0.005978,
+      0.012921
+     ]
+    },
+    "M-fsm": {
+     "F1": 0.169465,
+     "cafe_minus_arm_ci": [
+      0.041161,
+      0.070659
+     ],
+     "arm_minus_view_level_ci": [
+      0.023225,
+      0.04299
+     ]
+    },
+    "M-refit": {
+     "F1": 0.148643,
+     "cafe_minus_arm_ci": [
+      0.059016,
+      0.095214
+     ],
+     "arm_minus_view_level_ci": [
+      0.008052,
+      0.016159
+     ]
+    }
+   }
+  },
+  "rdhold2": {
+   "n_docs": 100,
+   "cafe_F1": 0.196783,
+   "arms": {
+    "V": {
+     "F1": 0.146773,
+     "cafe_minus_arm_ci": [
+      0.037186,
+      0.064086
+     ]
+    },
+    "M": {
+     "F1": 0.128557,
+     "cafe_minus_arm_ci": [
+      0.05012,
+      0.087957
+     ],
+     "arm_minus_view_level_ci": [
+      -0.029465,
+      -0.007798
+     ]
+    },
+    "M-fsm": {
+     "F1": 0.145074,
+     "cafe_minus_arm_ci": [
+      0.036408,
+      0.068252
+     ],
+     "arm_minus_view_level_ci": [
+      -0.011276,
+      0.008158
+     ]
+    },
+    "M-refit": {
+     "F1": 0.131494,
+     "cafe_minus_arm_ci": [
+      0.047195,
+      0.085602
+     ],
+     "arm_minus_view_level_ci": [
+      -0.026007,
+      -0.004798
+     ]
+    }
+   }
+  },
+  "rdhold3": {
+   "n_docs": 145,
+   "cafe_F1": 0.204294,
+   "arms": {
+    "V": {
+     "F1": 0.161161,
+     "cafe_minus_arm_ci": [
+      0.032808,
+      0.053661
+     ]
+    },
+    "M": {
+     "F1": 0.1304,
+     "cafe_minus_arm_ci": [
+      0.059446,
+      0.088922
+     ],
+     "arm_minus_view_level_ci": [
+      -0.043186,
+      -0.01918
+     ]
+    },
+    "M-fsm": {
+     "F1": 0.147207,
+     "cafe_minus_arm_ci": [
+      0.045435,
+      0.069017
+     ],
+     "arm_minus_view_level_ci": [
+      -0.02395,
+      -0.004807
+     ]
+    },
+    "M-refit": {
+     "F1": 0.131157,
+     "cafe_minus_arm_ci": [
+      0.058404,
+      0.088032
+     ],
+     "arm_minus_view_level_ci": [
+      -0.042458,
+      -0.018334
+     ]
+    }
+   }
+  },
+  "scierc": {
+   "n_docs": 100,
+   "cafe_F1": 0.209796,
+   "arms": {
+    "V": {
+     "F1": 0.197365,
+     "cafe_minus_arm_ci": [
+      -0.005571,
+      0.030772
+     ]
+    },
+    "M": {
+     "F1": 0.127803,
+     "cafe_minus_arm_ci": [
+      0.059212,
+      0.103962
+     ],
+     "arm_minus_view_level_ci": [
+      -0.080733,
+      -0.057106
+     ]
+    },
+    "M-fsm": {
+     "F1": 0.128732,
+     "cafe_minus_arm_ci": [
+      0.060891,
+      0.102734
+     ],
+     "arm_minus_view_level_ci": [
+      -0.078798,
+      -0.058292
+     ]
+    },
+    "M-refit": {
+     "F1": 0.124905,
+     "cafe_minus_arm_ci": [
+      0.061898,
+      0.107306
+     ],
+     "arm_minus_view_level_ci": [
+      -0.083727,
+      -0.059277
+     ]
+    }
+   }
+  },
+  "biored": {
+   "n_docs": 100,
+   "cafe_F1": 0.078283,
+   "arms": {
+    "V": {
+     "F1": 0.108202,
+     "cafe_minus_arm_ci": [
+      -0.05058,
+      -0.009882
+     ]
+    },
+    "M": {
+     "F1": 0.143409,
+     "cafe_minus_arm_ci": [
+      -0.09338,
+      -0.039729
+     ],
+     "arm_minus_view_level_ci": [
+      0.008433,
+      0.063251
+     ]
+    },
+    "M-fsm": {
+     "F1": 0.106291,
+     "cafe_minus_arm_ci": [
+      -0.063309,
+      -0.00051
+     ],
+     "arm_minus_view_level_ci": [
+      -0.029744,
+      0.034732
+     ]
+    },
+    "M-refit": {
+     "F1": 0.139267,
+     "cafe_minus_arm_ci": [
+      -0.088193,
+      -0.035654
+     ],
+     "arm_minus_view_level_ci": [
+      0.004927,
+      0.058272
+     ]
+    }
+   }
+  }
+ },
+ "refit_DS_P": [
+  0.4,
+  0.02,
+  0.05,
+  0.05,
+  0.3,
+  0.9
+ ],
+ "refit_dev_F1": 0.148643
+}

@@ -1,0 +1,133 @@
+{
+ "source": "exp_reversal_class.py (bidirectional rate of predicted triples, fsm arm, Re-DocRED)",
+ "rows": [
+  {
+   "model": "Qwen2.5-0.5B",
+   "sym_rate": NaN,
+   "rev_rate": 0.0,
+   "sym_cov": 0,
+   "rev_cov": 15,
+   "rev_full": 0
+  },
+  {
+   "model": "Qwen2.5-1.5B",
+   "sym_rate": NaN,
+   "rev_rate": 0.0,
+   "sym_cov": 0,
+   "rev_cov": 86,
+   "rev_full": 0
+  },
+  {
+   "model": "Qwen2.5-3B",
+   "sym_rate": 0.25,
+   "rev_rate": 0.0,
+   "sym_cov": 8,
+   "rev_cov": 214,
+   "rev_full": 0
+  },
+  {
+   "model": "Qwen2.5-7B",
+   "sym_rate": 0.0,
+   "rev_rate": 0.021897810218978103,
+   "sym_cov": 36,
+   "rev_cov": 274,
+   "rev_full": 6
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "sym_rate": 0.0,
+   "rev_rate": 0.0,
+   "sym_cov": 4,
+   "rev_cov": 48,
+   "rev_full": 0
+  },
+  {
+   "model": "Llama-3.2-3B",
+   "sym_rate": 1.0,
+   "rev_rate": 0.0,
+   "sym_cov": 4,
+   "rev_cov": 402,
+   "rev_full": 0
+  },
+  {
+   "model": "Llama-3.1-8B",
+   "sym_rate": 0.0,
+   "rev_rate": 0.0,
+   "sym_cov": 4,
+   "rev_cov": 181,
+   "rev_full": 0
+  },
+  {
+   "model": "Gemma3-1b",
+   "sym_rate": NaN,
+   "rev_rate": 0.0,
+   "sym_cov": 0,
+   "rev_cov": 61,
+   "rev_full": 0
+  },
+  {
+   "model": "Gemma3-4b",
+   "sym_rate": 0.0,
+   "rev_rate": 0.005277044854881266,
+   "sym_cov": 7,
+   "rev_cov": 379,
+   "rev_full": 2
+  },
+  {
+   "model": "Falcon3-1B",
+   "sym_rate": NaN,
+   "rev_rate": NaN,
+   "sym_cov": 0,
+   "rev_cov": 0,
+   "rev_full": 0
+  },
+  {
+   "model": "Falcon3-3B",
+   "sym_rate": 0.0,
+   "rev_rate": 0.03076923076923077,
+   "sym_cov": 14,
+   "rev_cov": 130,
+   "rev_full": 4
+  },
+  {
+   "model": "Falcon3-7B",
+   "sym_rate": 0.25,
+   "rev_rate": 0.03636363636363636,
+   "sym_cov": 8,
+   "rev_cov": 55,
+   "rev_full": 2
+  },
+  {
+   "model": "Phi-4-mini",
+   "sym_rate": NaN,
+   "rev_rate": 0.0,
+   "sym_cov": 0,
+   "rev_cov": 342,
+   "rev_full": 0
+  },
+  {
+   "model": "deepseek-coder",
+   "sym_rate": 0.0,
+   "rev_rate": 0.0,
+   "sym_cov": 4,
+   "rev_cov": 313,
+   "rev_full": 0
+  },
+  {
+   "model": "Qwen3-8B",
+   "sym_rate": 0.0,
+   "rev_rate": 0.0,
+   "sym_cov": 16,
+   "rev_cov": 260,
+   "rev_full": 0
+  },
+  {
+   "model": "GLM-4-9B",
+   "sym_rate": 0.15384615384615385,
+   "rev_rate": 0.0,
+   "sym_cov": 13,
+   "rev_cov": 164,
+   "rev_full": 0
+  }
+ ]
+}

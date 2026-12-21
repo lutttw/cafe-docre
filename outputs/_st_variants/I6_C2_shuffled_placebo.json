@@ -1,0 +1,38 @@
+{
+ "name": "I6_C2_shuffled_placebo",
+ "verdict": "REJECT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.0456,
+   "delta": -0.1512,
+   "paired_ci_variant_minus_frozen": [
+    -0.181,
+    -0.1242
+   ],
+   "variant_P": 0.2945,
+   "variant_R": 0.0247,
+   "kept": 292,
+   "correct": 86,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.053,
+   "delta": -0.1513,
+   "paired_ci_variant_minus_frozen": [
+    -0.1709,
+    -0.1327
+   ],
+   "variant_P": 0.3723,
+   "variant_R": 0.0285,
+   "kept": 376,
+   "correct": 140,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "type pairs kept, relation labels shuffled",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

@@ -1,0 +1,38 @@
+{
+ "name": "I5_pair_arbitration_veto",
+ "verdict": "REJECT",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.1963,
+   "delta": -0.0005,
+   "paired_ci_variant_minus_frozen": [
+    -0.002,
+    0.0009
+   ],
+   "variant_P": 0.2916,
+   "variant_R": 0.1479,
+   "kept": 1766,
+   "correct": 515,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.1992,
+   "delta": -0.0051,
+   "paired_ci_variant_minus_frozen": [
+    -0.0086,
+    -0.0021
+   ],
+   "variant_P": 0.3092,
+   "variant_R": 0.1469,
+   "kept": 2332,
+   "correct": 721,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ },
+ "note": "veto arm, >=3 votes strict max",
+ "criterion": "both F1 >= frozen AND >=1 batch paired CI lower bound > 0 (seed 0, 2000)"
+}

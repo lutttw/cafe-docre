@@ -1,0 +1,66 @@
+{
+ "note": "post hoc; deployment form (100 documents, GLiNER predicted entities); link = normalised-exact name match to a gold entity; after mapping to the gold namespace, triples that resolve to the same (gold head, relation, gold tail) merge",
+ "linking": {
+  "predicted_mentions": 1251,
+  "linked": 981,
+  "ambiguous_names_dropped": 0
+ },
+ "systems": {
+  "frozen rule (+mirror)": {
+   "before_mapping": 1090,
+   "dropped_unlinkable": 373,
+   "after_mapping": 717,
+   "merged_as_duplicates": 197,
+   "kept": 520
+  },
+  "frozen rule + closure (v1.1)": {
+   "before_mapping": 1128,
+   "dropped_unlinkable": 382,
+   "after_mapping": 746,
+   "merged_as_duplicates": 205,
+   "kept": 541
+  },
+  "frozen rule, no mirror (B6)": {
+   "before_mapping": 747,
+   "dropped_unlinkable": 272,
+   "after_mapping": 475,
+   "merged_as_duplicates": 135,
+   "kept": 340
+  },
+  "extractor backbone (B0)": {
+   "before_mapping": 827,
+   "dropped_unlinkable": 301,
+   "after_mapping": 526,
+   "merged_as_duplicates": 160,
+   "kept": 366
+  },
+  "GLiDRE@0.3 (B1)": {
+   "before_mapping": 2959,
+   "dropped_unlinkable": 1280,
+   "after_mapping": 1679,
+   "merged_as_duplicates": 631,
+   "kept": 1048
+  },
+  "GLiDRE@0.4 (B1b)": {
+   "before_mapping": 1996,
+   "dropped_unlinkable": 850,
+   "after_mapping": 1146,
+   "merged_as_duplicates": 417,
+   "kept": 729
+  },
+  "LLM-only vote>=3 (B2)": {
+   "before_mapping": 358,
+   "dropped_unlinkable": 96,
+   "after_mapping": 262,
+   "merged_as_duplicates": 2,
+   "kept": 260
+  },
+  "Dawid-Skene evidence rule (B3)": {
+   "before_mapping": 4540,
+   "dropped_unlinkable": 1663,
+   "after_mapping": 2877,
+   "merged_as_duplicates": 310,
+   "kept": 2567
+  }
+ }
+}

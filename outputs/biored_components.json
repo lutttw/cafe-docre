@@ -1,0 +1,75 @@
+{
+ "source": "derive_biored_components.py (schema + train/dev gold only; the test set is not read)",
+ "n_documents_train_dev": 500,
+ "train_dev_gold_triples": 5340,
+ "mirror": {
+  "rule": "append the inverse of a kept triple only if the reverse direction is also gold on train+dev",
+  "per_relation": {
+   "Association": {
+    "n": 2752,
+    "reverse_same_relation_gold": 1,
+    "reverse_pair_has_any_gold_relation": 1,
+    "rate_same": 0.0004,
+    "rate_any": 0.0004
+   },
+   "Bind": {
+    "n": 80,
+    "reverse_same_relation_gold": 2,
+    "reverse_pair_has_any_gold_relation": 2,
+    "rate_same": 0.025,
+    "rate_any": 0.025
+   },
+   "Comparison": {
+    "n": 33,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "Conversion": {
+    "n": 3,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "Cotreatment": {
+    "n": 41,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "Drug_Interaction": {
+    "n": 11,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "Negative_Correlation": {
+    "n": 979,
+    "reverse_same_relation_gold": 0,
+    "reverse_pair_has_any_gold_relation": 0,
+    "rate_same": 0.0,
+    "rate_any": 0.0
+   },
+   "Positive_Correlation": {
+    "n": 1441,
+    "reverse_same_relation_gold": 1,
+    "reverse_pair_has_any_gold_relation": 1,
+    "rate_same": 0.0007,
+    "rate_any": 0.0007
+   }
+  },
+  "total_reverse_same_relation_gold": 4,
+  "total_reverse_pair_has_any_gold_relation": 4,
+  "rate_same_overall": 0.000749,
+  "rate_any_overall": 0.000749,
+  "verdict": "empty by measurement"
+ },
+ "closure": {
+  "verdict": "empty: none of the eight relations has a transitive, chain or shared-parent form from which a Re-DocRED-style rule could be derived",
+  "rules": []
+ }
+}

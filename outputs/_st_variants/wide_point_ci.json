@@ -1,0 +1,35 @@
+{
+ "note": "wide operating point (a=0.30, kappa=3) vs frozen; paired CI; post hoc",
+ "batches": {
+  "rdhold2": {
+   "frozen_F1": 0.1968,
+   "variant_F1": 0.2077,
+   "delta": 0.0109,
+   "paired_ci_variant_minus_frozen": [
+    -0.0013,
+    0.0229
+   ],
+   "variant_P": 0.2178,
+   "variant_R": 0.1985,
+   "kept": 3172,
+   "correct": 691,
+   "frozen_kept": 1804,
+   "frozen_correct": 520
+  },
+  "rdhold3": {
+   "frozen_F1": 0.2043,
+   "variant_F1": 0.2058,
+   "delta": 0.0016,
+   "paired_ci_variant_minus_frozen": [
+    -0.0078,
+    0.0115
+   ],
+   "variant_P": 0.216,
+   "variant_R": 0.1966,
+   "kept": 4468,
+   "correct": 965,
+   "frozen_kept": 2405,
+   "frozen_correct": 747
+  }
+ }
+}

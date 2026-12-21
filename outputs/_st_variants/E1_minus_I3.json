@@ -1,0 +1,20 @@
+{
+ "rdhold2": {
+  "E1_minus_I3_ci": [
+   0.0017,
+   0.0054
+  ],
+  "live_views_min": 7,
+  "live_views_max": 21,
+  "live_views_mean": 17.52
+ },
+ "rdhold3": {
+  "E1_minus_I3_ci": [
+   0.0017,
+   0.0047
+  ],
+  "live_views_min": 7,
+  "live_views_max": 21,
+  "live_views_mean": 17.7
+ }
+}
