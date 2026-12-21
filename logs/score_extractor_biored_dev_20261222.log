@@ -1,0 +1,11 @@
+C:\Users\luhao\anaconda3\envs\pytorch\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+The tokenizer you are loading from 'E:\WorkBuddy\参考文献解读\04_文档级IE\sc_phase0\glidre_large_weights' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+  20/100 docs in 9s
+  40/100 docs in 19s
+  60/100 docs in 29s
+  80/100 docs in 41s
+  100/100 docs in 56s
+written biored_dev_100_raw.json: 100 docs, 6110 items
+relation names not in schema: none

@@ -1,0 +1,40 @@
+{
+ "note": "post hoc diagnostic, run after the BioRED test-set result was known (unlike SciERC, where the calibration preceded the test views)",
+ "B1prime": {
+  "dev_documents": 100,
+  "threshold": 0.1,
+  "dev_micro_F1": 0.030403,
+  "grid": {
+   "0.1": 0.030403,
+   "0.15": 0.026069,
+   "0.2": 0.024288,
+   "0.25": 0.026985,
+   "0.3": 0.027134,
+   "0.35": 0.026797,
+   "0.4": 0.023346,
+   "0.45": 0.024357,
+   "0.5": 0.02521,
+   "0.55": 0.023205,
+   "0.6": 0.01949,
+   "0.65": 0.01542,
+   "0.7": 0.012708,
+   "0.75": 0.011318,
+   "0.8": 0.008237,
+   "0.85": 0.006689,
+   "0.9": 0.0
+  },
+  "rule": "best fixed threshold on the development documents, grid 0.10-0.90 step 0.05, ties to the smaller threshold; development gold only"
+ },
+ "recalibration": {
+  "a_frozen": 0.6,
+  "q_at_a_frozen_in_redocred_dev": 0.952513,
+  "a_recal": 0.524725615978241,
+  "redocred_dev_candidates": 36347,
+  "biored_train_candidates": 21806,
+  "share_of_scores_at_or_below_0.6": {
+   "redocred_dev": 0.9525,
+   "biored_train": 0.9645
+  },
+  "definition": "q = share of Re-DocRED dev candidate scores <= 0.6; a_recal = smallest BioRED-train candidate score v with share(scores <= v) >= q; no gold read"
+ }
+}

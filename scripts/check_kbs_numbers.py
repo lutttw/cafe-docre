@@ -67,6 +67,8 @@ for _k, _f in (("k2fce", "frontier_cis_extra.json"), ("k2vote", "vote_extra_inve
                ("k2cb17", "closure_branches_dev17.json"), ("k2bioc", "biored_components.json"), ("k2lk", "pred100_link_bookkeeping.json"),
                ("k2tv", "k2_text_values.json")):
     FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
+for _k, _f in (("k2bcal", "biored_calibration.json"), ("k2bext", "biored_result_extra.json")):
+    FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 FACTS["t1swapdev"] = json.load(open(P2 / "paper" / "fact_extra" / "pool_swap_dev_preview.json", encoding="utf-8"))
 _amc = open(P2 / "docs" / "validation_prereg_amendment_C_20261205.md", encoding="utf-8").read()
 FACTS["t1invalid"] = {"views_h": float(re.search(r"24 个视图文件 ([\d.]+) 小时", _amc).group(1)),
@@ -1055,7 +1057,7 @@ E += [
     ("K2 W04 BioRED measured", f"{_B['mirror']['total_reverse_same_relation_gold']} of the {format(_B['train_dev_gold_triples'], ',')} training and development gold triples carry a reverse annotation"),
     ("K2 W04 BioRED gate", "OK" if (_B["mirror"]["verdict"] == "empty by measurement" and _B["mirror"]["total_reverse_same_relation_gold"] == 4
                                   and _B["train_dev_gold_triples"] == 5340 and _B["closure"]["rules"] == []) else "VIOLATION"),
-    ("K2 W04 exercised scope", "were exercised end to end on SciERC, and on BioRED as far as the frozen arm"),
+    ("K2 W04 exercised scope", "were exercised end to end on SciERC and, post hoc, on BioRED---schema components measured, the development-optimal extractor threshold and the re-fitting diagnosis included"),
     ("K2 W04 no stale wording", "OK" if "empty by construction" not in body else "stale 'by construction' present"),
     # ---- W05（R5）Dawid--Skene 粒度 ----
     ("K2 W05 DS batches", f"({q(_M('rdhold2')['F1'])} and {q(_M('rdhold3')['F1'])} against CAFE's 0.197 and 0.204; paired differences {sd(_D['sets']['rdhold2']['cafe_F1'] - _M('rdhold2')['F1'])} $[{q(_M('rdhold2')['cafe_minus_arm_ci'][0], 3, True)}, {q(_M('rdhold2')['cafe_minus_arm_ci'][1], 3, True)}]$ and {sd(_D['sets']['rdhold3']['cafe_F1'] - _M('rdhold3')['F1'])} $[{q(_M('rdhold3')['cafe_minus_arm_ci'][0], 3, True)}, {q(_M('rdhold3')['cafe_minus_arm_ci'][1], 3, True)}]$)"),
@@ -1120,6 +1122,30 @@ E += [
                               and "\\csgdef{mark@corau1}{1}" in TEX) else "placeholder, repository URL or corresponding-author data missing"),
     ("K2 W03 cover letter", "OK" if ("luhao@aeu.edu.cn" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")
                                  and "being finalized" not in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")) else "VIOLATION"),
+]
+
+# ---- K2 KB1（R4 完整修复）：BioRED 的 B1' 与 a 重拟合诊断臂 ----
+_BC, _BX = FACTS["k2bcal"], FACTS["k2bext"]
+_SX, _DX = _BX["systems"], _BX["paired_differences"]
+_tau = _BC["B1prime"]["threshold"]
+_are = _BC["recalibration"]["a_recal"]
+_B1P = "GLiDRE@B1prime (dev-optimal threshold)"
+_REC = "frozen rule, a re-fitted"
+_BR = FACTS["biored"]["systems"] if "biored" in FACTS and "systems" in FACTS["biored"] else json.load(open(P2 / "paper" / "fact_extra" / "biored_result.json", encoding="utf-8"))["systems"]
+E += [
+    ("K2 KB1 Table 5 B1prime row", f"GLiDRE at {q(_tau, 2)} (dev-optimal; post hoc) & {q(_SX[_B1P]['P'])} & {q(_SX[_B1P]['R'])} & {q(_SX[_B1P]['F1'])} \\\\"),
+    ("K2 KB1 Table 5 refit row", f"CAFE, $a$ re-fitted (post hoc) & {q(_SX[_REC]['P'])} & {q(_SX[_REC]['R'])} & {q(_SX[_REC]['F1'])} \\\\"),
+    ("K2 KB1 text B1prime", f"the extractor at its BioRED development-optimal threshold ({q(_tau, 2)}, the edge of the threshold grid; F1 {q(_SX[_B1P]['F1'])})"),
+    ("K2 KB1 text refit", f"re-fitted from the BioRED training quantiles ({q(_are, 2)}) reaches {q(_SX[_REC]['F1'])}"),
+    ("K2 KB1 grid edge", "OK" if _tau == min(float(k) for k in _BC["B1prime"]["grid"]) else "not at the grid edge (drop the clause)"),
+    ("K2 KB1 Table 5 caption", f"the dev-optimal threshold is the best fixed threshold on the BioRED development documents ({q(_tau, 2)}, the edge of the grid) and the re-fitted $a$ comes from the BioRED training quantiles, both computed after the test result was known; the mirror table and closure rules are measured empty on this schema"),
+    ("K2 KB1 gates", "OK" if (abs(_SX["frozen rule"]["F1"] - _BR["frozen rule"]["F1"]) < 1e-9
+                            and abs(_SX["GLiDRE@0.3 (default threshold)"]["F1"] - _BR["GLiDRE@0.3 (B1)"]["F1"]) < 1e-9
+                            and abs(_SX["extractor backbone (no model evidence)"]["F1"] - _BR["extractor backbone (B0)"]["F1"]) < 1e-9
+                            and _BC["B1prime"]["dev_micro_F1"] == max(_BC["B1prime"]["grid"].values())
+                            and _tau == min(float(k) for k, v in _BC["B1prime"]["grid"].items() if v == max(_BC["B1prime"]["grid"].values()))
+                            and 0 < _are < 1 and _BC["B1prime"]["dev_documents"] == 100
+                            and _BC["recalibration"]["biored_train_candidates"] > 0) else "VIOLATION"),
 ]
 
 fails = [(name, exp) for name, exp in E if exp != "OK" and (exp == "VIOLATION" or exp not in body)]

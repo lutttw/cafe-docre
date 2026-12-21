@@ -1,0 +1,90 @@
+{
+ "systems": {
+  "frozen rule": {
+   "P": 0.147268,
+   "R": 0.05331,
+   "F1": 0.078283
+  },
+  "GLiDRE@0.3 (default threshold)": {
+   "P": 0.039381,
+   "R": 0.024076,
+   "F1": 0.029883
+  },
+  "GLiDRE@B1prime (dev-optimal threshold)": {
+   "P": 0.028842,
+   "R": 0.052451,
+   "F1": 0.037218
+  },
+  "extractor backbone (no model evidence)": {
+   "P": 0.084848,
+   "R": 0.012038,
+   "F1": 0.021084
+  },
+  "frozen rule, a re-fitted": {
+   "P": 0.138767,
+   "R": 0.05417,
+   "F1": 0.077922
+  },
+  "extractor backbone, a re-fitted": {
+   "P": 0.07767,
+   "R": 0.013758,
+   "F1": 0.023375
+  }
+ },
+ "paired_differences": {
+  "frozen rule minus GLiDRE@B1prime (dev-optimal threshold)": {
+   "point": 0.041065,
+   "ci": [
+    0.015801,
+    0.067489
+   ]
+  },
+  "frozen rule minus GLiDRE@0.3 (default threshold)": {
+   "point": 0.0484,
+   "ci": [
+    0.028473,
+    0.072042
+   ]
+  },
+  "frozen rule, a re-fitted minus frozen rule": {
+   "point": -0.000361,
+   "ci": [
+    -0.002188,
+    0.002593
+   ]
+  },
+  "frozen rule, a re-fitted minus GLiDRE@B1prime (dev-optimal threshold)": {
+   "point": 0.040704,
+   "ci": [
+    0.015872,
+    0.067332
+   ]
+  },
+  "frozen rule, a re-fitted minus extractor backbone, a re-fitted": {
+   "point": 0.054547,
+   "ci": [
+    0.035917,
+    0.075349
+   ]
+  },
+  "extractor backbone, a re-fitted minus GLiDRE@B1prime (dev-optimal threshold)": {
+   "point": -0.013843,
+   "ci": [
+    -0.029715,
+    0.001743
+   ]
+  },
+  "frozen rule minus extractor backbone (no model evidence)": {
+   "point": 0.057198,
+   "ci": [
+    0.037726,
+    0.079133
+   ]
+  }
+ },
+ "calibration": {
+  "B1prime_threshold": 0.1,
+  "a_recal": 0.524725615978241
+ },
+ "note": "post hoc, exploratory; document-level paired percentile bootstrap, 2,000 resamples, seed 0"
+}
