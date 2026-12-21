@@ -1,0 +1,827 @@
+{
+ "protocol": "EB1 sensitivity arm, step 1: Falcon3-1B zero-yield diagnosis (post-hoc, exploratory); published numbers untouched",
+ "model": "Falcon3-1B",
+ "model_id": "tiiuae/Falcon3-1B-Instruct",
+ "model_path": "E:\\hf_cache\\hub\\models--tiiuae--Falcon3-1B-Instruct\\snapshots\\28ba2251970a01dd1edc7ba7dad2eb71216ccfdf",
+ "resolved_as": "hf-cache-snapshot",
+ "dataset": "redocred",
+ "n_docs": 20,
+ "decoding": {
+  "arm": "fsm (L1+L2; redocred L3_ready=False -> rules=None)",
+  "max_new_tokens": 3000,
+  "budget_reserve": 40,
+  "temperature": 0.0,
+  "fmt": "v2"
+ },
+ "selection_rule": "pre-registered: pick the variant with the highest non-empty-doc rate whose micro precision >= 0.5 * dev reference P (pool_liveness sets.redocred.Falcon3-1B.fsm.dev_vs_gold.P); tie-break: non-empty desc, then precision desc, then v1<v2<v3; a variant with zero non-empty docs never qualifies; no qualifying variant -> EB1 aborts.",
+ "dev_reference": {
+  "pool_liveness_fsm_dev_vs_gold_P": 0.0,
+  "precision_threshold": 0.0,
+  "pool_liveness_cell": {
+   "docs_with_output": 100,
+   "triples": 5,
+   "mean_per_doc": 0.05,
+   "empty_raw_outputs": 99,
+   "error_rows": 0,
+   "dev_vs_gold": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   }
+  }
+ },
+ "caveat": "vacuous precision gate: dev reference P is 0.0, so the >= 0.5*ref condition cannot reject; selection is effectively decided by the non-empty rate",
+ "variants": {
+  "v0": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0
+  },
+  "v1": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0
+  },
+  "v2": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0
+  },
+  "v3": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0
+  }
+ },
+ "per_variant_detail": {
+  "v0": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0,
+   "per_doc": {
+    "0": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.7,
+     "fsm_finished": true,
+     "error": null
+    },
+    "1": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "2": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "3": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "4": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "5": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "6": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "7": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "8": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "9": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "10": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "11": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "12": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "13": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "14": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "15": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "16": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "17": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "18": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "19": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    }
+   },
+   "raw_output_heads": {
+    "0": "[]",
+    "1": "[]",
+    "2": "[]",
+    "3": "[]",
+    "4": "[]",
+    "5": "[]",
+    "6": "[]",
+    "7": "[]",
+    "8": "[]",
+    "9": "[]",
+    "10": "[]",
+    "11": "[]",
+    "12": "[]",
+    "13": "[]",
+    "14": "[]",
+    "15": "[]",
+    "16": "[]",
+    "17": "[]",
+    "18": "[]",
+    "19": "[]"
+   }
+  },
+  "v1": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0,
+   "per_doc": {
+    "0": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "1": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "2": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "3": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "4": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "5": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "6": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "7": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "8": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "9": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "10": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "11": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "12": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "13": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "14": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "15": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "16": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "17": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "18": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "19": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    }
+   },
+   "raw_output_heads": {
+    "0": "[]",
+    "1": "[]",
+    "2": "[]",
+    "3": "[]",
+    "4": "[]",
+    "5": "[]",
+    "6": "[]",
+    "7": "[]",
+    "8": "[]",
+    "9": "[]",
+    "10": "[]",
+    "11": "[]",
+    "12": "[]",
+    "13": "[]",
+    "14": "[]",
+    "15": "[]",
+    "16": "[]",
+    "17": "[]",
+    "18": "[]",
+    "19": "[]"
+   }
+  },
+  "v2": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0,
+   "per_doc": {
+    "0": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "1": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "2": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "3": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "4": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "5": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.2,
+     "fsm_finished": true,
+     "error": null
+    },
+    "6": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "7": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "8": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "9": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "10": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "11": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "12": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "13": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "14": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "15": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "16": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.2,
+     "fsm_finished": true,
+     "error": null
+    },
+    "17": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "18": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "19": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.2,
+     "fsm_finished": true,
+     "error": null
+    }
+   },
+   "raw_output_heads": {
+    "0": "[]",
+    "1": "[]",
+    "2": "[]",
+    "3": "[]",
+    "4": "[]",
+    "5": "[]",
+    "6": "[]",
+    "7": "[]",
+    "8": "[]",
+    "9": "[]",
+    "10": "[]",
+    "11": "[]",
+    "12": "[]",
+    "13": "[]",
+    "14": "[]",
+    "15": "[]",
+    "16": "[]",
+    "17": "[]",
+    "18": "[]",
+    "19": "[]"
+   }
+  },
+  "v3": {
+   "n_docs": 20,
+   "nonempty_docs": 0,
+   "nonempty_rate": 0.0,
+   "n_triples": 0,
+   "n_errors": 0,
+   "micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 853,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0
+   },
+   "mean_gen_tokens": 2.0,
+   "per_doc": {
+    "0": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "1": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "2": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "3": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "4": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "5": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "6": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "7": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "8": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "9": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "10": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "11": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "12": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "13": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "14": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "15": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "16": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "17": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "18": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    },
+    "19": {
+     "n_pred": 0,
+     "gen_tokens": 2,
+     "wall_s": 0.1,
+     "fsm_finished": true,
+     "error": null
+    }
+   },
+   "raw_output_heads": {
+    "0": "[]",
+    "1": "[]",
+    "2": "[]",
+    "3": "[]",
+    "4": "[]",
+    "5": "[]",
+    "6": "[]",
+    "7": "[]",
+    "8": "[]",
+    "9": "[]",
+    "10": "[]",
+    "11": "[]",
+    "12": "[]",
+    "13": "[]",
+    "14": "[]",
+    "15": "[]",
+    "16": "[]",
+    "17": "[]",
+    "18": "[]",
+    "19": "[]"
+   }
+  }
+ },
+ "selection": {
+  "qualifying": [],
+  "chosen": null,
+  "reason": "no variant reached >= 1 non-empty doc with precision >= threshold -> EB1 aborts"
+ }
+}

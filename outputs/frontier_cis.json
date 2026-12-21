@@ -1,0 +1,110 @@
+{
+ "cafe_minus_mirror": {
+  "rdhold2": {
+   "v1_F1": 0.1968,
+   "backbone_F1": 0.1702,
+   "tau=0.25": {
+    "mirror_F1": 0.2006,
+    "v1_minus_mirror_ci": [
+     -0.0141,
+     0.0067
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.0429,
+     -0.0174
+    ]
+   },
+   "tau=0.3": {
+    "mirror_F1": 0.1985,
+    "v1_minus_mirror_ci": [
+     -0.0113,
+     0.009
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.0407,
+     -0.0157
+    ]
+   },
+   "tau=0.35": {
+    "mirror_F1": 0.1972,
+    "v1_minus_mirror_ci": [
+     -0.0099,
+     0.0092
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.0385,
+     -0.0151
+    ]
+   },
+   "tau=0.4": {
+    "mirror_F1": 0.1917,
+    "v1_minus_mirror_ci": [
+     -0.0038,
+     0.0139
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.032,
+     -0.0108
+    ]
+   }
+  },
+  "rdhold3": {
+   "v1_F1": 0.2043,
+   "backbone_F1": 0.1716,
+   "tau=0.25": {
+    "mirror_F1": 0.1861,
+    "v1_minus_mirror_ci": [
+     0.0079,
+     0.0278
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.0251,
+     -0.0041
+    ]
+   },
+   "tau=0.3": {
+    "mirror_F1": 0.1892,
+    "v1_minus_mirror_ci": [
+     0.0054,
+     0.0244
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.0276,
+     -0.0083
+    ]
+   },
+   "tau=0.35": {
+    "mirror_F1": 0.1894,
+    "v1_minus_mirror_ci": [
+     0.005,
+     0.024
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.0275,
+     -0.0089
+    ]
+   },
+   "tau=0.4": {
+    "mirror_F1": 0.1855,
+    "v1_minus_mirror_ci": [
+     0.0099,
+     0.0271
+    ],
+    "backbone_minus_mirror_ci": [
+     -0.022,
+     -0.0064
+    ]
+   }
+  }
+ },
+ "holdout3_extra": {
+  "frozen rule (+mirror) - frozen rule, no mirror (B6)": [
+   0.0145,
+   0.0267
+  ],
+  "frozen rule (+mirror) - GLiDRE@0.4 (B1b)": [
+   0.0316,
+   0.0559
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+templates: 96 relations (parsed from exp_baseline_nli.py) | model MoritzLaurer/mDeBERTa-v3-base-mnli-xnli | window 300/220
+145 docs, 52657 candidates, 59276 (window, hypothesis) pairs; tokens/doc mean 203; docs with more than one window: 10
+  0/59276 pairs in 4s  (eta 4425 min)
+  3200/59276 pairs in 281s  (eta 82 min)
+  6400/59276 pairs in 575s  (eta 79 min)
+  9600/59276 pairs in 922s  (eta 79 min)
+  12800/59276 pairs in 1211s  (eta 73 min)
+  16000/59276 pairs in 1546s  (eta 70 min)
+  19200/59276 pairs in 1836s  (eta 64 min)
+  22400/59276 pairs in 2277s  (eta 62 min)
+  25600/59276 pairs in 2616s  (eta 57 min)
+  28800/59276 pairs in 2997s  (eta 53 min)
+  32000/59276 pairs in 3322s  (eta 47 min)
+  35200/59276 pairs in 3713s  (eta 42 min)
+  38400/59276 pairs in 4062s  (eta 37 min)
+  41600/59276 pairs in 4308s  (eta 31 min)
+  44800/59276 pairs in 4619s  (eta 25 min)
+  48000/59276 pairs in 4856s  (eta 19 min)
+  51200/59276 pairs in 5233s  (eta 14 min)
+  54400/59276 pairs in 5627s  (eta 8 min)
+  57600/59276 pairs in 6160s  (eta 3 min)
+written rdhold3_145_nli.json: 52657 candidates, 59276 pairs, 6373s on cpu

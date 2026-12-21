@@ -1,0 +1,15 @@
+# CAFE evidence chain (release staging)
+
+This directory is the staged content of the public repository accompanying the paper
+`Label-Free Document-Level Relation Extraction by Candidate-Aware Evidence Fusion with
+Small-Model Consensus`. It is staged locally; the author pushes it to GitHub before submission.
+
+Layout: preregistration/ (the written preregistration and amendments A-F, including B's same-day
+revocation), rule/ (fingerprinted reference implementations of the frozen rule and the closure rules,
+plus the post-hoc corrected-closure variants), scripts/ (generation, scoring and analysis code,
+including the number auditor), outputs/ (per-document counts, scoring results and every derived
+artifact the manuscript numbers come from), logs/ (scoring, verification and smoke logs),
+exposure/ (q1val sample, exemplar documents, removed-document lists), views/ (per-model compressed
+view outputs and the extractor score files; regenerate any number with scripts/ + outputs/).
+
+Fingerprints: frozen_rule.py 4e62239597a374cb, closure_rule.py 84d8676675982c4a.

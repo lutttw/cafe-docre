@@ -1,0 +1,21 @@
+train+dev gold triples (entity level): 3611
+
+mirror table (per relation):
+  COMPARE        n=  189 | reverse (same relation) also gold: 6 | reverse pair carries any gold relation: 8
+  CONJUNCTION    n=  450 | reverse (same relation) also gold: 2 | reverse pair carries any gold relation: 4
+  EVALUATE-FOR   n=  351 | reverse (same relation) also gold: 0 | reverse pair carries any gold relation: 2
+  FEATURE-OF     n=  203 | reverse (same relation) also gold: 0 | reverse pair carries any gold relation: 0
+  HYPONYM-OF     n=  342 | reverse (same relation) also gold: 0 | reverse pair carries any gold relation: 0
+  PART-OF        n=  203 | reverse (same relation) also gold: 0 | reverse pair carries any gold relation: 1
+  USED-FOR       n= 1873 | reverse (same relation) also gold: 4 | reverse pair carries any gold relation: 9
+  TOTAL: reverse also gold (same relation): 12 / 3611; reverse pair with any gold relation: 24 / 3611 (0.66%; highest single relation USED-FOR 0.5%; Re-DocRED admitted entries at 33-100%)
+
+closure candidates measured on the gold of train+dev (triggered = triples the rule would add; precision = share that are gold):
+  transitivity HYPONYM-OF                  triggered=    2 gold=   0 precision=0.0
+  transitivity PART-OF                     triggered=    9 gold=   0 precision=0.0
+  inverse of HYPONYM-OF -> HYPONYM-OF      triggered=  342 gold=   0 precision=0.0
+  inverse of PART-OF -> PART-OF            triggered=  203 gold=   0 precision=0.0
+  inverse of COMPARE -> COMPARE            triggered=  183 gold=   0 precision=0.0
+  inverse of CONJUNCTION -> CONJUNCTION    triggered=  448 gold=   0 precision=0.0
+
+paper/fact_extra/scierc_components.json written: mirror table EMPTY, closure rules EMPTY

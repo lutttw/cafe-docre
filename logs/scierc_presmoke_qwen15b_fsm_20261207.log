@@ -1,0 +1,18 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    46856, E:\zcode\ICML\research\env_py312\python.exe
+    46652, E:\zcode\ICML\research\env_py312\python.exe
+[preflight] --allow-zombies given; starting anyway
+  [sciercdev/fsm/doc0] 487tok 16.3s gold=14
+  [sciercdev/fsm/doc1] 39tok 1.2s gold=0
+  [sciercdev/fsm/doc2] 198tok 5.8s gold=8
+  [sciercdev/fsm/doc3] 477tok 13.9s gold=5
+  [sciercdev/fsm/doc4] 117tok 3.4s gold=4
+  [sciercdev/fsm/doc5] 244tok 7.0s gold=7
+  [sciercdev/fsm/doc6] 78tok 2.3s gold=8
+  [sciercdev/fsm/doc7] 249tok 7.3s gold=9
+  [sciercdev/fsm/doc8] 134tok 4.0s gold=2
+  [sciercdev/fsm/doc9] 249tok 7.3s gold=6
+[done] sciercdev/fsm: +10 docs -> sciercdev__fsm.jsonl

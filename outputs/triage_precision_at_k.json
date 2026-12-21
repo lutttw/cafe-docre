@@ -1,0 +1,153 @@
+{
+ "batch2": {
+  "set": "batch2 (100 docs)",
+  "n_kept": 1804,
+  "n_correct": 520,
+  "overall_P": 0.2882,
+  "curve": [
+   {
+    "k_frac": 0.05,
+    "n": 91,
+    "precision": 0.7253,
+    "tp_share": 0.1269,
+    "reviews_per_correct": 1.38
+   },
+   {
+    "k_frac": 0.1,
+    "n": 181,
+    "precision": 0.5967,
+    "tp_share": 0.2077,
+    "reviews_per_correct": 1.68
+   },
+   {
+    "k_frac": 0.25,
+    "n": 451,
+    "precision": 0.4146,
+    "tp_share": 0.3596,
+    "reviews_per_correct": 2.41
+   },
+   {
+    "k_frac": 0.5,
+    "n": 902,
+    "precision": 0.3315,
+    "tp_share": 0.575,
+    "reviews_per_correct": 3.02
+   },
+   {
+    "k_frac": 0.75,
+    "n": 1353,
+    "precision": 0.3149,
+    "tp_share": 0.8192,
+    "reviews_per_correct": 3.18
+   },
+   {
+    "k_frac": 1.0,
+    "n": 1804,
+    "precision": 0.2882,
+    "tp_share": 1.0,
+    "reviews_per_correct": 3.47
+   }
+  ]
+ },
+ "batch3": {
+  "set": "batch3 (145 docs)",
+  "n_kept": 2405,
+  "n_correct": 747,
+  "overall_P": 0.3106,
+  "curve": [
+   {
+    "k_frac": 0.05,
+    "n": 121,
+    "precision": 0.7273,
+    "tp_share": 0.1178,
+    "reviews_per_correct": 1.38
+   },
+   {
+    "k_frac": 0.1,
+    "n": 241,
+    "precision": 0.6266,
+    "tp_share": 0.2021,
+    "reviews_per_correct": 1.6
+   },
+   {
+    "k_frac": 0.25,
+    "n": 602,
+    "precision": 0.4651,
+    "tp_share": 0.3748,
+    "reviews_per_correct": 2.15
+   },
+   {
+    "k_frac": 0.5,
+    "n": 1203,
+    "precision": 0.3591,
+    "tp_share": 0.5783,
+    "reviews_per_correct": 2.78
+   },
+   {
+    "k_frac": 0.75,
+    "n": 1804,
+    "precision": 0.332,
+    "tp_share": 0.8019,
+    "reviews_per_correct": 3.01
+   },
+   {
+    "k_frac": 1.0,
+    "n": 2405,
+    "precision": 0.3106,
+    "tp_share": 1.0,
+    "reviews_per_correct": 3.22
+   }
+  ]
+ },
+ "scierc": {
+  "set": "scierc (100 docs)",
+  "n_kept": 1634,
+  "n_correct": 272,
+  "overall_P": 0.1665,
+  "curve": [
+   {
+    "k_frac": 0.05,
+    "n": 82,
+    "precision": 0.2561,
+    "tp_share": 0.0772,
+    "reviews_per_correct": 3.9
+   },
+   {
+    "k_frac": 0.1,
+    "n": 164,
+    "precision": 0.2378,
+    "tp_share": 0.1434,
+    "reviews_per_correct": 4.21
+   },
+   {
+    "k_frac": 0.25,
+    "n": 409,
+    "precision": 0.2445,
+    "tp_share": 0.3676,
+    "reviews_per_correct": 4.09
+   },
+   {
+    "k_frac": 0.5,
+    "n": 817,
+    "precision": 0.1763,
+    "tp_share": 0.5294,
+    "reviews_per_correct": 5.67
+   },
+   {
+    "k_frac": 0.75,
+    "n": 1226,
+    "precision": 0.1778,
+    "tp_share": 0.8015,
+    "reviews_per_correct": 5.62
+   },
+   {
+    "k_frac": 1.0,
+    "n": 1634,
+    "precision": 0.1665,
+    "tp_share": 1.0,
+    "reviews_per_correct": 6.01
+   }
+  ]
+ },
+ "protocol": "kept triples ordered by extractor score desc (s=0 mirror/unscored last; ties by (doc,triple)); k = ceil(k * kept); post-hoc exploratory, not preregistered"
+}

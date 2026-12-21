@@ -1,0 +1,316 @@
+{
+ "rows": [
+  {
+   "model": "Falcon3-1B",
+   "hours": 0.25,
+   "rows": 300,
+   "per_view_hours": [
+    0.09,
+    0.11,
+    0.05
+   ],
+   "file_mtimes": [
+    "11-05 08:42",
+    "11-05 08:48",
+    "11-05 08:52"
+   ],
+   "rank_by_time": 1,
+   "selected": true
+  },
+  {
+   "model": "Qwen2.5-0.5B",
+   "hours": 1.97,
+   "rows": 300,
+   "per_view_hours": [
+    0.77,
+    0.69,
+    0.52
+   ],
+   "file_mtimes": [
+    "11-04 14:50",
+    "11-04 15:32",
+    "11-04 16:03"
+   ],
+   "rank_by_time": 2,
+   "selected": true
+  },
+  {
+   "model": "Qwen2.5-1.5B",
+   "hours": 2.16,
+   "rows": 300,
+   "per_view_hours": [
+    0.49,
+    0.68,
+    0.99
+   ],
+   "file_mtimes": [
+    "11-04 22:18",
+    "11-04 22:59",
+    "11-04 23:59"
+   ],
+   "rank_by_time": 3,
+   "selected": true
+  },
+  {
+   "model": "Qwen2.5-7B",
+   "hours": 3.61,
+   "rows": 300,
+   "per_view_hours": [
+    1.86,
+    0.86,
+    0.89
+   ],
+   "file_mtimes": [
+    "11-13 15:33",
+    "11-13 16:25",
+    "11-13 17:19"
+   ],
+   "rank_by_time": 4,
+   "selected": true
+  },
+  {
+   "model": "GLM-4-9B",
+   "hours": 4.13,
+   "rows": 300,
+   "per_view_hours": [
+    3.39,
+    0.22,
+    0.51
+   ],
+   "file_mtimes": [
+    "11-24 04:46",
+    "11-24 04:59",
+    "11-24 05:31"
+   ],
+   "rank_by_time": 5,
+   "selected": false
+  },
+  {
+   "model": "Gemma3-4b",
+   "hours": 5.28,
+   "rows": 300,
+   "per_view_hours": [
+    2.6,
+    1.07,
+    1.61
+   ],
+   "file_mtimes": [
+    "11-07 19:17",
+    "11-07 20:21",
+    "11-07 21:58"
+   ],
+   "rank_by_time": 6,
+   "selected": true
+  },
+  {
+   "model": "Phi-4-mini",
+   "hours": 5.45,
+   "rows": 300,
+   "per_view_hours": [
+    3.05,
+    1.33,
+    1.08
+   ],
+   "file_mtimes": [
+    "11-12 00:57",
+    "11-12 02:17",
+    "11-12 03:22"
+   ],
+   "rank_by_time": 7,
+   "selected": true
+  },
+  {
+   "model": "Falcon3-7B",
+   "hours": 6.29,
+   "rows": 300,
+   "per_view_hours": [
+    2.38,
+    1.69,
+    2.21
+   ],
+   "file_mtimes": [
+    "11-14 08:42",
+    "11-14 10:24",
+    "11-14 21:13"
+   ],
+   "rank_by_time": 8,
+   "selected": true
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "hours": 6.78,
+   "rows": 300,
+   "per_view_hours": [
+    2.65,
+    2.11,
+    2.01
+   ],
+   "file_mtimes": [
+    "11-05 03:36",
+    "11-05 05:43",
+    "11-05 07:45"
+   ],
+   "rank_by_time": 9,
+   "selected": false
+  },
+  {
+   "model": "Llama-3.1-8B",
+   "hours": 7.26,
+   "rows": 300,
+   "per_view_hours": [
+    2.58,
+    2.16,
+    2.52
+   ],
+   "file_mtimes": [
+    "11-20 02:07",
+    "11-20 04:17",
+    "11-20 06:48"
+   ],
+   "rank_by_time": 10,
+   "selected": false
+  },
+  {
+   "model": "deepseek-coder",
+   "hours": 7.5,
+   "rows": 300,
+   "per_view_hours": [
+    3.77,
+    2.67,
+    1.07
+   ],
+   "file_mtimes": [
+    "11-12 18:50",
+    "11-12 21:56",
+    "11-12 23:01"
+   ],
+   "rank_by_time": 11,
+   "selected": true
+  },
+  {
+   "model": "Qwen2.5-3B",
+   "hours": 8.46,
+   "rows": 300,
+   "per_view_hours": [
+    3.87,
+    2.64,
+    1.95
+   ],
+   "file_mtimes": [
+    "11-05 19:38",
+    "11-05 22:16",
+    "11-06 00:14"
+   ],
+   "rank_by_time": 12,
+   "selected": false
+  },
+  {
+   "model": "Qwen3-8B",
+   "hours": 9.09,
+   "rows": 300,
+   "per_view_hours": [
+    3.51,
+    2.54,
+    3.04
+   ],
+   "file_mtimes": [
+    "11-17 13:17",
+    "11-17 18:34",
+    "11-18 01:24"
+   ],
+   "rank_by_time": 13,
+   "selected": false
+  },
+  {
+   "model": "Falcon3-3B",
+   "hours": 9.12,
+   "rows": 300,
+   "per_view_hours": [
+    3.25,
+    2.55,
+    3.32
+   ],
+   "file_mtimes": [
+    "11-06 20:47",
+    "11-06 23:20",
+    "11-07 02:40"
+   ],
+   "rank_by_time": 14,
+   "selected": false
+  },
+  {
+   "model": "Gemma3-1b",
+   "hours": 10.52,
+   "rows": 300,
+   "per_view_hours": [
+    1.9,
+    4.35,
+    4.26
+   ],
+   "file_mtimes": [
+    "11-05 01:49",
+    "11-05 06:10",
+    "11-05 10:27"
+   ],
+   "rank_by_time": 15,
+   "selected": false
+  },
+  {
+   "model": "Llama-3.2-3B",
+   "hours": 15.34,
+   "rows": 300,
+   "per_view_hours": [
+    3.2,
+    7.57,
+    4.57
+   ],
+   "file_mtimes": [
+    "11-06 06:27",
+    "11-06 14:01",
+    "11-06 18:36"
+   ],
+   "rank_by_time": 16,
+   "selected": false
+  },
+  {
+   "model": "Mistral-Nemo",
+   "hours": 15.74,
+   "rows": 300,
+   "per_view_hours": [
+    8.24,
+    3.38,
+    4.13
+   ],
+   "file_mtimes": [
+    "11-25 09:18",
+    "11-25 12:42",
+    "11-25 16:50"
+   ],
+   "rank_by_time": 17,
+   "selected": false
+  }
+ ],
+ "total_hours_all17": 118.95,
+ "pool8_hours": 32.51,
+ "shortest8_hours": 29.14,
+ "rule_17to8_reproduces": false,
+ "rule_16to8_reproduces_given_glm_excluded": false,
+ "swaps_17to8": {
+  "in_pool_not_shortest8": [
+   "deepseek-coder"
+  ],
+  "shortest8_not_in_pool": [
+   "GLM-4-9B"
+  ]
+ },
+ "swaps_16to8_given_glm_excluded": {
+  "in_pool_not_shortest8_of_16": [
+   "deepseek-coder"
+  ],
+  "shortest8_of_16_not_in_pool": [
+   "Llama-3.2-1B"
+  ]
+ },
+ "author_ruling_2026_12_21": "GLM-4-9B cannot be used in this project (author statement, 2026-12-21)",
+ "preregistered_shorthand": "the eight with the shortest generation time (~32 GPU h vs ~119 h for all seventeen)"
+}

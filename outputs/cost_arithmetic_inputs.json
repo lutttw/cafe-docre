@@ -1,0 +1,85 @@
+{
+ "note": "post-hoc arithmetic on already-reported numbers; gold-entity rows use batch 2 (100 docs, 3,481 gold); deployment rows use the 100-doc predicted-entity measurement; extractor-alone kept count derived from P/R",
+ "gpu_minutes_per_doc": 18.56,
+ "gold_per_doc": 34.81,
+ "points": {
+  "CAFE default (gold entities)": {
+   "kept": 1804,
+   "correct": 520,
+   "readings_per_correct": 3.47,
+   "gpu_minutes_per_correct": 3.57,
+   "correct_per_doc": 5.2,
+   "gold_coverage": 0.1494
+  },
+  "CAFE wide (a=0.30, kappa=3)": {
+   "kept": 3172,
+   "correct": 691,
+   "readings_per_correct": 4.59,
+   "gpu_minutes_per_correct": 2.69,
+   "correct_per_doc": 6.91,
+   "gold_coverage": 0.1985
+  },
+  "extractor alone (GLiDRE@0.3)": {
+   "kept": 4745,
+   "correct": 675,
+   "readings_per_correct": 7.03,
+   "gpu_minutes_per_correct": 2.75,
+   "correct_per_doc": 6.75,
+   "gold_coverage": 0.1939
+  },
+  "CAFE default (deployment, NER)": {
+   "kept": 520,
+   "correct": 142,
+   "readings_per_correct": 3.66,
+   "gpu_minutes_per_correct": 13.07,
+   "correct_per_doc": 1.42,
+   "gold_coverage": 0.0408
+  },
+  "extractor alone (deployment, NER)": {
+   "kept": 1048,
+   "correct": 159,
+   "readings_per_correct": 6.59,
+   "gpu_minutes_per_correct": 11.68,
+   "correct_per_doc": 1.59,
+   "gold_coverage": 0.0457
+  }
+ },
+ "annotation_cost_per_triple_at_T_doc": {
+  "30": 0.86,
+  "60": 1.72,
+  "120": 3.45,
+  "180": 5.17
+ },
+ "break_even_reading_time_min": {
+  "CAFE default (gold entities)": {
+   "T_doc=30": -0.78,
+   "T_doc=60": -0.53,
+   "T_doc=120": -0.03,
+   "T_doc=180": 0.46
+  },
+  "CAFE wide (a=0.30, kappa=3)": {
+   "T_doc=30": -0.4,
+   "T_doc=60": -0.21,
+   "T_doc=120": 0.17,
+   "T_doc=180": 0.54
+  },
+  "extractor alone (GLiDRE@0.3)": {
+   "T_doc=30": -0.27,
+   "T_doc=60": -0.15,
+   "T_doc=120": 0.1,
+   "T_doc=180": 0.34
+  },
+  "CAFE default (deployment, NER)": {
+   "T_doc=30": -3.34,
+   "T_doc=60": -3.1,
+   "T_doc=120": -2.63,
+   "T_doc=180": -2.16
+  },
+  "extractor alone (deployment, NER)": {
+   "T_doc=30": -1.64,
+   "T_doc=60": -1.51,
+   "T_doc=120": -1.25,
+   "T_doc=180": -0.99
+  }
+ }
+}

@@ -1,0 +1,2 @@
+startup check: total SciERC rows now = 0 (test 0 + reference 0); target 2880
+23:01:39 rows=0/2880 test=0/24 ref=0/24 Qwen2.5-7B_sciercref/PA+FS running gpu=[9.0, 19.58]

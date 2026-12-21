@@ -1,0 +1,26 @@
+  0/42721 pairs in 4s
+  2400/42721 pairs in 279s
+  4800/42721 pairs in 547s
+  7200/42721 pairs in 833s
+  9600/42721 pairs in 1223s
+  12000/42721 pairs in 1645s
+  14400/42721 pairs in 2073s
+  16800/42721 pairs in 2456s
+  19200/42721 pairs in 2757s
+  21600/42721 pairs in 3110s
+  24000/42721 pairs in 3429s
+  26400/42721 pairs in 3773s
+  28800/42721 pairs in 4015s
+  31200/42721 pairs in 4273s
+  33600/42721 pairs in 4433s
+  36000/42721 pairs in 4673s
+  38400/42721 pairs in 4860s
+  40800/42721 pairs in 5072s
+NLI scores written E:\WorkBuddy\鍙傝�冩枃鐚В璇籠paper2_constrained_decoding\results\glidre_zero_shot\redocred100_nli.json (36330 candidates, 42721 pairs, 5290s on cpu)
+Traceback (most recent call last):
+  File "E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\src\exp_baseline_nli.py", line 174, in <module>
+    gl = run_cv(lambda ds, t: {d: {x for x, (s, n) in feats[d].items() if s >= t} for d in ds}, [0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.6], gold)
+  File "E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\src\exp_baseline_nli.py", line 141, in run_cv
+    for seed in range(seeds):
+                ~~~~~^^^^^^^
+TypeError: 'dict' object cannot be interpreted as an integer

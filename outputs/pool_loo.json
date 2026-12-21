@@ -1,0 +1,505 @@
+{
+ "note": "leave-one-model-out on both confirmation batches; cached views; post-hoc, exploratory; scoring code identical to the registered run (validate_holdout.main), only the pool shortened",
+ "batches": {
+  "rdhold2": {
+   "full_pool": {
+    "frozen rule (+mirror)": {
+     "F1": 0.196783,
+     "diff_vs_B1_ci": [
+      0.013322,
+      0.052891
+     ],
+     "diff_vs_B0_ci": [
+      0.018122,
+      0.035881
+     ],
+     "diff_vs_B2_ci": [
+      0.055687,
+      0.108465
+     ],
+     "diff_vs_B3_ci": [
+      0.037186,
+      0.064086
+     ]
+    },
+    "extractor backbone (B0)": {
+     "F1": 0.170248,
+     "diff_vs_B1_ci": [
+      -0.014792,
+      0.027626
+     ]
+    },
+    "GLiDRE@0.3 (B1)": {
+     "F1": 0.164114
+    },
+    "frozen rule + closure (v1.1)": {
+     "F1": 0.214312,
+     "diff_vs_B1_ci": [
+      0.028079,
+      0.07276
+     ],
+     "diff_vs_B0_ci": [
+      0.03116,
+      0.05775
+     ],
+     "diff_vs_v1_ci": [
+      0.010245,
+      0.025572
+     ]
+    }
+   },
+   "loo": {
+    "Falcon3-1B": {
+     "F1": 0.196783,
+     "P": 0.288248,
+     "R": 0.149382,
+     "dF1_vs_full": 0.0,
+     "diff_vs_B1_ci": [
+      0.013322,
+      0.052891
+     ],
+     "diff_vs_B0_ci": [
+      0.018122,
+      0.035881
+     ],
+     "closure_vs_v1_ci": [
+      0.010245,
+      0.025572
+     ],
+     "closure_vs_B1_ci": [
+      0.028079,
+      0.07276
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Qwen2.5-0.5B": {
+     "F1": 0.196821,
+     "P": 0.288408,
+     "R": 0.149382,
+     "dF1_vs_full": 3.7e-05,
+     "diff_vs_B1_ci": [
+      0.013323,
+      0.052969
+     ],
+     "diff_vs_B0_ci": [
+      0.018129,
+      0.035893
+     ],
+     "closure_vs_v1_ci": [
+      0.010248,
+      0.025576
+     ],
+     "closure_vs_B1_ci": [
+      0.028143,
+      0.072883
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Qwen2.5-1.5B": {
+     "F1": 0.19578,
+     "P": 0.289326,
+     "R": 0.147946,
+     "dF1_vs_full": -0.001003,
+     "diff_vs_B1_ci": [
+      0.012299,
+      0.052033
+     ],
+     "diff_vs_B0_ci": [
+      0.017145,
+      0.034274
+     ],
+     "closure_vs_v1_ci": [
+      0.01005,
+      0.025358
+     ],
+     "closure_vs_B1_ci": [
+      0.026541,
+      0.072171
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Qwen2.5-7B": {
+     "F1": 0.189388,
+     "P": 0.290553,
+     "R": 0.140477,
+     "dF1_vs_full": -0.007395,
+     "diff_vs_B1_ci": [
+      0.006534,
+      0.045344
+     ],
+     "diff_vs_B0_ci": [
+      0.011987,
+      0.027153
+     ],
+     "closure_vs_v1_ci": [
+      0.008065,
+      0.022164
+     ],
+     "closure_vs_B1_ci": [
+      0.01722,
+      0.063183
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Gemma3-4b": {
+     "F1": 0.19196,
+     "P": 0.290454,
+     "R": 0.14335,
+     "dF1_vs_full": -0.004823,
+     "diff_vs_B1_ci": [
+      0.007898,
+      0.049088
+     ],
+     "diff_vs_B0_ci": [
+      0.013825,
+      0.030373
+     ],
+     "closure_vs_v1_ci": [
+      0.010026,
+      0.026045
+     ],
+     "closure_vs_B1_ci": [
+      0.02217,
+      0.069242
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Phi-4-mini": {
+     "F1": 0.195586,
+     "P": 0.289577,
+     "R": 0.147659,
+     "dF1_vs_full": -0.001197,
+     "diff_vs_B1_ci": [
+      0.012464,
+      0.052032
+     ],
+     "diff_vs_B0_ci": [
+      0.017081,
+      0.034445
+     ],
+     "closure_vs_v1_ci": [
+      0.009742,
+      0.025639
+     ],
+     "closure_vs_B1_ci": [
+      0.026336,
+      0.07125
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Falcon3-7B": {
+     "F1": 0.193561,
+     "P": 0.28733,
+     "R": 0.145935,
+     "dF1_vs_full": -0.003223,
+     "diff_vs_B1_ci": [
+      0.009758,
+      0.050282
+     ],
+     "diff_vs_B0_ci": [
+      0.015305,
+      0.032454
+     ],
+     "closure_vs_v1_ci": [
+      0.010389,
+      0.026062
+     ],
+     "closure_vs_B1_ci": [
+      0.024313,
+      0.070459
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "deepseek-coder": {
+     "F1": 0.195094,
+     "P": 0.293034,
+     "R": 0.146222,
+     "dF1_vs_full": -0.001689,
+     "diff_vs_B1_ci": [
+      0.011581,
+      0.051694
+     ],
+     "diff_vs_B0_ci": [
+      0.016965,
+      0.033456
+     ],
+     "closure_vs_v1_ci": [
+      0.00892,
+      0.024227
+     ],
+     "closure_vs_B1_ci": [
+      0.024234,
+      0.070357
+     ],
+     "backbone_F1": 0.170248,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    }
+   }
+  },
+  "rdhold3": {
+   "full_pool": {
+    "frozen rule (+mirror)": {
+     "F1": 0.204294,
+     "diff_vs_B1_ci": [
+      0.031517,
+      0.059585
+     ],
+     "diff_vs_B0_ci": [
+      0.024431,
+      0.042491
+     ],
+     "diff_vs_B2_ci": [
+      0.078687,
+      0.114179
+     ],
+     "diff_vs_B3_ci": [
+      0.032808,
+      0.053661
+     ]
+    },
+    "extractor backbone (B0)": {
+     "F1": 0.171591,
+     "diff_vs_B1_ci": [
+      -0.001346,
+      0.02716
+     ]
+    },
+    "GLiDRE@0.3 (B1)": {
+     "F1": 0.158689
+    },
+    "frozen rule + closure (v1.1)": {
+     "F1": 0.221297,
+     "diff_vs_B1_ci": [
+      0.046332,
+      0.079534
+     ],
+     "diff_vs_B0_ci": [
+      0.037719,
+      0.063679
+     ],
+     "diff_vs_v1_ci": [
+      0.009265,
+      0.027821
+     ]
+    }
+   },
+   "loo": {
+    "Falcon3-1B": {
+     "F1": 0.204294,
+     "P": 0.310603,
+     "R": 0.1522,
+     "dF1_vs_full": 0.0,
+     "diff_vs_B1_ci": [
+      0.031517,
+      0.059585
+     ],
+     "diff_vs_B0_ci": [
+      0.024431,
+      0.042491
+     ],
+     "closure_vs_v1_ci": [
+      0.009265,
+      0.027821
+     ],
+     "closure_vs_B1_ci": [
+      0.046332,
+      0.079534
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Qwen2.5-0.5B": {
+     "F1": 0.204322,
+     "P": 0.310732,
+     "R": 0.1522,
+     "dF1_vs_full": 2.8e-05,
+     "diff_vs_B1_ci": [
+      0.031606,
+      0.059615
+     ],
+     "diff_vs_B0_ci": [
+      0.024438,
+      0.042547
+     ],
+     "closure_vs_v1_ci": [
+      0.009266,
+      0.027822
+     ],
+     "closure_vs_B1_ci": [
+      0.046372,
+      0.079535
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Qwen2.5-1.5B": {
+     "F1": 0.201731,
+     "P": 0.309835,
+     "R": 0.149552,
+     "dF1_vs_full": -0.002562,
+     "diff_vs_B1_ci": [
+      0.028838,
+      0.057228
+     ],
+     "diff_vs_B0_ci": [
+      0.022016,
+      0.03932
+     ],
+     "closure_vs_v1_ci": [
+      0.008492,
+      0.02735
+     ],
+     "closure_vs_B1_ci": [
+      0.042946,
+      0.076384
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Qwen2.5-7B": {
+     "F1": 0.196776,
+     "P": 0.315222,
+     "R": 0.143032,
+     "dF1_vs_full": -0.007517,
+     "diff_vs_B1_ci": [
+      0.024599,
+      0.051324
+     ],
+     "diff_vs_B0_ci": [
+      0.017936,
+      0.033259
+     ],
+     "closure_vs_v1_ci": [
+      0.01009,
+      0.022427
+     ],
+     "closure_vs_B1_ci": [
+      0.038961,
+      0.068279
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Gemma3-4b": {
+     "F1": 0.199944,
+     "P": 0.318627,
+     "R": 0.145681,
+     "dF1_vs_full": -0.00435,
+     "diff_vs_B1_ci": [
+      0.026835,
+      0.055122
+     ],
+     "diff_vs_B0_ci": [
+      0.020952,
+      0.036943
+     ],
+     "closure_vs_v1_ci": [
+      0.008168,
+      0.019093
+     ],
+     "closure_vs_B1_ci": [
+      0.038307,
+      0.069956
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Phi-4-mini": {
+     "F1": 0.201411,
+     "P": 0.313658,
+     "R": 0.148329,
+     "dF1_vs_full": -0.002883,
+     "diff_vs_B1_ci": [
+      0.028713,
+      0.056569
+     ],
+     "diff_vs_B0_ci": [
+      0.022175,
+      0.038844
+     ],
+     "closure_vs_v1_ci": [
+      0.011138,
+      0.030346
+     ],
+     "closure_vs_B1_ci": [
+      0.045748,
+      0.078586
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "Falcon3-7B": {
+     "F1": 0.200332,
+     "P": 0.312069,
+     "R": 0.147514,
+     "dF1_vs_full": -0.003962,
+     "diff_vs_B1_ci": [
+      0.027559,
+      0.055809
+     ],
+     "diff_vs_B0_ci": [
+      0.020796,
+      0.037759
+     ],
+     "closure_vs_v1_ci": [
+      0.010421,
+      0.029303
+     ],
+     "closure_vs_B1_ci": [
+      0.042912,
+      0.076841
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    },
+    "deepseek-coder": {
+     "F1": 0.197434,
+     "P": 0.312721,
+     "R": 0.144254,
+     "dF1_vs_full": -0.006859,
+     "diff_vs_B1_ci": [
+      0.025324,
+      0.052362
+     ],
+     "diff_vs_B0_ci": [
+      0.018664,
+      0.033719
+     ],
+     "closure_vs_v1_ci": [
+      0.009108,
+      0.027481
+     ],
+     "closure_vs_B1_ci": [
+      0.039397,
+      0.072652
+     ],
+     "backbone_F1": 0.171591,
+     "primary_gate_pass": true,
+     "closure_gates_pass": true
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "note": "development-set (100 design documents) preview of the pool swap; post-hoc, exploratory; not a confirmation-batch result",
+ "pools": {
+  "registered (8)": {
+   "n_models": 8,
+   "v1": {
+    "P": 0.3423,
+    "R": 0.168,
+    "F1": 0.2254
+   },
+   "v1_1_closure": {
+    "P": 0.3579,
+    "R": 0.1885,
+    "F1": 0.247
+   },
+   "dF1_vs_registered": 0.0
+  },
+  "minus deepseek-coder (7)": {
+   "n_models": 7,
+   "v1": {
+    "P": 0.344,
+    "R": 0.162,
+    "F1": 0.2202
+   },
+   "v1_1_closure": {
+    "P": 0.3583,
+    "R": 0.1803,
+    "F1": 0.2399
+   },
+   "dF1_vs_registered": -0.0052
+  },
+  "swap: 7 + Llama-3.2-1B (8)": {
+   "n_models": 8,
+   "v1": {
+    "P": 0.3431,
+    "R": 0.1633,
+    "F1": 0.2213
+   },
+   "v1_1_closure": {
+    "P": 0.3584,
+    "R": 0.1825,
+    "F1": 0.2418
+   },
+   "dF1_vs_registered": -0.0041
+  },
+  "minus Falcon3-1B (7)": {
+   "n_models": 7,
+   "v1": {
+    "P": 0.3423,
+    "R": 0.168,
+    "F1": 0.2254
+   },
+   "v1_1_closure": {
+    "P": 0.3579,
+    "R": 0.1885,
+    "F1": 0.247
+   },
+   "dF1_vs_registered": 0.0
+  },
+  "live swap: 6 + Llama-3.2-1B (7)": {
+   "n_models": 7,
+   "v1": {
+    "P": 0.3431,
+    "R": 0.1633,
+    "F1": 0.2213
+   },
+   "v1_1_closure": {
+    "P": 0.3584,
+    "R": 0.1825,
+    "F1": 0.2418
+   },
+   "dF1_vs_registered": -0.0041
+  }
+ }
+}

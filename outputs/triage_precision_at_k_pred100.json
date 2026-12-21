@@ -1,0 +1,53 @@
+{
+ "deployment": {
+  "set": "pred41 deployment (100 docs)",
+  "n_kept": 520,
+  "n_correct": 142,
+  "overall_P": 0.2731,
+  "curve": [
+   {
+    "k_frac": 0.05,
+    "n": 26,
+    "precision": 0.0385,
+    "tp_share": 0.007,
+    "reviews_per_correct": 26.0
+   },
+   {
+    "k_frac": 0.1,
+    "n": 52,
+    "precision": 0.0769,
+    "tp_share": 0.0282,
+    "reviews_per_correct": 13.0
+   },
+   {
+    "k_frac": 0.25,
+    "n": 130,
+    "precision": 0.1615,
+    "tp_share": 0.1479,
+    "reviews_per_correct": 6.19
+   },
+   {
+    "k_frac": 0.5,
+    "n": 260,
+    "precision": 0.2538,
+    "tp_share": 0.4648,
+    "reviews_per_correct": 3.94
+   },
+   {
+    "k_frac": 0.75,
+    "n": 390,
+    "precision": 0.3103,
+    "tp_share": 0.8521,
+    "reviews_per_correct": 3.22
+   },
+   {
+    "k_frac": 1.0,
+    "n": 520,
+    "precision": 0.2731,
+    "tp_share": 1.0,
+    "reviews_per_correct": 3.66
+   }
+  ]
+ },
+ "protocol": "deployment-form arm: frozen rule keep-set built on predicted (GLiNER) entity inventories, linked to the gold namespace by normalized-exact name match (_eval_pred41.link_triples); kept triples ordered by extractor score desc (s=0 mirror/unscored last; ties by (doc,triple), max score when several predicted mentions map to one gold triple); k = ceil(k * kept); post-hoc exploratory, not preregistered"
+}

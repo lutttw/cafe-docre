@@ -1,0 +1,107 @@
+{
+ "batch": "rdhold2p100",
+ "systems": {
+  "frozen rule (+mirror)": {
+   "P": 0.27307692307692305,
+   "R": 0.04079287561045677,
+   "F1": 0.07098225443639092,
+   "diff_vs_B1_observed": 0.0008,
+   "diff_vs_B1_ci": [
+    -0.009560582585667962,
+    0.012421224496397784
+   ],
+   "diff_vs_B0_observed": 0.0242,
+   "diff_vs_B0_ci": [
+    0.014962689720645876,
+    0.03437144206946359
+   ]
+  },
+  "frozen rule, no mirror (B6)": {
+   "P": 0.3205882352941177,
+   "R": 0.03131284113760414,
+   "F1": 0.057053127453546196,
+   "diff_vs_B1_observed": -0.0132,
+   "diff_vs_B1_ci": [
+    -0.02158755268609124,
+    -0.004083251397025263
+   ]
+  },
+  "extractor backbone (B0)": {
+   "P": 0.2459016393442623,
+   "R": 0.02585463947141626,
+   "F1": 0.04678970626462178
+  },
+  "GLiDRE@0.3 (B1)": {
+   "P": 0.15171755725190839,
+   "R": 0.04567652973283539,
+   "F1": 0.07021417531463899
+  },
+  "GLiDRE@0.4 (B1b)": {
+   "P": 0.18655692729766804,
+   "R": 0.03906923297902901,
+   "F1": 0.06460807600950119
+  },
+  "LLM-only vote>=3 (B2)": {
+   "P": 0.27307692307692305,
+   "R": 0.020396437805228384,
+   "F1": 0.03795776530339482,
+   "diff_vs_B1_observed": -0.0323,
+   "diff_vs_B1_ci": [
+    -0.0450875645015154,
+    -0.01951351099988652
+   ]
+  },
+  "Dawid-Skene evidence rule (B3)": {
+   "P": 0.11024542267238022,
+   "R": 0.08129847744900891,
+   "F1": 0.09358465608465609,
+   "diff_vs_B1_observed": 0.0234,
+   "diff_vs_B1_ci": [
+    0.010548325504860127,
+    0.03638873529084614
+   ]
+  },
+  "frozen rule + closure (v1.1)": {
+   "P": 0.2902033271719039,
+   "R": 0.04510198218902614,
+   "F1": 0.07807061163600199,
+   "diff_vs_v1_observed": 0.0071,
+   "diff_vs_v1_ci": [
+    0.002477929408718351,
+    0.012433074277918633
+   ],
+   "diff_vs_B1_observed": 0.0079,
+   "diff_vs_B1_ci": [
+    -0.00499509153319314,
+    0.021693370873063552
+   ]
+  },
+  "metric": "linked-name-space per pred_entity_pipeline protocol: predictions mapped to gold vertex indices via normalized-exact name equality; unlinked triples dropped and reported. Index-space artifact run archived as holdout_rdhold2p50_result_indexspace_artifact.json",
+  "linking": {
+   "linkable_pred_entities": 981,
+   "pred_entities": 1251,
+   "linked_share": 0.7842,
+   "ambiguous_dropped": 0,
+   "triple_drops": {
+    "frozen rule (+mirror)": 373,
+    "frozen rule + closure (v1.1)": 382,
+    "B6": 272,
+    "B0": 301,
+    "B1": 1280,
+    "B1b": 850,
+    "B2": 96,
+    "B3": 1663
+   },
+   "triples_before_mapping": {
+    "frozen rule (+mirror)": 1090,
+    "frozen rule + closure (v1.1)": 1128,
+    "B6": 747,
+    "B0": 827,
+    "B1": 2959,
+    "B1b": 1996,
+    "B2": 358,
+    "B3": 4540
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "dev": {
+  "branches_registered": {
+   "R1_p131x2": {
+    "added": 71,
+    "correct": 46,
+    "precision": 0.6479
+   },
+   "R2a_p1376": {
+    "added": 5,
+    "correct": 5,
+    "precision": 1.0
+   },
+   "R2b_p36": {
+    "added": 11,
+    "correct": 0,
+    "precision": 0.0
+   },
+   "R3_p22": {
+    "added": 42,
+    "correct": 24,
+    "precision": 0.5714
+   },
+   "R4_p25": {
+    "added": 2,
+    "correct": 0,
+    "precision": 0.0
+   }
+  },
+  "n_docs": 100
+ },
+ "rdhold2": {
+  "branches_registered": {
+   "R1_p131x2": {
+    "added": 61,
+    "correct": 43,
+    "precision": 0.7049
+   },
+   "R2a_p1376": {
+    "added": 3,
+    "correct": 2,
+    "precision": 0.6667
+   },
+   "R2b_p36": {
+    "added": 3,
+    "correct": 0,
+    "precision": 0.0
+   },
+   "R3_p22": {
+    "added": 14,
+    "correct": 10,
+    "precision": 0.7143
+   }
+  },
+  "n_docs": 100
+ },
+ "rdhold3": {
+  "branches_registered": {
+   "R1_p131x2": {
+    "added": 116,
+    "correct": 73,
+    "precision": 0.6293
+   },
+   "R2a_p1376": {
+    "added": 2,
+    "correct": 2,
+    "precision": 1.0
+   },
+   "R2b_p36": {
+    "added": 6,
+    "correct": 0,
+    "precision": 0.0
+   },
+   "R3_p22": {
+    "added": 6,
+    "correct": 2,
+    "precision": 0.3333
+   },
+   "R4_p25": {
+    "added": 4,
+    "correct": 0,
+    "precision": 0.0
+   }
+  },
+  "n_docs": 145
+ }
+}

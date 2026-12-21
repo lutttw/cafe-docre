@@ -1,0 +1,190 @@
+{
+ "batch": "rdhold2",
+ "n_docs": 100,
+ "n_boot": 2000,
+ "seed": 0,
+ "method": "paired document-level bootstrap differences (same resamples as the verdict run); boot_se = sd of the 2000 resampled differences (= standard error at n docs); MDE80 = (z_0.975 + z_0.80) * boot_se; n_needed = n * (MDE80 / observed)^2",
+ "selfcheck": {
+  "stored_intervals_rebuilt": 13,
+  "max_abs_difference": 0.0,
+  "status": "PASS"
+ },
+ "comparisons": {
+  "frozen rule (+mirror) - GLiDRE@0.3 (B1)": {
+   "observed": 0.03266956354324302,
+   "ci95": [
+    0.013322172897748152,
+    0.05289076860580516
+   ],
+   "boot_se": 0.009897318347283015,
+   "sd_per_doc": 0.09897318347283016,
+   "mde80": 0.02772818078070637,
+   "n_for_observed": 73
+  },
+  "frozen rule (+mirror) - extractor backbone (B0)": {
+   "observed": 0.026535753439269616,
+   "ci95": [
+    0.018122153808624065,
+    0.03588106760998655
+   ],
+   "boot_se": 0.004435038177713793,
+   "sd_per_doc": 0.04435038177713793,
+   "mde80": 0.012425137400449638,
+   "n_for_observed": 22
+  },
+  "frozen rule (+mirror) - NLI judge rule (B4)": {
+   "observed": 0.0036695766461400936,
+   "ci95": [
+    -0.011689231095619453,
+    0.021008792727964697
+   ],
+   "boot_se": 0.008399266849373605,
+   "sd_per_doc": 0.08399266849373604,
+   "mde80": 0.023531261848191376,
+   "n_for_observed": 4113
+  },
+  "frozen rule (+mirror) - frozen rule, no mirror (B6)": {
+   "observed": 0.01711817964430873,
+   "ci95": [
+    0.00853561978011658,
+    0.02649936176341471
+   ],
+   "boot_se": 0.004621466144451421,
+   "sd_per_doc": 0.04621466144451421,
+   "mde80": 0.012947431236304633,
+   "n_for_observed": 58
+  },
+  "frozen rule (+mirror) - GLiDRE@0.4 (B1b)": {
+   "observed": 0.030578362951645455,
+   "ci95": [
+    0.013793972224742369,
+    0.04836250535053044
+   ],
+   "boot_se": 0.008689023976213128,
+   "sd_per_doc": 0.08689023976213128,
+   "mde80": 0.02434304113158787,
+   "n_for_observed": 64
+  },
+  "frozen rule (+mirror) - LLM-only vote>=3 (B2)": {
+   "observed": 0.08036284519158611,
+   "ci95": [
+    0.0556872548621698,
+    0.10846540028479641
+   ],
+   "boot_se": 0.013580695822109632,
+   "sd_per_doc": 0.1358069582210963,
+   "mde80": 0.03804747666691089,
+   "n_for_observed": 23
+  },
+  "frozen rule (+mirror) - Dawid-Skene evidence rule (B3)": {
+   "observed": 0.05001080811762337,
+   "ci95": [
+    0.037185686769600886,
+    0.06408632874681758
+   ],
+   "boot_se": 0.006929551416183365,
+   "sd_per_doc": 0.06929551416183365,
+   "mde80": 0.0194137288157331,
+   "n_for_observed": 16
+  },
+  "frozen rule + closure (v1.1) - frozen rule (+mirror)": {
+   "observed": 0.017528987835035453,
+   "ci95": [
+    0.010245223432612522,
+    0.025572253046014806
+   ],
+   "boot_se": 0.003964039664787921,
+   "sd_per_doc": 0.03964039664787921,
+   "mde80": 0.011105594928883324,
+   "n_for_observed": 41
+  },
+  "frozen rule + closure (v1.1) - GLiDRE@0.3 (B1)": {
+   "observed": 0.05019855137827847,
+   "ci95": [
+    0.028079400403254223,
+    0.07276039846600799
+   ],
+   "boot_se": 0.011428772758899608,
+   "sd_per_doc": 0.11428772758899608,
+   "mde80": 0.03201868082250531,
+   "n_for_observed": 41
+  },
+  "extractor backbone (B0) - GLiDRE@0.3 (B1)": {
+   "observed": 0.006133810103973403,
+   "ci95": [
+    -0.014792393513448998,
+    0.027626438082146525
+   ],
+   "boot_se": 0.010710901868710196,
+   "sd_per_doc": 0.10710901868710196,
+   "mde80": 0.030007504348037055,
+   "n_for_observed": 2394
+  },
+  "NLI judge rule (B4) - GLiDRE@0.3 (B1)": {
+   "observed": 0.028999986897102925,
+   "ci95": [
+    0.01604109078478264,
+    0.04221075118955379
+   ],
+   "boot_se": 0.006638344353243822,
+   "sd_per_doc": 0.06638344353243822,
+   "mde80": 0.018597887412791586,
+   "n_for_observed": 42
+  },
+  "frozen rule, no mirror (B6) - GLiDRE@0.3 (B1)": {
+   "observed": 0.01555138389893429,
+   "ci95": [
+    0.0007272980171622639,
+    0.03239376534883029
+   ],
+   "boot_se": 0.008098122871777615,
+   "sd_per_doc": 0.08098122871777615,
+   "mde80": 0.022687581332034707,
+   "n_for_observed": 213
+  },
+  "LLM-only vote>=3 (B2) - GLiDRE@0.3 (B1)": {
+   "observed": -0.04769328164834309,
+   "ci95": [
+    -0.06765743824806653,
+    -0.028745486558752222
+   ],
+   "boot_se": 0.009845173923389777,
+   "sd_per_doc": 0.09845173923389777,
+   "mde80": 0.027582093733520056,
+   "n_for_observed": null
+  },
+  "Dawid-Skene evidence rule (B3) - GLiDRE@0.3 (B1)": {
+   "observed": -0.017341244574380354,
+   "ci95": [
+    -0.03207463678146468,
+    -0.002432087243487583
+   ],
+   "boot_se": 0.007660659419022093,
+   "sd_per_doc": 0.07660659419022094,
+   "mde80": 0.021461990189330177,
+   "n_for_observed": null
+  },
+  "frozen rule + closure (v1.1) - extractor backbone (B0)": {
+   "observed": 0.04406474127430507,
+   "ci95": [
+    0.031159545680746935,
+    0.057749532699345796
+   ],
+   "boot_se": 0.006834840911706206,
+   "sd_per_doc": 0.06834840911706207,
+   "mde80": 0.01914838926638987,
+   "n_for_observed": 19
+  },
+  "NLI judge rule (B4) - frozen rule (+mirror)": {
+   "observed": -0.0036695766461400936,
+   "ci95": [
+    -0.0210087927279647,
+    0.011689231095619442
+   ],
+   "boot_se": 0.008399266849373605,
+   "sd_per_doc": 0.08399266849373604,
+   "mde80": 0.023531261848191376,
+   "n_for_observed": null
+  }
+ }
+}

@@ -1,0 +1,58 @@
+[generic] distinct numbers checked: 231; not matching any artefact: 0
+
+[targeted] checks: 162; missing/violated: 16
+  FAIL abstract headline
+       expected: micro F1 of 0.197 against 0.164 for the extractor alone (paired difference 0.033, 95\% bootstrap interval [0.013, 0.053])
+  FAIL abstract backbone
+       expected: (0.170, interval [$-0.015$, 0.028])
+  FAIL abstract net gain
+       expected: 0.027 [0.018, 0.036]
+  FAIL T6 row B1
+       expected: & 0.138 & 0.187 & 0.159 & $+0.046$ [0.032, 0.060] \\
+  FAIL T6 row B1b
+       expected: & 0.166 & 0.156 & 0.161 & $+0.044$ [0.032, 0.056] \\
+  FAIL T6 row B0
+       expected: & 0.321 & 0.117 & 0.172 & $+0.033$ [0.024, 0.042] \\
+  FAIL T6 row B2
+       expected: & 0.216 & 0.073 & 0.109 & $+0.096$ [0.079, 0.114] \\
+  FAIL T6 row B3
+       expected: & 0.168 & 0.155 & 0.161 & $+0.043$ [0.033, 0.054] \\
+  FAIL T6 row B4
+       expected: & 0.163 & 0.214 & 0.185 & $+0.020$ [0.006, 0.033] \
+  FAIL T6 row B6
+       expected: & 0.325 & 0.128 & 0.184 & $+0.021$ [0.015, 0.027] \\
+  FAIL T6 row closure
+       expected: & 0.325 & 0.168 & 0.221 & $-0.017$ [0.028, 0.009] \\
+  FAIL scierc para b2b3
+       expected: the consensus-only baseline reaches 0.213 and the Dawid--Skene variant 0.197
+  FAIL scierc sensitivity intervals match artefact
+       expected: VIOLATION
+  FAIL scierc recal interval matches artefact
+       expected: VIOLATION
+  FAIL judge resolution matches artefact
+       expected: VIOLATION
+  FAIL T4 hacred rows
+       expected: Constrained stack & 0.246 & 0.235 & $-4$\% \
+Constrained single pass & 0.268 & 0.251 & $-6$\% \
+Inventory prompt & 0.220 & 0.173 & $-21$\% \
+Few-shot prompt & 0.214 & 0.214 & $-0$\% \
+Unconstrained pass & 0.094 & 0.064 & $-32$\% \\
+[targeted] passed: 125
+
+abstract words: 257  (limit 250)  TOO LONG
+highlights: 5 items
+   82 chars OK  | CAFE selects a generalist extractor's triples using small-LLM consensus, no labels
+   83 chars OK  | Preregistered hold-out: micro F1 0.197 vs 0.164 for the extractor alone, CI above 0
+   79 chars OK  | Same rule without model evidence is not significantly better than the extractor
+   81 chars OK  | Net gain of consensus evidence: 0.027 F1 [0.018, 0.036] on 100 held-out documents
+   76 chars OK  | Four of six thresholds are insensitive; gain grows with the number of models
+GOT E7b1: ['0.052', '0.091'] expected ['+0.052', '+0.091']
+GOT E7b1p: ['0.034', '0.066'] expected ['+0.034', '+0.066']
+GOT ERvsEF: ['0.007', '0.019'] expected ['+0.007', '+0.019']
+GOT b4: ['0.006', '0.033'] expected ['+0.006', '+0.033']
+CHK scierc para sensitivity => ($[+0.052, +0.091]$, $[+0.034, +0.066]$)
+CHK scierc para recal => adds a further $+0.013$ $[+0.007, +0.019]$
+CHK scierc sensitivity intervals match artefact => VIOLATION
+CHK judge batch-3 resolution => $+0.020$ [$+0.006$, $+0.033$]
+CHK branch sweep values match artefact => OK
+CHK T4 hacred rows match artefact => OK

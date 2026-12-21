@@ -1,0 +1,112 @@
+{
+ "sanity": {
+  "v1_8": 0.2254,
+  "v1_17": 0.2551,
+  "v1_1_8": 0.247
+ },
+ "model_curve": {
+  "k=1 (C(8,1)=8)": {
+   "mean": 0.2017,
+   "min": 0.1952,
+   "max": 0.2115
+  },
+  "k=2 (C(8,2)=28)": {
+   "mean": 0.2068,
+   "min": 0.1952,
+   "max": 0.2168
+  },
+  "k=4 (C(8,4)=70)": {
+   "mean": 0.2146,
+   "min": 0.2043,
+   "max": 0.2237
+  },
+  "k=8 (C(8,8)=1)": {
+   "mean": 0.2254,
+   "min": 0.2254,
+   "max": 0.2254
+  },
+  "k=17 (all)": {
+   "mean": 0.2551,
+   "min": 0.2551,
+   "max": 0.2551
+  },
+  "best single of 17": {
+   "model": "Mistral-Nemo",
+   "F1": 0.2168
+  }
+ },
+ "views": {
+  "PA+FS+fsm": 0.2254,
+  "PA": 0.2117,
+  "FS": 0.216,
+  "fsm": 0.2025,
+  "PA+FS": 0.223,
+  "PA+fsm": 0.2158,
+  "FS+fsm": 0.2199
+ },
+ "thresholds": {
+  "a: 0.6 x0.5 -> 0.3": 0.2286,
+  "a: 0.6 x0.8 -> 0.48": 0.2314,
+  "a: 0.6 x1.25 -> 0.75": 0.2101,
+  "a: 0.6 x2.0 -> 1.2": 0.1646,
+  "b: 0.02 x0.5 -> 0.01": 0.2254,
+  "b: 0.02 x0.8 -> 0.016": 0.2254,
+  "b: 0.02 x1.25 -> 0.025": 0.2258,
+  "b: 0.02 x2.0 -> 0.04": 0.2255,
+  "v_scored: 6 x0.5 -> 3.0": 0.2304,
+  "v_scored: 6 x0.8 -> 4.8": 0.2276,
+  "v_scored: 6 x1.25 -> 7.5": 0.2242,
+  "v_scored: 6 x2.0 -> 12.0": 0.2226,
+  "v_unscored: 10 x0.5 -> 5.0": 0.225,
+  "v_unscored: 10 x0.8 -> 8.0": 0.2249,
+  "v_unscored: 10 x1.25 -> 12.5": 0.2248,
+  "v_unscored: 10 x2.0 -> 20.0": 0.2248,
+  "u_min: 1 -> 0": 0.1897,
+  "u_min: 1 -> 2": 0.2162,
+  "u_min: 1 -> 3": 0.212,
+  "f_min: 2 -> 1": 0.2296,
+  "f_min: 2 -> 3": 0.2251,
+  "f_min: 2 -> 4": 0.2248
+ },
+ "branches": {
+  "disable (i) score-anchored": 0.0388,
+  "disable (ii) scored + >=v_scored": 0.222,
+  "disable (iii) unscored + >=v_unscored": 0.2248,
+  "disable mirror": 0.2005,
+  "enable closure (v1.1)": 0.247
+ },
+ "meta": {
+  "dataset": "redocred dev docs 0-99",
+  "models17": [
+   "Falcon3-1B",
+   "Qwen2.5-0.5B",
+   "Qwen2.5-1.5B",
+   "Qwen2.5-7B",
+   "Gemma3-4b",
+   "Phi-4-mini",
+   "Falcon3-7B",
+   "deepseek-coder",
+   "Llama-3.2-1B",
+   "Gemma3-1b",
+   "Qwen2.5-3B",
+   "Llama-3.2-3B",
+   "Falcon3-3B",
+   "Qwen3-8B",
+   "Llama-3.1-8B",
+   "GLM-4-9B",
+   "Mistral-Nemo"
+  ],
+  "canonical8": [
+   "Falcon3-1B",
+   "Qwen2.5-0.5B",
+   "Qwen2.5-1.5B",
+   "Qwen2.5-7B",
+   "Gemma3-4b",
+   "Phi-4-mini",
+   "Falcon3-7B",
+   "deepseek-coder"
+  ],
+  "finished": "2026-12-07 19:01:45",
+  "minutes": 0.1
+ }
+}

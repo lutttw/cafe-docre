@@ -1,0 +1,16 @@
+
+===== Qwen2.5-1.5B_smoke/PA+FS (attempt 1) =====
+===== Qwen2.5-1.5B_smoke/PA+FS: rc=0 in 36.2 min =====
+
+===== Qwen2.5-1.5B_smoke/fsm (attempt 1) =====
+===== Qwen2.5-1.5B_smoke/fsm: rc=0 in 10.0 min =====
+
+===== smoke evaluation =====
+== smoke set: 20 docs (retired batch-1 docs 100-119), 741 gold triples ==
+== tag Qwen2.5-1.5B_smoke | dev reference = results/Qwen2.5-1.5B/redocred__*.jsonl docs 0-99 ==
+arm   docs  n_pred    tp      P      R  docs>=1 mean/doc    dev P dev docs>=1 dev mean   verdict
+PA      10      37     0  0.000  0.000     5/20       3.7    0.020      41/100      2.0   (pre-smoke, not judged)
+FS      10      40     2  0.050  0.006     8/20       4.0    0.068      86/100      5.6   (pre-smoke, not judged)
+fsm     10      79     0  0.000  0.000    10/20       7.9    0.031     100/100      7.1   (pre-smoke, not judged)
+SMOKE PRE-SMOKE DONE in 46.2 min
+=== driver exit 0 at 11:14:04 ===

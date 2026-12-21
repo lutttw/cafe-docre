@@ -1,0 +1,38 @@
+  [ok] F1  frozen rule (+mirror)              0.2254  (expect 0.2254)
+  [ok] F1  frozen rule, no mirror (B6)        0.2005  (expect 0.2005)
+  [ok] F1  GLiDRE@0.3 (B1)                    0.1768  (expect 0.1768)
+  [ok] F1  GLiDRE@0.4 (B1b)                   0.1796  (expect 0.1796)
+  [ok] F1  LLM-only vote>=3 (B2)              0.1061  (expect 0.1061)
+  [ok] F1  Dawid-Skene evidence rule (B3)     0.1367  (expect 0.1367)
+  [ok] F1  frozen rule + closure (v1.1)       0.2470  (expect 0.2470)
+  [ok] F1  extractor backbone (B0)            0.1952  (expect 0.1952)
+  [ok] CI  frozen rule (+mirror) minus GLiDRE@0.3: [+0.0335, +0.0635]  (expect [+0.0335, +0.0635])
+  [ok] CI  frozen rule + closure (v1.1) minus frozen rule: [+0.0110, +0.0330]  (expect [+0.0110, +0.0330])
+  [ok] CI  frozen rule (+mirror) minus B2 : [+0.0989, +0.1388]  (expect [+0.0989, +0.1388])
+  [ok] CI  frozen rule (+mirror) minus B3 : [+0.0708, +0.1073]  (expect [+0.0708, +0.1073])
+  [ok] CI  frozen rule (+mirror) minus extractor backbone: [+0.0212, +0.0392]  (expect [+0.0212, +0.0392])
+  [ok] CI  extractor backbone (B0) minus GLiDRE@0.3 (no LLM at all): [+0.0024, +0.0341]  (expect [+0.0024, +0.0341])
+  [ok] CI  frozen rule + closure (v1.1) minus extractor backbone: [+0.0374, +0.0664]  (expect [+0.0374, +0.0664])
+  [ok] --dump-perdoc wrote a file
+  [ok] hold-out result file absent before the self-check (still unscored)
+  [ok] rehearsal report is labelled as the dev set
+  [ok] rehearsal report saved; its F1 values match the table (8 systems)
+  [ok] rehearsal report carries the dev reference column (6 base systems)
+  [ok] hold-out result file still absent after the self-check
+  [ok] hold-out gold structure check passes (src/_verify_gold_fix.py)
+      [ok] dev: GLiDRE file docs 0-99 mapped with CODE_OF equal the dev P-code gold on 100 / 100 (differing 0, unmatched 0, unmapped names none)
+      [ok] batch file val200up_official.json: 100 docs
+      [ok] every gold label is a schema P-code (dev-file convention)
+      [ok] every batch doc is found in the GLiDRE file by its entity-name sequence: 100 / 100
+      [ok] token sequence identical to GLiDRE tokenized_text: 100 / 100
+      [ok] entity types identical to GLiDRE: 100 / 100
+      [ok] gold identical to the GLiDRE relations after mapping: 100 / 100
+      [ok] every batch doc is a verbatim copy of official dev_revised.json doc src_index: 100 / 100
+      [ok] batch: 100 distinct official indices, 200..317, none below 200 (dev = 0-99, retired batch 1 = 100-199)
+      [ok] overlap with the q1val sample (100 docs) = 0
+      [ok] overlap with the few-shot exemplar docs [190, 202, 204] = 0
+      [ok] holdout_gold(): covers docs 0..99 (100 docs, 3481 triples)
+      [ok] holdout_gold() equals the batch file's labels per doc: 100 / 100
+  [ok] batch input / prompt equivalence passes (src/_verify_batch_inputs.py)
+  [ok] pipeline reproduces the stored dev views on the GPU (src/_repro_gpu_sidecheck.py, 900/900)
+DEV SELF-CHECK PASS

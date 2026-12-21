@@ -1,0 +1,57 @@
+== train (scheme C): source 350 docs, file 350 docs ==
+  [ok] A. doc count 350 == source 350
+  [ok] A. sents identical to the source sentences in all 350 docs
+  [ok] A. doc_key preserved in file order
+  [ok] B. every mention name equals the source tokens on its (inclusive) span: 5598 / 5598
+  [ok] B. pos consistent with the sentence offsets: 5598 / 5598
+  [ok] B. mention types are schema entity types: 5598 / 5598
+  [ok] B. multiset of (span, type) over all entity mentions == source ner spans, in 350 / 350 docs
+  [ok] C. every source relation span maps to a gold label: 3215 / 3215 (4 become self-loops after merging and are dropped)
+  [ok] C. every file label is supported by a source relation span, in 350 / 350 docs
+  [ok] C. relation names in the schema, indices in range, no self-loop, no duplicate, in 350 / 350 of 350 docs
+  [ok] D. mentions of one coreference cluster belong to one entity, in 350 / 350 docs
+  [ok] D. same-text non-Generic mentions belong to one entity, in 350 / 350 docs
+  [ok] G. empty entity names: 0
+  [ok] F. text sanity over 350 docs: space ratio 0.126..0.197, tokens/doc 26..334
+     entities=4217 mentions=5598 labels=3164 | docs with same-named entities: 14 / 350 (extra: 15)
+== dev (scheme C): source 50 docs, file 50 docs ==
+  [ok] A. doc count 50 == source 50
+  [ok] A. sents identical to the source sentences in all 50 docs
+  [ok] A. doc_key preserved in file order
+  [ok] B. every mention name equals the source tokens on its (inclusive) span: 811 / 811
+  [ok] B. pos consistent with the sentence offsets: 811 / 811
+  [ok] B. mention types are schema entity types: 811 / 811
+  [ok] B. multiset of (span, type) over all entity mentions == source ner spans, in 50 / 50 docs
+  [ok] C. every source relation span maps to a gold label: 454 / 454 (1 become self-loops after merging and are dropped)
+  [ok] C. every file label is supported by a source relation span, in 50 / 50 docs
+  [ok] C. relation names in the schema, indices in range, no self-loop, no duplicate, in 50 / 50 of 50 docs
+  [ok] D. mentions of one coreference cluster belong to one entity, in 50 / 50 docs
+  [ok] D. same-text non-Generic mentions belong to one entity, in 50 / 50 docs
+  [ok] G. empty entity names: 0
+  [ok] F. text sanity over 50 docs: space ratio 0.141..0.194, tokens/doc 46..226
+     entities=615 mentions=811 labels=447 | docs with same-named entities: 3 / 50 (extra: 3)
+== test (scheme C): source 100 docs, file 100 docs ==
+  [ok] A. doc count 100 == source 100
+  [ok] A. sents identical to the source sentences in all 100 docs
+  [ok] A. doc_key preserved in file order
+  [ok] B. every mention name equals the source tokens on its (inclusive) span: 1685 / 1685
+  [ok] B. pos consistent with the sentence offsets: 1685 / 1685
+  [ok] B. mention types are schema entity types: 1685 / 1685
+  [ok] B. multiset of (span, type) over all entity mentions == source ner spans, in 100 / 100 docs
+  [ok] C. every source relation span maps to a gold label: 974 / 974 (0 become self-loops after merging and are dropped)
+  [ok] C. every file label is supported by a source relation span, in 100 / 100 docs
+  [ok] C. relation names in the schema, indices in range, no self-loop, no duplicate, in 100 / 100 of 100 docs
+  [ok] D. mentions of one coreference cluster belong to one entity, in 100 / 100 docs
+  [ok] D. same-text non-Generic mentions belong to one entity, in 100 / 100 docs
+  [ok] G. empty entity names: 0
+  [ok] F. text sanity over 100 docs: space ratio 0.131..0.197, tokens/doc 43..313
+     entities=1305 mentions=1685 labels=959 | docs with same-named entities: 1 / 100 (extra: 2)
+  [ok] E. doc_key overlap between train and dev: 0
+  [ok] E. doc_key overlap between train and test: 0
+  [ok] E. doc_key overlap between dev and test: 0
+  [ok] E. few-shot exemplar docs (train indices [0, 5, 9]) are not in the test set
+     few-shot exemplars: train docs [0, 5, 9], gold [3, 4, 2]
+  [ok] E. smoke/reference set (dev docs 0-19) and the test set share no document text
+  [ok] E. dev and test share no doc_key
+
+VERIFY scheme C (train,dev,test): PASS

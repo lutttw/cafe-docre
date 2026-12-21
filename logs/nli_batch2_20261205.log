@@ -1,0 +1,14 @@
+templates: 96 relations (parsed from exp_baseline_nli.py) | model MoritzLaurer/mDeBERTa-v3-base-mnli-xnli | window 300/220
+100 docs, 35421 candidates, 41020 (window, hypothesis) pairs
+  0/41020 pairs in 5s  (eta 3579 min)
+  3200/41020 pairs in 695s  (eta 137 min)
+  6400/41020 pairs in 1206s  (eta 109 min)
+  9600/41020 pairs in 1787s  (eta 97 min)
+  12800/41020 pairs in 2341s  (eta 86 min)
+  16000/41020 pairs in 2802s  (eta 73 min)
+  19200/41020 pairs in 3278s  (eta 62 min)
+  22400/41020 pairs in 3952s  (eta 55 min)
+  25600/41020 pairs in 4728s  (eta 47 min)
+  28800/41020 pairs in 5466s  (eta 39 min)
+  32000/41020 pairs in 5996s  (eta 28 min)
+=== exit 1 at 12:20:25 ===

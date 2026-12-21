@@ -1,0 +1,24 @@
+SciERC relations (7): ['COMPARE', 'CONJUNCTION', 'EVALUATE-FOR', 'FEATURE-OF', 'HYPONYM-OF', 'PART-OF', 'USED-FOR']
+C:\Users\luhao\anaconda3\envs\pytorch\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+The tokenizer you are loading from 'E:\WorkBuddy\参考文献解读\04_文档级IE\sc_phase0\glidre_large_weights' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+  [control Re-DocRED doc 0] items=11 max=0.617 >=0.3:3 >=0.6:1
+  [control Re-DocRED doc 1] items=13 max=0.730 >=0.3:2 >=0.6:1
+  [control Re-DocRED doc 2] items=5 max=0.072 >=0.3:0 >=0.6:0
+-- control Re-DocRED: docs=3 items/doc mean=9.7 score median=0.059 >=0.3/doc mean=1.7 >=0.6/doc mean=0.7 (2s cumulative on cpu)
+  [ doc 0] items=333 max=0.797 >=0.3:56 >=0.6:54
+  [ doc 0] items=53 max=0.834 >=0.3:3 >=0.6:2
+  [ doc 0] items=191 max=0.911 >=0.3:86 >=0.6:51
+  [ doc 0] items=62 max=0.666 >=0.3:27 >=0.6:2
+  [ doc 0] items=119 max=0.905 >=0.3:64 >=0.6:39
+  [ doc 0] items=59 max=0.921 >=0.3:5 >=0.6:3
+  [ doc 0] items=0 max=0.000 >=0.3:0 >=0.6:0
+  [ doc 0] items=15 max=0.086 >=0.3:0 >=0.6:0
+  [ doc 0] items=35 max=0.424 >=0.3:2 >=0.6:0
+  [ doc 0] items=0 max=0.000 >=0.3:0 >=0.6:0
+-- : docs=10 items/doc mean=86.7 score median=0.136 >=0.3/doc mean=24.3 >=0.6/doc mean=15.1 (8s cumulative on cpu)
+
+VERDICT: extractor scores on SciERC are USABLE (criterion written before the probe: mean items>=0.3 per doc in [1, 50], max-score stdev > 0.05; got mean 24.3, stdev 0.372)
+paper/fact_extra/probe_glidre_scierc.json written
+=== exit 0 at 19:07:19 ===

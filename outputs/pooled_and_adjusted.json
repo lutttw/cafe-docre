@@ -1,0 +1,145 @@
+{
+ "pooled": {
+  "frozen rule (+mirror) minus GLiDRE@0.3 (B1)": {
+   "point": 0.0402,
+   "ci": [
+    0.0295,
+    0.0516
+   ]
+  },
+  "frozen rule (+mirror) minus extractor backbone (B0)": {
+   "point": 0.0301,
+   "ci": [
+    0.0238,
+    0.037
+   ]
+  },
+  "frozen rule + closure (v1.1) minus frozen rule (+mirror)": {
+   "point": 0.0172,
+   "ci": [
+    0.0114,
+    0.0237
+   ]
+  },
+  "frozen rule + closure (v1.1) minus GLiDRE@0.3 (B1)": {
+   "point": 0.0574,
+   "ci": [
+    0.0452,
+    0.0702
+   ]
+  },
+  "frozen rule + closure (v1.1) minus extractor backbone (B0)": {
+   "point": 0.0473,
+   "ci": [
+    0.0384,
+    0.0565
+   ]
+  },
+  "frozen rule, no mirror (B6) minus GLiDRE@0.3 (B1)": {
+   "point": 0.0211,
+   "ci": [
+    0.0115,
+    0.031
+   ]
+  },
+  "frozen rule (+mirror) minus LLM-only vote>=3 (B2)": {
+   "point": 0.0893,
+   "ci": [
+    0.0752,
+    0.1057
+   ]
+  },
+  "frozen rule (+mirror) minus Dawid-Skene evidence rule (B3)": {
+   "point": 0.0465,
+   "ci": [
+    0.039,
+    0.055
+   ]
+  }
+ },
+ "holm_batch3": {
+  "frozen rule (+mirror) minus B4 (entailment judge)": {
+   "ci": [
+    0.0065,
+    0.0338
+   ],
+   "p_raw": 0.004,
+   "p_holm": 0.004
+  },
+  "frozen rule (+mirror) minus frozen rule, no mirror (B6)": {
+   "ci": [
+    0.0148,
+    0.0268
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  },
+  "frozen rule (+mirror) minus GLiDRE@0.4 (B1b)": {
+   "ci": [
+    0.0323,
+    0.0563
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  },
+  "frozen rule (+mirror) minus extractor backbone (B0)": {
+   "ci": [
+    0.0237,
+    0.0425
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  },
+  "frozen rule (+mirror) minus LLM-only vote>=3 (B2)": {
+   "ci": [
+    0.0788,
+    0.1146
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  },
+  "frozen rule (+mirror) minus Dawid-Skene evidence rule (B3)": {
+   "ci": [
+    0.0333,
+    0.0539
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  },
+  "frozen rule + closure (v1.1) minus frozen rule (+mirror)": {
+   "ci": [
+    0.0089,
+    0.0269
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  },
+  "frozen rule + closure (v1.1) minus GLiDRE@0.3 (B1)": {
+   "ci": [
+    0.0472,
+    0.0785
+   ],
+   "p_raw": 0.0005,
+   "p_holm": 0.004
+  }
+ },
+ "holm_scierc": {
+  "E-frozen (CAFE, a frozen) minus LLM-only vote>=3": {
+   "ci": [
+    -0.0296,
+    0.025
+   ],
+   "p_raw": 0.822,
+   "p_holm": 0.822
+  },
+  "E-frozen (CAFE, a frozen) minus Dawid-Skene evidence rule": {
+   "ci": [
+    -0.0056,
+    0.0308
+   ],
+   "p_raw": 0.186,
+   "p_holm": 0.372
+  }
+ },
+ "note": "post-hoc; stratified pooled bootstrap (100 + 145 docs, 2000 replicates, seed 0); does not replace per-batch gate reading"
+}

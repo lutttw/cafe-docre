@@ -1,0 +1,52 @@
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+
+===== Gemma3-4b/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|¨€¨€¨€¨€¨€     | 1/2 [00:00<00:00,  5.87it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 2/2 [00:00<00:00,  7.41it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 2/2 [00:00<00:00,  7.12it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/fsm/doc77] 1898tok 90.2s gold=40
+  [rdhold/fsm/doc78] 638tok 28.2s gold=29
+  [rdhold/fsm/doc79] 2720tok 126.3s gold=132
+  [rdhold/fsm/doc80] 531tok 24.7s gold=29
+  [rdhold/fsm/doc81] 2977tok 142.0s gold=24
+  [rdhold/fsm/doc82] 1093tok 49.7s gold=46
+  [rdhold/fsm/doc83] 806tok 36.6s gold=29
+  [rdhold/fsm/doc84] 2966tok 138.5s gold=66
+  [rdhold/fsm/doc85] 1658tok 76.3s gold=25
+  [rdhold/fsm/doc86] 857tok 39.2s gold=46
+  [rdhold/fsm/doc87] 2967tok 141.1s gold=45
+  [rdhold/fsm/doc88] 2985tok 139.1s gold=29
+  [rdhold/fsm/doc89] 733tok 33.4s gold=34
+  [rdhold/fsm/doc90] 568tok 25.5s gold=5
+  [rdhold/fsm/doc91] 959tok 43.3s gold=39
+  [rdhold/fsm/doc92] 1541tok 69.8s gold=33
+  [rdhold/fsm/doc93] 503tok 22.8s gold=21
+  [rdhold/fsm/doc94] 855tok 38.8s gold=39
+  [rdhold/fsm/doc95] 824tok 37.2s gold=33
+  [rdhold/fsm/doc96] 2993tok 138.1s gold=30
+  [rdhold/fsm/doc97] 581tok 25.8s gold=24
+  [rdhold/fsm/doc98] 752tok 33.7s gold=28
+  [rdhold/fsm/doc99] 596tok 26.8s gold=22
+[done] rdhold/fsm: +23 docs -> rdhold__fsm.jsonl
+===== Gemma3-4b/fsm: rc=0 in 0.43 h =====
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 2/2 [00:00<00:00, 42.72it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/prompt-assertion/doc0] 1118tok 49.9s gold=38
+  [rdhold/prompt-assertion/doc1] 909tok 40.0s gold=53
+  [rdhold/prompt-assertion/doc2] 907tok 40.2s gold=19
+  [rdhold/prompt-assertion/doc3] 1063tok 47.0s gold=41
+  [rdhold/prompt-assertion/doc4] 948tok 42.2s gold=16
+  [rdhold/prompt-assertion/doc5] 3000tok 133.9s gold=46
+  [rdhold/prompt-assertion/doc6] 612tok 27.2s gold=42
+  [rdhold/prompt-assertion/doc7] 3000tok 131.7s gold=25
+  [rdhold/prompt-assertion/doc8] 1103tok 48.6s gold=16

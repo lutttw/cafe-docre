@@ -1,0 +1,19 @@
+C:\Users\luhao\anaconda3\envs\pytorch\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+The tokenizer you are loading from 'E:\WorkBuddy\参考文献解读\04_文档级IE\sc_phase0\glidre_large_weights' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+  [train] scored 50/350 docs in 15s
+  [train] scored 100/350 docs in 29s
+  [train] scored 150/350 docs in 42s
+  [train] scored 200/350 docs in 56s
+  [train] scored 250/350 docs in 71s
+  [train] doc 254: no entities in the source -- recorded as empty
+  [train] scored 300/350 docs in 85s
+  [train] scored 350/350 docs in 99s
+written scierctrain_350_raw.json: 350 docs, 49571 items (unresolved ids: 0); per doc min/median/max = 0/106/662; score median=0.090; >=0.3/doc=29.9; 99s on cpu
+  [dev] scored 50/50 docs in 113s
+written sciercdev_50_raw.json: 50 docs, 8135 items (unresolved ids: 0); per doc min/median/max = 5/112/643; score median=0.087; >=0.3/doc=31.6; 113s on cpu
+  [test] scored 50/100 docs in 127s
+  [test] scored 100/100 docs in 142s
+written scierc2_100_raw.json: 100 docs, 16251 items (unresolved ids: 0); per doc min/median/max = 10/137/653; score median=0.088; >=0.3/doc=33.2; 142s on cpu
+done

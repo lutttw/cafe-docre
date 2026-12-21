@@ -1,0 +1,35 @@
+== reference: dev set (dataset 'redocred'), docs 0-2 ==
+  [ok] dev prompt: relation inventory carries natural-language labels
+  [ok] few-shot exemplars are dev docs [190, 202, 204] (outside every evaluated set)
+  [ok] all 14 exemplar relations are P-codes
+  [ok] run_batch passes the exemplar source through (fewshot_examples / load_doc call sites)
+== rdhold2: val200up_official.json, 100 docs ==
+  [ok] rdhold2 is in DOCRED_LIKE and has English prompts
+  [ok] every doc is a verbatim copy of an official dev_revised.json doc (src_index): 100 / 100
+  [ok] prompt under 'rdhold2' is byte-identical to the dev-pipeline prompt for the same document: 100 / 100
+  [ok] every doc is found in the GLiDRE file by its entity names: 100 / 100
+  [ok] token sequence equals GLiDRE tokenized_text: 100 / 100
+  [ok] document text has a normal space ratio (max 0.20; character-spaced text gives about 0.6): 100 / 100
+  [ok] one entity per vertexSet entry: 100 / 100
+  [ok] contains few-shot exemplar docs: 0 (their gold is printed in every few-shot prompt)
+  official indices 200..317 (100 distinct); gold triples 3481
+== rdsmoke: smoke100_119_official.json, 20 docs ==
+  [ok] rdsmoke is in DOCRED_LIKE and has English prompts
+  [ok] every doc is a verbatim copy of an official dev_revised.json doc (src_index): 20 / 20
+  [ok] prompt under 'rdsmoke' is byte-identical to the dev-pipeline prompt for the same document: 20 / 20
+  [ok] every doc is found in the GLiDRE file by its entity names: 20 / 20
+  [ok] token sequence equals GLiDRE tokenized_text: 20 / 20
+  [ok] document text has a normal space ratio (max 0.22; character-spaced text gives about 0.6): 20 / 20
+  [ok] one entity per vertexSet entry: 20 / 20
+  [ok] contains few-shot exemplar docs: 0 (their gold is printed in every few-shot prompt)
+  official indices 100..119 (20 distinct); gold triples 741
+  [ok] smoke docs (official 100..119) are disjoint from the batch (official 200..317)
+  [ok] batch: all official indices >= 200; overlap with the q1val sample = 0; with exemplar docs = 0
+== prompts dumped by real runs (run_batch P2_DUMP_PROMPT) ==
+  [ok] Qwen2.5-1.5B_smoke__rdsmoke__few-shot.txt: inventory, template, dev exemplars, document text match the dev form
+  [ok] Qwen2.5-1.5B_smoke__rdsmoke__fsm.txt: inventory, template, no exemplars, document text match the dev form
+  [ok] Qwen2.5-1.5B_smoke__rdsmoke__prompt-assertion.txt: inventory, template, no exemplars, document text match the dev form
+  [ok] a real-run prompt was dumped for the 'few-shot' arm
+  [ok] a real-run prompt was dumped for the 'prompt-assertion' arm
+  [ok] a real-run prompt was dumped for the 'fsm' arm
+BATCH INPUT / PROMPT EQUIVALENCE PASS

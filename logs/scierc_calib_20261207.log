@@ -1,0 +1,12 @@
+== probe v2 ==
+  SciERC test docs 0-9: items/doc 146.4, >=0.3/doc 30.3, score median 0.091, max-score stdev 0.043 -> UNUSABLE
+  control (Re-DocRED docs 0-2, 96 labels): items 278 >=0.3 54 max 0.991; items 286 >=0.3 43 max 0.992; items 192 >=0.3 17 max 0.667
+== recalibration ==
+  q = share of Re-DocRED dev candidate scores <= 0.6: 0.9525 (36347 candidates)
+  a_recal = SciERC-train score at quantile q: 0.7070 (49571 candidates)
+  share of scores <= 0.6: Re-DocRED dev 0.9525 | SciERC train 0.9231 | SciERC dev 0.9323
+== B1' (extractor-only F1 on SciERC dev, 50 docs) ==
+  0.10:0.0818  0.20:0.0993  0.30:0.1154  0.40:0.1298  0.50:0.1449  0.60:0.1523  0.70:0.1443  0.80:0.1199  0.90:0.0585
+  chosen threshold 0.60 (dev F1 0.1523); at 0.3: 0.1154; at 0.4: 0.1298
+
+written E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\paper\fact_extra\scierc_calibration.json

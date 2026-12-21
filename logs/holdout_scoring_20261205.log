@@ -1,0 +1,30 @@
+=== HOLD-OUT SCORING RUN (single run; amendment C confirmed by author 2026-12-05) ===
+started: 2026-12-05 09:44:23
+per-doc counts written to E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\paper\fact_extra\holdout_perdoc_counts.json
+
+=== HOLD-OUT (docs 100-199): 100 docs, 3674 gold triples; evidence = 8 models x 3 views ===
+system                                 P       R       F1  n_pred
+frozen rule (+mirror)             0.0000  0.0000   0.0000    1604
+frozen rule, no mirror (B6)       0.0000  0.0000   0.0000    1295
+GLiDRE@0.3 (B1)                   0.0000  0.0000   0.0000    4906
+GLiDRE@0.4 (B1b)                  0.0000  0.0000   0.0000    3528
+LLM-only vote>=3 (B2)             0.0000  0.0000   0.0000    1358
+Dawid-Skene evidence rule (B3)    0.0000  0.0000   0.0000    3449
+frozen rule + closure (v1.1)      0.0000  0.0000   0.0000    1648
+  frozen rule (+mirror)            minus GLiDRE@0.3: paired diff 95% [+0.0000, +0.0000]  
+  frozen rule, no mirror (B6)      minus GLiDRE@0.3: paired diff 95% [+0.0000, +0.0000]  
+  LLM-only vote>=3 (B2)            minus GLiDRE@0.3: paired diff 95% [+0.0000, +0.0000]  
+  Dawid-Skene evidence rule (B3)   minus GLiDRE@0.3: paired diff 95% [+0.0000, +0.0000]  
+  frozen rule (+mirror) minus B2: paired diff 95% [+0.0000, +0.0000]
+  frozen rule (+mirror) minus B3: paired diff 95% [+0.0000, +0.0000]
+  frozen rule + closure (v1.1)     minus frozen rule:  paired diff 95% [+0.0000, +0.0000]
+  frozen rule + closure (v1.1)     minus GLiDRE@0.3:  paired diff 95% [+0.0000, +0.0000]  FAIL (secondary gate)
+  system                           this run  dev ref     diff
+  GLiDRE@0.3 (B1)                    0.0000   0.1768  -0.1768
+  GLiDRE@0.4 (B1b)                   0.0000   0.1796  -0.1796
+  LLM-only vote>=3 (B2)              0.0000   0.1062  -0.1062
+  Dawid-Skene evidence rule (B3)     0.0000   0.1367  -0.1367
+  frozen rule, no mirror (B6)        0.0000   0.2005  -0.2005
+  frozen rule (+mirror)              0.0000   0.2254  -0.2254
+E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\paper\fact_extra\holdout_result.json written
+=== exit code 0 at 2026-12-05 09:44:24 ===

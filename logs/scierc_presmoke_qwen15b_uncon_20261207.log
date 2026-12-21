@@ -1,0 +1,29 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    46856, E:\zcode\ICML\research\env_py312\python.exe
+    46652, E:\zcode\ICML\research\env_py312\python.exe
+[preflight] --allow-zombies given; starting anyway
+  [sciercdev/few-shot/doc0] 290tok 8.8s gold=14
+  [sciercdev/few-shot/doc1] 120tok 3.4s gold=0
+  [sciercdev/few-shot/doc2] 362tok 10.3s gold=8
+  [sciercdev/few-shot/doc3] 271tok 7.6s gold=5
+  [sciercdev/few-shot/doc4] 163tok 4.7s gold=4
+  [sciercdev/few-shot/doc5] 209tok 6.0s gold=7
+  [sciercdev/few-shot/doc6] 200tok 5.6s gold=8
+  [sciercdev/few-shot/doc7] 262tok 7.4s gold=9
+  [sciercdev/few-shot/doc8] 332tok 9.5s gold=2
+  [sciercdev/few-shot/doc9] 227tok 6.5s gold=6
+[done] sciercdev/few-shot: +10 docs -> sciercdev__few-shot.jsonl
+  [sciercdev/prompt-assertion/doc0] 92tok 2.6s gold=14
+  [sciercdev/prompt-assertion/doc1] 80tok 2.3s gold=0
+  [sciercdev/prompt-assertion/doc2] 198tok 5.6s gold=8
+  [sciercdev/prompt-assertion/doc3] 464tok 13.2s gold=5
+  [sciercdev/prompt-assertion/doc4] 155tok 4.4s gold=4
+  [sciercdev/prompt-assertion/doc5] 204tok 5.8s gold=7
+  [sciercdev/prompt-assertion/doc6] 81tok 2.3s gold=8
+  [sciercdev/prompt-assertion/doc7] 247tok 7.0s gold=9
+  [sciercdev/prompt-assertion/doc8] 190tok 5.4s gold=2
+  [sciercdev/prompt-assertion/doc9] 173tok 4.8s gold=6
+[done] sciercdev/prompt-assertion: +10 docs -> sciercdev__prompt-assertion.jsonl

@@ -1,0 +1,33 @@
+{
+ "n_docs": 50,
+ "doc_slice": [
+  50,
+  100
+ ],
+ "src_index_first_last": [
+  257,
+  317
+ ],
+ "ner_model": "urchade/gliner_base",
+ "threshold": 0.5,
+ "cap": 40,
+ "types": [
+  "LOC",
+  "MISC",
+  "NUM",
+  "ORG",
+  "PER",
+  "TIME"
+ ],
+ "gold_entities": 943,
+ "predicted_mentions": 623,
+ "predicted_linked_share": 0.7849,
+ "gold_coverage": 0.3977,
+ "inventory_min_med_max": [
+  4,
+  12,
+  28
+ ],
+ "unmappable_rel_names": [],
+ "raw_items": 12505
+}

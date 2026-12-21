@@ -1,0 +1,39 @@
+{
+ "pool8_full": 0.2254,
+ "pool7_full": 0.2254,
+ "model_curve7": {
+  "k=1 (C(7,1)=7)": {
+   "mean": 0.2026,
+   "min": 0.1952,
+   "max": 0.2115
+  },
+  "k=2 (C(7,2)=21)": {
+   "mean": 0.2082,
+   "min": 0.1978,
+   "max": 0.2168
+  },
+  "k=4 (C(7,4)=35)": {
+   "mean": 0.2165,
+   "min": 0.2081,
+   "max": 0.2237
+  },
+  "k=7 (C(7,7)=1)": {
+   "mean": 0.2254,
+   "min": 0.2254,
+   "max": 0.2254
+  }
+ },
+ "singles7": {
+  "Qwen2.5-0.5B": 0.1952,
+  "Qwen2.5-1.5B": 0.1978,
+  "Qwen2.5-7B": 0.2115,
+  "Gemma3-4b": 0.2062,
+  "Phi-4-mini": 0.2031,
+  "Falcon3-7B": 0.2017,
+  "deepseek-coder": 0.2029
+ },
+ "meta": {
+  "note": "post-hoc companion to ablation_pack.json model_curve; dev docs 0-99; frozen rule + mirror",
+  "finished": "2026-12-21 06:30:49"
+ }
+}

@@ -1,0 +1,2331 @@
+
+===== Falcon3-1B/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/fsm/doc0] 2tok 2.2s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc1] 2987tok 64.1s gold=53
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc2] 2995tok 59.3s gold=19
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc3] 2tok 0.1s gold=41
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc4] 2971tok 63.7s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc5] 2tok 0.1s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc6] 2tok 0.1s gold=42
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc7] 2tok 0.1s gold=25
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc8] 2tok 0.3s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc9] 2tok 0.2s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc10] 2tok 0.2s gold=90
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc11] 2986tok 65.6s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc12] 2tok 0.2s gold=31
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc13] 2tok 0.1s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc14] 2tok 0.2s gold=41
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc15] 2965tok 63.7s gold=43
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc16] 2tok 0.2s gold=52
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc17] 2981tok 65.6s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc18] 2tok 0.2s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc19] 2tok 0.1s gold=6
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc20] 2tok 0.2s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc21] 2tok 0.1s gold=8
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc22] 2tok 0.2s gold=62
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc23] 2tok 0.2s gold=92
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc24] 2979tok 66.9s gold=48
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc25] 2tok 0.1s gold=43
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc26] 2tok 0.1s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc27] 2tok 0.2s gold=40
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc28] 2tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc29] 2tok 0.1s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc30] 2tok 0.1s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc31] 2tok 0.1s gold=67
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc32] 2tok 0.2s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc33] 2tok 0.2s gold=37
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc34] 2tok 0.1s gold=28
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc35] 2tok 0.1s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc36] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc37] 2992tok 64.4s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc38] 2970tok 63.7s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc39] 2tok 0.1s gold=18
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc40] 2tok 0.2s gold=60
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc41] 2979tok 66.1s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc42] 2tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc43] 2961tok 66.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc44] 2tok 0.1s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc45] 2961tok 61.7s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc46] 2tok 0.1s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc47] 2tok 0.2s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc48] 2tok 0.2s gold=35
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc49] 2tok 0.2s gold=55
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc50] 2976tok 64.5s gold=35
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc51] 2966tok 64.1s gold=26
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc52] 2tok 0.2s gold=73
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc53] 2tok 0.1s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc54] 614tok 10.8s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc55] 2tok 0.2s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc56] 2tok 0.3s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc57] 2tok 0.1s gold=48
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc58] 2tok 0.3s gold=52
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc59] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc60] 2tok 0.2s gold=34
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc61] 2tok 0.1s gold=19
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc62] 2tok 0.1s gold=23
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc63] 2tok 0.1s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc64] 2tok 0.1s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc65] 2tok 0.1s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc66] 2968tok 62.3s gold=23
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc67] 3000tok 59.4s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc68] 2tok 0.1s gold=42
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc69] 2tok 0.1s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc70] 2tok 0.2s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc71] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc72] 2964tok 64.8s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc73] 2984tok 66.5s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc74] 2tok 0.2s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc75] 2tok 0.1s gold=14
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc76] 2tok 0.2s gold=50
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc77] 2tok 0.1s gold=40
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc78] 2tok 0.1s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc79] 2tok 0.2s gold=132
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc80] 2tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc81] 2tok 0.2s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc82] 2972tok 67.6s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc83] 2tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc84] 2tok 0.1s gold=66
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc85] 2tok 0.2s gold=25
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc86] 2tok 0.2s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc87] 2tok 0.2s gold=45
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc88] 2tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc89] 2tok 0.1s gold=34
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc90] 2tok 0.2s gold=5
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc91] 2tok 0.1s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc92] 2tok 0.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc93] 2tok 0.1s gold=21
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc94] 2tok 0.2s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc95] 2tok 0.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc96] 2tok 0.1s gold=30
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc97] 2tok 0.1s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc98] 2tok 0.1s gold=28
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/fsm/doc99] 2tok 0.1s gold=22
+[done] rdhold/fsm: +100 docs -> rdhold__fsm.jsonl
+===== Falcon3-1B/fsm: rc=0 in 0.35 h =====
+
+===== Falcon3-1B/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/prompt-assertion/doc0] 7tok 0.7s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc1] 7tok 0.2s gold=53
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc2] 3000tok 48.0s gold=19
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc3] 7tok 0.2s gold=41
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc4] 1109tok 17.3s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc5] 2tok 0.1s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc6] 7tok 0.2s gold=42
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc7] 7tok 0.2s gold=25
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc8] 7tok 0.4s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc9] 7tok 0.3s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc10] 7tok 0.3s gold=90
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc11] 3000tok 46.6s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc12] 7tok 0.3s gold=31
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc13] 2tok 0.1s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc14] 7tok 0.3s gold=41
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc15] 2980tok 46.8s gold=43
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc16] 7tok 0.2s gold=52
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc17] 3000tok 46.4s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc18] 7tok 0.3s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc19] 2tok 0.1s gold=6
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc20] 7tok 0.3s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc21] 2tok 0.1s gold=8
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc22] 7tok 0.3s gold=62
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc23] 7tok 0.2s gold=92
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc24] 2268tok 35.0s gold=48
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc25] 2tok 0.1s gold=43
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc26] 2tok 0.1s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc27] 2tok 0.1s gold=40
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc28] 7tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc29] 7tok 0.2s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc30] 7tok 0.2s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc31] 2tok 0.1s gold=67
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc32] 7tok 0.3s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc33] 7tok 0.3s gold=37
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc34] 7tok 0.2s gold=28
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc35] 7tok 0.2s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc36] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc37] 7tok 0.2s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc38] 7tok 0.2s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc39] 7tok 0.2s gold=18
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc40] 7tok 0.2s gold=60
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc41] 7tok 0.2s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc42] 2tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc43] 2409tok 37.3s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc44] 7tok 0.2s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc45] 7tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc46] 2tok 0.1s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc47] 7tok 0.3s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc48] 2tok 0.1s gold=35
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc49] 7tok 0.2s gold=55
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc50] 7tok 0.2s gold=35
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc51] 2656tok 42.2s gold=26
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc52] 7tok 0.3s gold=73
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc53] 2tok 0.1s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc54] 2879tok 45.6s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc55] 2tok 0.1s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc56] 7tok 0.4s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc57] 2tok 0.1s gold=48
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc58] 7tok 0.4s gold=52
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc59] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc60] 7tok 0.3s gold=34
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc61] 2tok 0.1s gold=19
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc62] 2tok 0.1s gold=23
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc63] 2tok 0.1s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc64] 2tok 0.1s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc65] 2tok 0.1s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc66] 7tok 0.2s gold=23
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc67] 7tok 0.2s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc68] 7tok 0.2s gold=42
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc69] 2tok 0.1s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc70] 7tok 0.3s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc71] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc72] 3000tok 48.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc73] 3000tok 48.7s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc74] 2tok 0.2s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc75] 2tok 0.1s gold=14
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc76] 7tok 0.3s gold=50
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc77] 7tok 0.2s gold=40
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc78] 7tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc79] 7tok 0.3s gold=132
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc80] 7tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc81] 2tok 0.2s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc82] 7tok 0.2s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc83] 2tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc84] 2tok 0.1s gold=66
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc85] 7tok 0.3s gold=25
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc86] 7tok 0.3s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc87] 7tok 0.2s gold=45
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc88] 2tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc89] 2tok 0.1s gold=34
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc90] 7tok 0.2s gold=5
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc91] 2tok 0.1s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc92] 7tok 0.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc93] 2tok 0.1s gold=21
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc94] 7tok 0.3s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc95] 7tok 0.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc96] 7tok 0.2s gold=30
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc97] 2tok 0.1s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc98] 2tok 0.1s gold=28
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/prompt-assertion/doc99] 2tok 0.1s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+[done] rdhold/prompt-assertion: +100 docs -> rdhold__prompt-assertion.jsonl
+  [rdhold/few-shot/doc0] 7tok 0.4s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc1] 7tok 0.2s gold=53
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc2] 7tok 0.2s gold=19
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc3] 7tok 0.3s gold=41
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc4] 2tok 0.1s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc5] 7tok 0.2s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc6] 7tok 0.3s gold=42
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc7] 7tok 0.2s gold=25
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc8] 7tok 0.4s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc9] 7tok 0.3s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc10] 7tok 0.4s gold=90
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc11] 7tok 0.2s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc12] 7tok 0.3s gold=31
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc13] 7tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc14] 7tok 0.3s gold=41
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc15] 2tok 0.1s gold=43
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc16] 7tok 0.3s gold=52
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc17] 7tok 0.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc18] 7tok 0.3s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc19] 7tok 0.2s gold=6
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc20] 7tok 0.3s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc21] 2tok 0.2s gold=8
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc22] 7tok 0.3s gold=62
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc23] 7tok 0.3s gold=92
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc24] 7tok 0.2s gold=48
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc25] 2tok 0.1s gold=43
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc26] 2tok 0.1s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc27] 7tok 0.2s gold=40
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc28] 7tok 0.3s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc29] 7tok 0.2s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc30] 7tok 0.2s gold=16
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc31] 2tok 0.1s gold=67
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc32] 7tok 0.3s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc33] 7tok 0.3s gold=37
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc34] 7tok 0.2s gold=28
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc35] 7tok 0.2s gold=57
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc36] 2tok 0.1s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc37] 7tok 0.3s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc38] 7tok 0.2s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc39] 7tok 0.3s gold=18
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc40] 7tok 0.3s gold=60
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc41] 7tok 0.3s gold=38
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc42] 7tok 0.3s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc43] 7tok 0.2s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc44] 7tok 0.2s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc45] 7tok 0.3s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc46] 7tok 0.2s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc47] 7tok 0.3s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc48] 7tok 0.3s gold=35
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc49] 7tok 0.3s gold=55
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc50] 7tok 0.3s gold=35
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc51] 7tok 0.2s gold=26
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc52] 7tok 0.4s gold=73
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc53] 7tok 0.3s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc54] 7tok 0.2s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc55] 2tok 0.2s gold=32
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc56] 7tok 0.4s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc57] 7tok 0.2s gold=48
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc58] 7tok 0.4s gold=52
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc59] 7tok 0.2s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc60] 7tok 0.3s gold=34
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc61] 7tok 0.2s gold=19
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc62] 2tok 0.1s gold=23
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc63] 7tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc64] 2tok 0.1s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc65] 2tok 0.1s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc66] 7tok 0.3s gold=23
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc67] 7tok 0.3s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc68] 7tok 0.3s gold=42
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc69] 7tok 0.2s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc70] 7tok 0.3s gold=20
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc71] 7tok 0.2s gold=27
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc72] 7tok 0.2s gold=22
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc73] 7tok 0.2s gold=44
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc74] 2tok 0.3s gold=51
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc75] 7tok 0.2s gold=14
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc76] 7tok 0.3s gold=50
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc77] 7tok 0.2s gold=40
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc78] 7tok 0.2s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc79] 7tok 0.3s gold=132
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc80] 7tok 0.3s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc81] 7tok 0.4s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc82] 7tok 0.3s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc83] 7tok 0.3s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc84] 7tok 0.2s gold=66
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc85] 7tok 0.3s gold=25
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc86] 7tok 0.3s gold=46
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc87] 7tok 0.3s gold=45
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc88] 7tok 0.3s gold=29
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc89] 2tok 0.1s gold=34
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc90] 7tok 0.3s gold=5
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc91] 7tok 0.2s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc92] 7tok 0.3s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc93] 7tok 0.2s gold=21
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc94] 7tok 0.4s gold=39
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc95] 7tok 0.3s gold=33
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc96] 7tok 0.2s gold=30
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc97] 2tok 0.1s gold=24
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc98] 2tok 0.1s gold=28
+The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:11 for open-end generation.
+  [rdhold/few-shot/doc99] 7tok 0.2s gold=22
+[done] rdhold/few-shot: +100 docs -> rdhold__few-shot.jsonl
+===== Falcon3-1B/PA+FS: rc=0 in 0.14 h =====
+
+===== Qwen2.5-0.5B/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/fsm/doc0] 632tok 15.8s gold=38
+  [rdhold/fsm/doc1] 544tok 12.2s gold=53
+  [rdhold/fsm/doc2] 445tok 9.8s gold=19
+  [rdhold/fsm/doc3] 228tok 5.1s gold=41
+  [rdhold/fsm/doc4] 333tok 7.4s gold=16
+  [rdhold/fsm/doc5] 823tok 19.0s gold=46
+  [rdhold/fsm/doc6] 374tok 8.3s gold=42
+  [rdhold/fsm/doc7] 296tok 6.5s gold=25
+  [rdhold/fsm/doc8] 560tok 12.8s gold=16
+  [rdhold/fsm/doc9] 649tok 14.8s gold=57
+  [rdhold/fsm/doc10] 543tok 12.4s gold=90
+  [rdhold/fsm/doc11] 491tok 11.0s gold=24
+  [rdhold/fsm/doc12] 361tok 8.1s gold=31
+  [rdhold/fsm/doc13] 291tok 6.5s gold=22
+  [rdhold/fsm/doc14] 125tok 2.8s gold=41
+  [rdhold/fsm/doc15] 242tok 5.4s gold=43
+  [rdhold/fsm/doc16] 349tok 7.9s gold=52
+  [rdhold/fsm/doc17] 343tok 7.6s gold=33
+  [rdhold/fsm/doc18] 614tok 13.7s gold=46
+  [rdhold/fsm/doc19] 679tok 15.1s gold=6
+  [rdhold/fsm/doc20] 419tok 9.4s gold=32
+  [rdhold/fsm/doc21] 202tok 4.5s gold=8
+  [rdhold/fsm/doc22] 687tok 15.6s gold=62
+  [rdhold/fsm/doc23] 1019tok 23.4s gold=92
+  [rdhold/fsm/doc24] 711tok 16.5s gold=48
+  [rdhold/fsm/doc25] 475tok 10.8s gold=43
+  [rdhold/fsm/doc26] 283tok 6.6s gold=44
+  [rdhold/fsm/doc27] 686tok 16.1s gold=40
+  [rdhold/fsm/doc28] 362tok 8.3s gold=22
+  [rdhold/fsm/doc29] 487tok 11.1s gold=57
+  [rdhold/fsm/doc30] 358tok 8.2s gold=16
+  [rdhold/fsm/doc31] 793tok 18.5s gold=67
+  [rdhold/fsm/doc32] 869tok 20.7s gold=38
+  [rdhold/fsm/doc33] 564tok 12.9s gold=37
+  [rdhold/fsm/doc34] 901tok 21.4s gold=28
+  [rdhold/fsm/doc35] 342tok 8.1s gold=57
+  [rdhold/fsm/doc36] 676tok 15.7s gold=27
+  [rdhold/fsm/doc37] 302tok 6.9s gold=24
+  [rdhold/fsm/doc38] 579tok 13.5s gold=24
+  [rdhold/fsm/doc39] 341tok 7.9s gold=18
+  [rdhold/fsm/doc40] 373tok 8.7s gold=60
+  [rdhold/fsm/doc41] 276tok 6.4s gold=38
+  [rdhold/fsm/doc42] 364tok 8.3s gold=22
+  [rdhold/fsm/doc43] 455tok 10.6s gold=33
+  [rdhold/fsm/doc44] 454tok 10.3s gold=51
+  [rdhold/fsm/doc45] 564tok 12.6s gold=22
+  [rdhold/fsm/doc46] 580tok 13.1s gold=39
+  [rdhold/fsm/doc47] 665tok 15.4s gold=44
+  [rdhold/fsm/doc48] 40tok 1.0s gold=35
+  [rdhold/fsm/doc49] 685tok 15.7s gold=55
+  [rdhold/fsm/doc50] 720tok 16.5s gold=35
+  [rdhold/fsm/doc51] 296tok 6.6s gold=26
+  [rdhold/fsm/doc52] 627tok 14.6s gold=73
+  [rdhold/fsm/doc53] 515tok 11.6s gold=32
+  [rdhold/fsm/doc54] 351tok 7.8s gold=39
+  [rdhold/fsm/doc55] 98tok 2.2s gold=32
+  [rdhold/fsm/doc56] 784tok 18.2s gold=27
+  [rdhold/fsm/doc57] 789tok 18.2s gold=48
+  [rdhold/fsm/doc58] 446tok 10.2s gold=52
+  [rdhold/fsm/doc59] 586tok 13.2s gold=27
+  [rdhold/fsm/doc60] 364tok 8.2s gold=34
+  [rdhold/fsm/doc61] 93tok 2.1s gold=19
+  [rdhold/fsm/doc62] 340tok 7.6s gold=23
+  [rdhold/fsm/doc63] 535tok 12.0s gold=29
+  [rdhold/fsm/doc64] 313tok 6.9s gold=20
+  [rdhold/fsm/doc65] 400tok 8.8s gold=22
+  [rdhold/fsm/doc66] 441tok 10.0s gold=23
+  [rdhold/fsm/doc67] 254tok 5.9s gold=51
+  [rdhold/fsm/doc68] 827tok 19.7s gold=42
+  [rdhold/fsm/doc69] 843tok 19.3s gold=20
+  [rdhold/fsm/doc70] 558tok 13.0s gold=20
+  [rdhold/fsm/doc71] 145tok 3.4s gold=27
+  [rdhold/fsm/doc72] 1709tok 43.0s gold=22
+  [rdhold/fsm/doc73] 843tok 20.5s gold=44
+  [rdhold/fsm/doc74] 1194tok 29.4s gold=51
+  [rdhold/fsm/doc75] 549tok 13.0s gold=14
+  [rdhold/fsm/doc76] 805tok 19.6s gold=50
+  [rdhold/fsm/doc77] 644tok 15.2s gold=40
+  [rdhold/fsm/doc78] 811tok 19.4s gold=29
+  [rdhold/fsm/doc79] 731tok 17.7s gold=132
+  [rdhold/fsm/doc80] 189tok 4.5s gold=29
+  [rdhold/fsm/doc81] 449tok 10.3s gold=24
+  [rdhold/fsm/doc82] 651tok 15.0s gold=46
+  [rdhold/fsm/doc83] 392tok 9.0s gold=29
+  [rdhold/fsm/doc84] 78tok 1.8s gold=66
+  [rdhold/fsm/doc85] 360tok 8.3s gold=25
+  [rdhold/fsm/doc86] 558tok 12.8s gold=46
+  [rdhold/fsm/doc87] 384tok 8.8s gold=45
+  [rdhold/fsm/doc88] 820tok 19.0s gold=29
+  [rdhold/fsm/doc89] 631tok 14.2s gold=34
+  [rdhold/fsm/doc90] 437tok 9.9s gold=5
+  [rdhold/fsm/doc91] 1928tok 47.6s gold=39
+  [rdhold/fsm/doc92] 324tok 7.4s gold=33
+  [rdhold/fsm/doc93] 416tok 9.3s gold=21
+  [rdhold/fsm/doc94] 636tok 14.5s gold=39
+  [rdhold/fsm/doc95] 187tok 4.2s gold=33
+  [rdhold/fsm/doc96] 415tok 9.6s gold=30
+  [rdhold/fsm/doc97] 446tok 10.2s gold=24
+  [rdhold/fsm/doc98] 260tok 6.0s gold=28
+  [rdhold/fsm/doc99] 451tok 10.1s gold=22
+[done] rdhold/fsm: +100 docs -> rdhold__fsm.jsonl
+===== Qwen2.5-0.5B/fsm: rc=0 in 0.34 h =====
+
+===== Qwen2.5-0.5B/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/prompt-assertion/doc0] 1071tok 23.6s gold=38
+  [rdhold/prompt-assertion/doc1] 841tok 18.1s gold=53
+  [rdhold/prompt-assertion/doc2] 3000tok 64.6s gold=19
+  [rdhold/prompt-assertion/doc3] 581tok 12.9s gold=41
+  [rdhold/prompt-assertion/doc4] 835tok 17.9s gold=16
+  [rdhold/prompt-assertion/doc5] 3000tok 67.3s gold=46
+  [rdhold/prompt-assertion/doc6] 509tok 11.0s gold=42
+  [rdhold/prompt-assertion/doc7] 206tok 4.5s gold=25
+  [rdhold/prompt-assertion/doc8] 999tok 21.9s gold=16
+  [rdhold/prompt-assertion/doc9] 928tok 19.5s gold=57
+  [rdhold/prompt-assertion/doc10] 200tok 4.3s gold=90
+  [rdhold/prompt-assertion/doc11] 1917tok 40.0s gold=24
+  [rdhold/prompt-assertion/doc12] 246tok 5.4s gold=31
+  [rdhold/prompt-assertion/doc13] 3000tok 64.0s gold=22
+  [rdhold/prompt-assertion/doc14] 279tok 6.1s gold=41
+  [rdhold/prompt-assertion/doc15] 375tok 7.9s gold=43
+  [rdhold/prompt-assertion/doc16] 3000tok 63.7s gold=52
+  [rdhold/prompt-assertion/doc17] 557tok 11.9s gold=33
+  [rdhold/prompt-assertion/doc18] 851tok 18.2s gold=46
+  [rdhold/prompt-assertion/doc19] 3000tok 67.3s gold=6
+  [rdhold/prompt-assertion/doc20] 767tok 17.4s gold=32
+  [rdhold/prompt-assertion/doc21] 1019tok 25.3s gold=8
+  [rdhold/prompt-assertion/doc22] 699tok 17.7s gold=62
+  [rdhold/prompt-assertion/doc23] 1068tok 24.5s gold=92
+  [rdhold/prompt-assertion/doc24] 885tok 19.7s gold=48
+  [rdhold/prompt-assertion/doc25] 608tok 13.5s gold=43
+  [rdhold/prompt-assertion/doc26] 374tok 8.0s gold=44
+  [rdhold/prompt-assertion/doc27] 849tok 18.1s gold=40
+  [rdhold/prompt-assertion/doc28] 234tok 5.5s gold=22
+  [rdhold/prompt-assertion/doc29] 3000tok 69.1s gold=57
+  [rdhold/prompt-assertion/doc30] 203tok 4.8s gold=16
+  [rdhold/prompt-assertion/doc31] 798tok 18.6s gold=67
+  [rdhold/prompt-assertion/doc32] 1115tok 26.4s gold=38
+  [rdhold/prompt-assertion/doc33] 748tok 17.2s gold=37
+  [rdhold/prompt-assertion/doc34] 1178tok 30.1s gold=28
+  [rdhold/prompt-assertion/doc35] 894tok 21.4s gold=57
+  [rdhold/prompt-assertion/doc36] 3000tok 67.4s gold=27
+  [rdhold/prompt-assertion/doc37] 431tok 10.2s gold=24
+  [rdhold/prompt-assertion/doc38] 893tok 18.9s gold=24
+  [rdhold/prompt-assertion/doc39] 520tok 11.0s gold=18
+  [rdhold/prompt-assertion/doc40] 1080tok 23.1s gold=60
+  [rdhold/prompt-assertion/doc41] 3000tok 64.5s gold=38
+  [rdhold/prompt-assertion/doc42] 3000tok 69.4s gold=22
+  [rdhold/prompt-assertion/doc43] 786tok 18.6s gold=33
+  [rdhold/prompt-assertion/doc44] 243tok 5.6s gold=51
+  [rdhold/prompt-assertion/doc45] 490tok 11.8s gold=22
+  [rdhold/prompt-assertion/doc46] 468tok 10.9s gold=39
+  [rdhold/prompt-assertion/doc47] 211tok 5.1s gold=44
+  [rdhold/prompt-assertion/doc48] 3000tok 69.0s gold=35
+  [rdhold/prompt-assertion/doc49] 1228tok 27.8s gold=55
+  [rdhold/prompt-assertion/doc50] 851tok 19.2s gold=35
+  [rdhold/prompt-assertion/doc51] 3000tok 69.7s gold=26
+  [rdhold/prompt-assertion/doc52] 599tok 13.6s gold=73
+  [rdhold/prompt-assertion/doc53] 640tok 14.3s gold=32
+  [rdhold/prompt-assertion/doc54] 605tok 13.3s gold=39
+  [rdhold/prompt-assertion/doc55] 1041tok 24.1s gold=32
+  [rdhold/prompt-assertion/doc56] 950tok 22.9s gold=27
+  [rdhold/prompt-assertion/doc57] 805tok 19.6s gold=48
+  [rdhold/prompt-assertion/doc58] 1107tok 26.7s gold=52
+  [rdhold/prompt-assertion/doc59] 3000tok 69.9s gold=27
+  [rdhold/prompt-assertion/doc60] 659tok 14.8s gold=34
+  [rdhold/prompt-assertion/doc61] 731tok 16.2s gold=19
+  [rdhold/prompt-assertion/doc62] 608tok 13.9s gold=23
+  [rdhold/prompt-assertion/doc63] 3000tok 68.7s gold=29
+  [rdhold/prompt-assertion/doc64] 340tok 7.9s gold=20
+  [rdhold/prompt-assertion/doc65] 3000tok 64.4s gold=22
+  [rdhold/prompt-assertion/doc66] 812tok 18.7s gold=23
+  [rdhold/prompt-assertion/doc67] 164tok 3.8s gold=51
+  [rdhold/prompt-assertion/doc68] 3000tok 64.7s gold=42
+  [rdhold/prompt-assertion/doc69] 2312tok 51.7s gold=20
+  [rdhold/prompt-assertion/doc70] 609tok 13.7s gold=20
+  [rdhold/prompt-assertion/doc71] 985tok 23.0s gold=27
+  [rdhold/prompt-assertion/doc72] 900tok 21.2s gold=22
+  [rdhold/prompt-assertion/doc73] 3000tok 69.5s gold=44
+  [rdhold/prompt-assertion/doc74] 1251tok 28.4s gold=51
+  [rdhold/prompt-assertion/doc75] 354tok 7.7s gold=14
+  [rdhold/prompt-assertion/doc76] 3000tok 65.5s gold=50
+  [rdhold/prompt-assertion/doc77] 693tok 15.7s gold=40
+  [rdhold/prompt-assertion/doc78] 781tok 16.6s gold=29
+  [rdhold/prompt-assertion/doc79] 1127tok 24.6s gold=132
+  [rdhold/prompt-assertion/doc80] 3000tok 64.2s gold=29
+  [rdhold/prompt-assertion/doc81] 1004tok 22.1s gold=24
+  [rdhold/prompt-assertion/doc82] 2778tok 59.8s gold=46
+  [rdhold/prompt-assertion/doc83] 789tok 16.8s gold=29
+  [rdhold/prompt-assertion/doc84] 717tok 15.4s gold=66
+  [rdhold/prompt-assertion/doc85] 632tok 13.5s gold=25
+  [rdhold/prompt-assertion/doc86] 933tok 21.3s gold=46
+  [rdhold/prompt-assertion/doc87] 542tok 11.9s gold=45
+  [rdhold/prompt-assertion/doc88] 135tok 3.0s gold=29
+  [rdhold/prompt-assertion/doc89] 703tok 15.4s gold=34
+  [rdhold/prompt-assertion/doc90] 592tok 14.3s gold=5
+  [rdhold/prompt-assertion/doc91] 792tok 17.8s gold=39
+  [rdhold/prompt-assertion/doc92] 3000tok 65.4s gold=33
+  [rdhold/prompt-assertion/doc93] 834tok 18.0s gold=21
+  [rdhold/prompt-assertion/doc94] 766tok 16.7s gold=39
+  [rdhold/prompt-assertion/doc95] 321tok 6.9s gold=33
+  [rdhold/prompt-assertion/doc96] 3000tok 67.2s gold=30
+  [rdhold/prompt-assertion/doc97] 330tok 7.7s gold=24
+  [rdhold/prompt-assertion/doc98] 645tok 13.7s gold=28
+  [rdhold/prompt-assertion/doc99] 560tok 12.0s gold=22
+[done] rdhold/prompt-assertion: +100 docs -> rdhold__prompt-assertion.jsonl
+  [rdhold/few-shot/doc0] 970tok 21.8s gold=38
+  [rdhold/few-shot/doc1] 178tok 3.8s gold=53
+  [rdhold/few-shot/doc2] 890tok 19.0s gold=19
+  [rdhold/few-shot/doc3] 236tok 5.0s gold=41
+  [rdhold/few-shot/doc4] 345tok 7.3s gold=16
+  [rdhold/few-shot/doc5] 669tok 14.3s gold=46
+  [rdhold/few-shot/doc6] 3000tok 63.5s gold=42
+  [rdhold/few-shot/doc7] 471tok 10.2s gold=25
+  [rdhold/few-shot/doc8] 949tok 20.2s gold=16
+  [rdhold/few-shot/doc9] 189tok 4.1s gold=57
+  [rdhold/few-shot/doc10] 250tok 5.3s gold=90
+  [rdhold/few-shot/doc11] 430tok 8.9s gold=24
+  [rdhold/few-shot/doc12] 246tok 5.2s gold=31
+  [rdhold/few-shot/doc13] 963tok 21.0s gold=22
+  [rdhold/few-shot/doc14] 186tok 4.1s gold=41
+  [rdhold/few-shot/doc15] 180tok 4.0s gold=43
+  [rdhold/few-shot/doc16] 772tok 17.0s gold=52
+  [rdhold/few-shot/doc17] 134tok 3.0s gold=33
+  [rdhold/few-shot/doc18] 574tok 13.0s gold=46
+  [rdhold/few-shot/doc19] 132tok 2.9s gold=6
+  [rdhold/few-shot/doc20] 416tok 9.1s gold=32
+  [rdhold/few-shot/doc21] 803tok 17.7s gold=8
+  [rdhold/few-shot/doc22] 616tok 13.3s gold=62
+  [rdhold/few-shot/doc23] 167tok 3.6s gold=92
+  [rdhold/few-shot/doc24] 1056tok 22.5s gold=48
+  [rdhold/few-shot/doc25] 221tok 4.9s gold=43
+  [rdhold/few-shot/doc26] 345tok 7.7s gold=44
+  [rdhold/few-shot/doc27] 864tok 20.7s gold=40
+  [rdhold/few-shot/doc28] 687tok 15.5s gold=22
+  [rdhold/few-shot/doc29] 185tok 4.4s gold=57
+  [rdhold/few-shot/doc30] 541tok 12.9s gold=16
+  [rdhold/few-shot/doc31] 118tok 2.9s gold=67
+  [rdhold/few-shot/doc32] 205tok 4.7s gold=38
+  [rdhold/few-shot/doc33] 663tok 15.0s gold=37
+  [rdhold/few-shot/doc34] 269tok 6.1s gold=28
+  [rdhold/few-shot/doc35] 152tok 3.5s gold=57
+  [rdhold/few-shot/doc36] 370tok 8.7s gold=27
+  [rdhold/few-shot/doc37] 248tok 5.6s gold=24
+  [rdhold/few-shot/doc38] 211tok 4.5s gold=24
+  [rdhold/few-shot/doc39] 3000tok 64.4s gold=18
+  [rdhold/few-shot/doc40] 203tok 4.5s gold=60
+  [rdhold/few-shot/doc41] 852tok 17.9s gold=38
+  [rdhold/few-shot/doc42] 500tok 11.3s gold=22
+  [rdhold/few-shot/doc43] 208tok 4.4s gold=33
+  [rdhold/few-shot/doc44] 95tok 2.1s gold=51
+  [rdhold/few-shot/doc45] 206tok 4.4s gold=22
+  [rdhold/few-shot/doc46] 451tok 9.4s gold=39
+  [rdhold/few-shot/doc47] 273tok 5.7s gold=44
+  [rdhold/few-shot/doc48] 121tok 2.6s gold=35
+  [rdhold/few-shot/doc49] 980tok 20.5s gold=55
+  [rdhold/few-shot/doc50] 964tok 21.5s gold=35
+  [rdhold/few-shot/doc51] 692tok 15.3s gold=26
+  [rdhold/few-shot/doc52] 675tok 14.5s gold=73
+  [rdhold/few-shot/doc53] 470tok 10.6s gold=32
+  [rdhold/few-shot/doc54] 626tok 14.0s gold=39
+  [rdhold/few-shot/doc55] 589tok 12.8s gold=32
+  [rdhold/few-shot/doc56] 3000tok 68.1s gold=27
+  [rdhold/few-shot/doc57] 3000tok 67.8s gold=48
+  [rdhold/few-shot/doc58] 875tok 18.8s gold=52
+  [rdhold/few-shot/doc59] 811tok 18.4s gold=27
+  [rdhold/few-shot/doc60] 270tok 5.7s gold=34
+  [rdhold/few-shot/doc61] 361tok 8.6s gold=19
+  [rdhold/few-shot/doc62] 245tok 5.2s gold=23
+  [rdhold/few-shot/doc63] 216tok 4.7s gold=29
+  [rdhold/few-shot/doc64] 151tok 3.2s gold=20
+  [rdhold/few-shot/doc65] 343tok 7.6s gold=22
+  [rdhold/few-shot/doc66] 192tok 4.7s gold=23
+  [rdhold/few-shot/doc67] 87tok 2.3s gold=51
+  [rdhold/few-shot/doc68] 79tok 2.1s gold=42
+  [rdhold/few-shot/doc69] 724tok 16.2s gold=20
+  [rdhold/few-shot/doc70] 571tok 12.3s gold=20
+  [rdhold/few-shot/doc71] 1001tok 21.6s gold=27
+  [rdhold/few-shot/doc72] 214tok 5.0s gold=22
+  [rdhold/few-shot/doc73] 153tok 3.7s gold=44
+  [rdhold/few-shot/doc74] 198tok 4.3s gold=51
+  [rdhold/few-shot/doc75] 93tok 2.0s gold=14
+  [rdhold/few-shot/doc76] 197tok 4.3s gold=50
+  [rdhold/few-shot/doc77] 662tok 14.7s gold=40
+  [rdhold/few-shot/doc78] 752tok 15.6s gold=29
+  [rdhold/few-shot/doc79] 343tok 7.3s gold=132
+  [rdhold/few-shot/doc80] 309tok 6.6s gold=29
+  [rdhold/few-shot/doc81] 927tok 21.0s gold=24
+  [rdhold/few-shot/doc82] 273tok 6.3s gold=46
+  [rdhold/few-shot/doc83] 499tok 10.8s gold=29
+  [rdhold/few-shot/doc84] 85tok 1.8s gold=66
+  [rdhold/few-shot/doc85] 241tok 5.4s gold=25
+  [rdhold/few-shot/doc86] 690tok 15.1s gold=46
+  [rdhold/few-shot/doc87] 313tok 7.1s gold=45
+  [rdhold/few-shot/doc88] 1461tok 33.4s gold=29
+  [rdhold/few-shot/doc89] 763tok 15.7s gold=34
+  [rdhold/few-shot/doc90] 85tok 1.9s gold=5
+  [rdhold/few-shot/doc91] 815tok 16.9s gold=39
+  [rdhold/few-shot/doc92] 589tok 12.3s gold=33
+  [rdhold/few-shot/doc93] 86tok 1.9s gold=21
+  [rdhold/few-shot/doc94] 480tok 11.7s gold=39
+  [rdhold/few-shot/doc95] 264tok 6.0s gold=33
+  [rdhold/few-shot/doc96] 3000tok 70.7s gold=30
+  [rdhold/few-shot/doc97] 175tok 4.5s gold=24
+  [rdhold/few-shot/doc98] 209tok 5.9s gold=28
+  [rdhold/few-shot/doc99] 3000tok 82.2s gold=22
+[done] rdhold/few-shot: +100 docs -> rdhold__few-shot.jsonl
+===== Qwen2.5-0.5B/PA+FS: rc=0 in 1.12 h =====
+
+===== Qwen2.5-1.5B/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/fsm/doc0] 392tok 16.5s gold=38
+  [rdhold/fsm/doc1] 1222tok 44.7s gold=53
+  [rdhold/fsm/doc2] 720tok 24.4s gold=19
+  [rdhold/fsm/doc3] 628tok 22.7s gold=41
+  [rdhold/fsm/doc4] 648tok 22.7s gold=16
+  [rdhold/fsm/doc5] 193tok 6.7s gold=46
+  [rdhold/fsm/doc6] 367tok 13.6s gold=42
+  [rdhold/fsm/doc7] 398tok 13.5s gold=25
+  [rdhold/fsm/doc8] 298tok 11.3s gold=16
+  [rdhold/fsm/doc9] 471tok 17.4s gold=57
+  [rdhold/fsm/doc10] 393tok 13.4s gold=90
+  [rdhold/fsm/doc11] 233tok 8.1s gold=24
+  [rdhold/fsm/doc12] 419tok 14.9s gold=31
+  [rdhold/fsm/doc13] 163tok 6.2s gold=22
+  [rdhold/fsm/doc14] 449tok 15.2s gold=41
+  [rdhold/fsm/doc15] 328tok 11.5s gold=43
+  [rdhold/fsm/doc16] 323tok 11.3s gold=52
+  [rdhold/fsm/doc17] 174tok 6.5s gold=33
+  [rdhold/fsm/doc18] 646tok 23.5s gold=46
+  [rdhold/fsm/doc19] 87tok 3.2s gold=6
+  [rdhold/fsm/doc20] 222tok 7.8s gold=32
+  [rdhold/fsm/doc21] 906tok 32.3s gold=8
+  [rdhold/fsm/doc22] 685tok 25.0s gold=62
+  [rdhold/fsm/doc23] 875tok 32.4s gold=92
+  [rdhold/fsm/doc24] 858tok 30.4s gold=48
+  [rdhold/fsm/doc25] 1197tok 42.9s gold=43
+  [rdhold/fsm/doc26] 250tok 8.5s gold=44
+  [rdhold/fsm/doc27] 674tok 23.6s gold=40
+  [rdhold/fsm/doc28] 254tok 8.6s gold=22
+  [rdhold/fsm/doc29] 603tok 20.5s gold=57
+  [rdhold/fsm/doc30] 564tok 20.0s gold=16
+  [rdhold/fsm/doc31] 701tok 25.3s gold=67
+  [rdhold/fsm/doc32] 867tok 31.1s gold=38
+  [rdhold/fsm/doc33] 679tok 23.8s gold=37
+  [rdhold/fsm/doc34] 252tok 8.6s gold=28
+  [rdhold/fsm/doc35] 699tok 23.4s gold=57
+  [rdhold/fsm/doc36] 209tok 7.6s gold=27
+  [rdhold/fsm/doc37] 639tok 22.4s gold=24
+  [rdhold/fsm/doc38] 881tok 31.5s gold=24
+  [rdhold/fsm/doc39] 511tok 17.8s gold=18
+  [rdhold/fsm/doc40] 1064tok 38.1s gold=60
+  [rdhold/fsm/doc41] 986tok 34.7s gold=38
+  [rdhold/fsm/doc42] 247tok 9.0s gold=22
+  [rdhold/fsm/doc43] 131tok 4.7s gold=33
+  [rdhold/fsm/doc44] 583tok 20.2s gold=51
+  [rdhold/fsm/doc45] 634tok 22.0s gold=22
+  [rdhold/fsm/doc46] 361tok 12.9s gold=39
+  [rdhold/fsm/doc47] 2969tok 119.3s gold=44
+  [rdhold/fsm/doc48] 875tok 30.8s gold=35
+  [rdhold/fsm/doc49] 451tok 17.2s gold=55
+  [rdhold/fsm/doc50] 781tok 30.9s gold=35
+  [rdhold/fsm/doc51] 476tok 17.2s gold=26
+  [rdhold/fsm/doc52] 1018tok 39.8s gold=73
+  [rdhold/fsm/doc53] 647tok 22.2s gold=32
+  [rdhold/fsm/doc54] 408tok 14.2s gold=39
+  [rdhold/fsm/doc55] 2991tok 116.9s gold=32
+  [rdhold/fsm/doc56] 614tok 20.6s gold=27
+  [rdhold/fsm/doc57] 834tok 29.4s gold=48
+  [rdhold/fsm/doc58] 2976tok 116.9s gold=52
+  [rdhold/fsm/doc59] 93tok 3.4s gold=27
+  [rdhold/fsm/doc60] 170tok 6.2s gold=34
+  [rdhold/fsm/doc61] 650tok 22.3s gold=19
+  [rdhold/fsm/doc62] 478tok 16.3s gold=23
+  [rdhold/fsm/doc63] 208tok 7.2s gold=29
+  [rdhold/fsm/doc64] 311tok 10.6s gold=20
+  [rdhold/fsm/doc65] 129tok 4.4s gold=22
+  [rdhold/fsm/doc66] 556tok 19.3s gold=23
+  [rdhold/fsm/doc67] 377tok 13.1s gold=51
+  [rdhold/fsm/doc68] 1012tok 37.8s gold=42
+  [rdhold/fsm/doc69] 782tok 29.9s gold=20
+  [rdhold/fsm/doc70] 573tok 22.2s gold=20
+  [rdhold/fsm/doc71] 841tok 30.9s gold=27
+  [rdhold/fsm/doc72] 915tok 33.2s gold=22
+  [rdhold/fsm/doc73] 497tok 17.3s gold=44
+  [rdhold/fsm/doc74] 1069tok 40.6s gold=51
+  [rdhold/fsm/doc75] 583tok 20.6s gold=14
+  [rdhold/fsm/doc76] 478tok 17.3s gold=50
+  [rdhold/fsm/doc77] 41tok 1.6s gold=40
+  [rdhold/fsm/doc78] 415tok 14.8s gold=29
+  [rdhold/fsm/doc79] 1104tok 37.7s gold=132
+  [rdhold/fsm/doc80] 243tok 7.5s gold=29
+  [rdhold/fsm/doc81] 2979tok 97.0s gold=24
+  [rdhold/fsm/doc82] 177tok 4.6s gold=46
+  [rdhold/fsm/doc83] 82tok 2.3s gold=29
+  [rdhold/fsm/doc84] 281tok 7.2s gold=66
+  [rdhold/fsm/doc85] 332tok 8.9s gold=25
+  [rdhold/fsm/doc86] 425tok 12.7s gold=46
+  [rdhold/fsm/doc87] 392tok 12.6s gold=45
+  [rdhold/fsm/doc88] 84tok 2.7s gold=29
+  [rdhold/fsm/doc89] 545tok 17.1s gold=34
+  [rdhold/fsm/doc90] 477tok 14.7s gold=5
+  [rdhold/fsm/doc91] 322tok 10.9s gold=39
+  [rdhold/fsm/doc92] 2982tok 110.2s gold=33
+  [rdhold/fsm/doc93] 2988tok 110.6s gold=21
+  [rdhold/fsm/doc94] 439tok 13.7s gold=39
+  [rdhold/fsm/doc95] 343tok 11.1s gold=33
+  [rdhold/fsm/doc96] 779tok 28.0s gold=30
+  [rdhold/fsm/doc97] 491tok 16.8s gold=24
+  [rdhold/fsm/doc98] 439tok 15.1s gold=28
+  [rdhold/fsm/doc99] 541tok 19.0s gold=22
+[done] rdhold/fsm: +100 docs -> rdhold__fsm.jsonl
+===== Qwen2.5-1.5B/fsm: rc=0 in 0.67 h =====
+
+===== Qwen2.5-1.5B/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/prompt-assertion/doc0] 3000tok 98.6s gold=38
+  [rdhold/prompt-assertion/doc1] 1632tok 54.6s gold=53
+  [rdhold/prompt-assertion/doc2] 545tok 18.3s gold=19
+  [rdhold/prompt-assertion/doc3] 3000tok 96.8s gold=41
+  [rdhold/prompt-assertion/doc4] 654tok 20.4s gold=16
+  [rdhold/prompt-assertion/doc5] 498tok 15.8s gold=46
+  [rdhold/prompt-assertion/doc6] 3000tok 93.8s gold=42
+  [rdhold/prompt-assertion/doc7] 1076tok 34.0s gold=25
+  [rdhold/prompt-assertion/doc8] 616tok 19.2s gold=16
+  [rdhold/prompt-assertion/doc9] 817tok 27.0s gold=57
+  [rdhold/prompt-assertion/doc10] 646tok 21.3s gold=90
+  [rdhold/prompt-assertion/doc11] 347tok 11.7s gold=24
+  [rdhold/prompt-assertion/doc12] 736tok 24.4s gold=31
+  [rdhold/prompt-assertion/doc13] 259tok 8.7s gold=22
+  [rdhold/prompt-assertion/doc14] 572tok 18.8s gold=41
+  [rdhold/prompt-assertion/doc15] 562tok 18.1s gold=43
+  [rdhold/prompt-assertion/doc16] 453tok 14.6s gold=52
+  [rdhold/prompt-assertion/doc17] 173tok 5.5s gold=33
+  [rdhold/prompt-assertion/doc18] 225tok 7.0s gold=46
+  [rdhold/prompt-assertion/doc19] 122tok 3.7s gold=6
+  [rdhold/prompt-assertion/doc20] 669tok 20.5s gold=32
+  [rdhold/prompt-assertion/doc21] 929tok 28.5s gold=8
+  [rdhold/prompt-assertion/doc22] 525tok 16.2s gold=62
+  [rdhold/prompt-assertion/doc23] 783tok 24.1s gold=92
+  [rdhold/prompt-assertion/doc24] 52tok 1.7s gold=48
+  [rdhold/prompt-assertion/doc25] 653tok 19.8s gold=43
+  [rdhold/prompt-assertion/doc26] 83tok 2.7s gold=44
+  [rdhold/prompt-assertion/doc27] 3000tok 93.2s gold=40
+  [rdhold/prompt-assertion/doc28] 984tok 30.5s gold=22
+  [rdhold/prompt-assertion/doc29] 418tok 13.3s gold=57
+  [rdhold/prompt-assertion/doc30] 495tok 15.6s gold=16
+  [rdhold/prompt-assertion/doc31] 726tok 22.2s gold=67
+  [rdhold/prompt-assertion/doc32] 874tok 27.5s gold=38
+  [rdhold/prompt-assertion/doc33] 3000tok 98.7s gold=37
+  [rdhold/prompt-assertion/doc34] 1136tok 36.6s gold=28
+  [rdhold/prompt-assertion/doc35] 754tok 22.7s gold=57
+  [rdhold/prompt-assertion/doc36] 217tok 6.5s gold=27
+  [rdhold/prompt-assertion/doc37] 3000tok 88.6s gold=24
+  [rdhold/prompt-assertion/doc38] 3000tok 86.5s gold=24
+  [rdhold/prompt-assertion/doc39] 694tok 20.6s gold=18
+  [rdhold/prompt-assertion/doc40] 229tok 7.2s gold=60
+  [rdhold/prompt-assertion/doc41] 652tok 18.7s gold=38
+  [rdhold/prompt-assertion/doc42] 247tok 7.2s gold=22
+  [rdhold/prompt-assertion/doc43] 398tok 11.5s gold=33
+  [rdhold/prompt-assertion/doc44] 745tok 21.8s gold=51
+  [rdhold/prompt-assertion/doc45] 582tok 17.2s gold=22
+  [rdhold/prompt-assertion/doc46] 417tok 12.3s gold=39
+  [rdhold/prompt-assertion/doc47] 3000tok 87.4s gold=44
+  [rdhold/prompt-assertion/doc48] 917tok 29.4s gold=35
+  [rdhold/prompt-assertion/doc49] 171tok 5.9s gold=55
+  [rdhold/prompt-assertion/doc50] 1027tok 29.9s gold=35
+  [rdhold/prompt-assertion/doc51] 3000tok 95.0s gold=26
+  [rdhold/prompt-assertion/doc52] 957tok 28.8s gold=73
+  [rdhold/prompt-assertion/doc53] 254tok 7.4s gold=32
+  [rdhold/prompt-assertion/doc54] 355tok 10.6s gold=39
+  [rdhold/prompt-assertion/doc55] 569tok 16.4s gold=32
+  [rdhold/prompt-assertion/doc56] 333tok 10.5s gold=27
+  [rdhold/prompt-assertion/doc57] 266tok 7.5s gold=48
+  [rdhold/prompt-assertion/doc58] 3000tok 86.6s gold=52
+  [rdhold/prompt-assertion/doc59] 606tok 18.1s gold=27
+  [rdhold/prompt-assertion/doc60] 266tok 7.8s gold=34
+  [rdhold/prompt-assertion/doc61] 608tok 18.0s gold=19
+  [rdhold/prompt-assertion/doc62] 702tok 20.7s gold=23
+  [rdhold/prompt-assertion/doc63] 3000tok 87.3s gold=29
+  [rdhold/prompt-assertion/doc64] 312tok 9.7s gold=20
+  [rdhold/prompt-assertion/doc65] 360tok 10.7s gold=22
+  [rdhold/prompt-assertion/doc66] 649tok 19.8s gold=23
+  [rdhold/prompt-assertion/doc67] 318tok 9.5s gold=51
+  [rdhold/prompt-assertion/doc68] 977tok 28.8s gold=42
+  [rdhold/prompt-assertion/doc69] 938tok 29.1s gold=20
+  [rdhold/prompt-assertion/doc70] 774tok 24.5s gold=20
+  [rdhold/prompt-assertion/doc71] 714tok 21.7s gold=27
+  [rdhold/prompt-assertion/doc72] 3000tok 97.4s gold=22
+  [rdhold/prompt-assertion/doc73] 683tok 21.8s gold=44
+  [rdhold/prompt-assertion/doc74] 706tok 21.6s gold=51
+  [rdhold/prompt-assertion/doc75] 325tok 10.4s gold=14
+  [rdhold/prompt-assertion/doc76] 278tok 8.9s gold=50
+  [rdhold/prompt-assertion/doc77] 41tok 1.5s gold=40
+  [rdhold/prompt-assertion/doc78] 438tok 13.7s gold=29
+  [rdhold/prompt-assertion/doc79] 805tok 25.3s gold=132
+  [rdhold/prompt-assertion/doc80] 331tok 10.5s gold=29
+  [rdhold/prompt-assertion/doc81] 832tok 26.4s gold=24
+  [rdhold/prompt-assertion/doc82] 998tok 31.6s gold=46
+  [rdhold/prompt-assertion/doc83] 3000tok 94.0s gold=29
+  [rdhold/prompt-assertion/doc84] 3000tok 96.1s gold=66
+  [rdhold/prompt-assertion/doc85] 736tok 24.4s gold=25
+  [rdhold/prompt-assertion/doc86] 3000tok 96.7s gold=46
+  [rdhold/prompt-assertion/doc87] 3000tok 97.7s gold=45
+  [rdhold/prompt-assertion/doc88] 178tok 5.9s gold=29
+  [rdhold/prompt-assertion/doc89] 606tok 19.2s gold=34
+  [rdhold/prompt-assertion/doc90] 3000tok 93.7s gold=5
+  [rdhold/prompt-assertion/doc91] 456tok 15.2s gold=39
+  [rdhold/prompt-assertion/doc92] 809tok 26.4s gold=33
+  [rdhold/prompt-assertion/doc93] 493tok 16.2s gold=21
+  [rdhold/prompt-assertion/doc94] 506tok 16.9s gold=39
+  [rdhold/prompt-assertion/doc95] 927tok 31.1s gold=33
+  [rdhold/prompt-assertion/doc96] 791tok 26.3s gold=30
+  [rdhold/prompt-assertion/doc97] 268tok 8.9s gold=24
+  [rdhold/prompt-assertion/doc98] 742tok 24.8s gold=28
+  [rdhold/prompt-assertion/doc99] 566tok 19.0s gold=22
+[done] rdhold/prompt-assertion: +100 docs -> rdhold__prompt-assertion.jsonl
+  [rdhold/few-shot/doc0] 3000tok 98.8s gold=38
+  [rdhold/few-shot/doc1] 888tok 29.3s gold=53
+  [rdhold/few-shot/doc2] 756tok 24.2s gold=19
+  [rdhold/few-shot/doc3] 543tok 17.3s gold=41
+  [rdhold/few-shot/doc4] 776tok 26.0s gold=16
+  [rdhold/few-shot/doc5] 646tok 22.0s gold=46
+  [rdhold/few-shot/doc6] 407tok 13.8s gold=42
+  [rdhold/few-shot/doc7] 456tok 14.9s gold=25
+  [rdhold/few-shot/doc8] 1184tok 37.6s gold=16
+  [rdhold/few-shot/doc9] 810tok 26.0s gold=57
+  [rdhold/few-shot/doc10] 566tok 17.9s gold=90
+  [rdhold/few-shot/doc11] 408tok 12.9s gold=24
+  [rdhold/few-shot/doc12] 847tok 26.2s gold=31
+  [rdhold/few-shot/doc13] 242tok 7.7s gold=22
+  [rdhold/few-shot/doc14] 357tok 11.2s gold=41
+  [rdhold/few-shot/doc15] 525tok 15.8s gold=43
+  [rdhold/few-shot/doc16] 425tok 13.7s gold=52
+  [rdhold/few-shot/doc17] 218tok 6.8s gold=33
+  [rdhold/few-shot/doc18] 3000tok 90.6s gold=46
+  [rdhold/few-shot/doc19] 183tok 5.7s gold=6
+  [rdhold/few-shot/doc20] 412tok 12.8s gold=32
+  [rdhold/few-shot/doc21] 974tok 30.3s gold=8
+  [rdhold/few-shot/doc22] 746tok 22.9s gold=62
+  [rdhold/few-shot/doc23] 3000tok 91.6s gold=92
+  [rdhold/few-shot/doc24] 1013tok 31.0s gold=48
+  [rdhold/few-shot/doc25] 485tok 16.3s gold=43
+  [rdhold/few-shot/doc26] 3000tok 98.7s gold=44
+  [rdhold/few-shot/doc27] 771tok 25.7s gold=40
+  [rdhold/few-shot/doc28] 176tok 6.0s gold=22
+  [rdhold/few-shot/doc29] 667tok 22.4s gold=57
+  [rdhold/few-shot/doc30] 452tok 14.8s gold=16
+  [rdhold/few-shot/doc31] 724tok 23.6s gold=67
+  [rdhold/few-shot/doc32] 174tok 5.9s gold=38
+  [rdhold/few-shot/doc33] 322tok 10.1s gold=37
+  [rdhold/few-shot/doc34] 862tok 26.6s gold=28
+  [rdhold/few-shot/doc35] 251tok 8.0s gold=57
+  [rdhold/few-shot/doc36] 1130tok 34.5s gold=27
+  [rdhold/few-shot/doc37] 709tok 20.6s gold=24
+  [rdhold/few-shot/doc38] 512tok 15.5s gold=24
+  [rdhold/few-shot/doc39] 489tok 14.9s gold=18
+  [rdhold/few-shot/doc40] 1041tok 31.2s gold=60
+  [rdhold/few-shot/doc41] 505tok 15.1s gold=38
+  [rdhold/few-shot/doc42] 563tok 16.9s gold=22
+  [rdhold/few-shot/doc43] 890tok 26.3s gold=33
+  [rdhold/few-shot/doc44] 650tok 19.5s gold=51
+  [rdhold/few-shot/doc45] 687tok 21.0s gold=22
+  [rdhold/few-shot/doc46] 627tok 19.2s gold=39
+  [rdhold/few-shot/doc47] 659tok 20.0s gold=44
+  [rdhold/few-shot/doc48] 645tok 19.5s gold=35
+  [rdhold/few-shot/doc49] 3000tok 97.5s gold=55
+  [rdhold/few-shot/doc50] 915tok 30.5s gold=35
+  [rdhold/few-shot/doc51] 443tok 15.0s gold=26
+  [rdhold/few-shot/doc52] 922tok 30.5s gold=73
+  [rdhold/few-shot/doc53] 909tok 29.3s gold=32
+  [rdhold/few-shot/doc54] 510tok 16.4s gold=39
+  [rdhold/few-shot/doc55] 352tok 11.6s gold=32
+  [rdhold/few-shot/doc56] 200tok 7.0s gold=27
+  [rdhold/few-shot/doc57] 1051tok 34.6s gold=48
+  [rdhold/few-shot/doc58] 3000tok 98.6s gold=52
+  [rdhold/few-shot/doc59] 471tok 16.1s gold=27
+  [rdhold/few-shot/doc60] 301tok 10.1s gold=34
+  [rdhold/few-shot/doc61] 887tok 27.1s gold=19
+  [rdhold/few-shot/doc62] 594tok 18.1s gold=23
+  [rdhold/few-shot/doc63] 3000tok 93.3s gold=29
+  [rdhold/few-shot/doc64] 161tok 5.0s gold=20
+  [rdhold/few-shot/doc65] 564tok 16.5s gold=22
+  [rdhold/few-shot/doc66] 737tok 20.9s gold=23
+  [rdhold/few-shot/doc67] 325tok 9.5s gold=51
+  [rdhold/few-shot/doc68] 817tok 23.3s gold=42
+  [rdhold/few-shot/doc69] 840tok 24.9s gold=20
+  [rdhold/few-shot/doc70] 697tok 21.2s gold=20
+  [rdhold/few-shot/doc71] 995tok 30.2s gold=27
+  [rdhold/few-shot/doc72] 943tok 27.3s gold=22
+  [rdhold/few-shot/doc73] 510tok 14.9s gold=44
+  [rdhold/few-shot/doc74] 1219tok 35.5s gold=51
+  [rdhold/few-shot/doc75] 416tok 12.1s gold=14
+  [rdhold/few-shot/doc76] 263tok 8.0s gold=50
+  [rdhold/few-shot/doc77] 751tok 21.2s gold=40
+  [rdhold/few-shot/doc78] 716tok 20.5s gold=29
+  [rdhold/few-shot/doc79] 246tok 7.5s gold=132
+  [rdhold/few-shot/doc80] 168tok 5.3s gold=29
+  [rdhold/few-shot/doc81] 1247tok 36.7s gold=24
+  [rdhold/few-shot/doc82] 129tok 4.0s gold=46
+  [rdhold/few-shot/doc83] 3000tok 88.9s gold=29
+  [rdhold/few-shot/doc84] 649tok 19.3s gold=66
+  [rdhold/few-shot/doc85] 340tok 10.3s gold=25
+  [rdhold/few-shot/doc86] 559tok 16.6s gold=46
+  [rdhold/few-shot/doc87] 193tok 5.9s gold=45
+  [rdhold/few-shot/doc88] 138tok 4.2s gold=29
+  [rdhold/few-shot/doc89] 381tok 11.7s gold=34
+  [rdhold/few-shot/doc90] 273tok 8.6s gold=5
+  [rdhold/few-shot/doc91] 875tok 25.7s gold=39
+  [rdhold/few-shot/doc92] 1588tok 48.5s gold=33
+  [rdhold/few-shot/doc93] 417tok 12.4s gold=21
+  [rdhold/few-shot/doc94] 298tok 8.8s gold=39
+  [rdhold/few-shot/doc95] 997tok 28.6s gold=33
+  [rdhold/few-shot/doc96] 528tok 14.8s gold=30
+  [rdhold/few-shot/doc97] 244tok 6.9s gold=24
+  [rdhold/few-shot/doc98] 551tok 15.7s gold=28
+  [rdhold/few-shot/doc99] 599tok 15.5s gold=22
+[done] rdhold/few-shot: +100 docs -> rdhold__few-shot.jsonl
+===== Qwen2.5-1.5B/PA+FS: rc=0 in 1.54 h =====
+
+===== Qwen2.5-7B/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00, 29.45it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 31.92it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/fsm/doc0] 853tok 36.2s gold=38
+  [rdhold/fsm/doc1] 2973tok 122.0s gold=53
+  [rdhold/fsm/doc2] 635tok 22.0s gold=19
+  [rdhold/fsm/doc3] 2966tok 124.3s gold=41
+  [rdhold/fsm/doc4] 896tok 31.2s gold=16
+  [rdhold/fsm/doc5] 2974tok 123.3s gold=46
+  [rdhold/fsm/doc6] 2964tok 122.8s gold=42
+  [rdhold/fsm/doc7] 394tok 13.6s gold=25
+  [rdhold/fsm/doc8] 876tok 36.1s gold=16
+  [rdhold/fsm/doc9] 2977tok 130.8s gold=57
+  [rdhold/fsm/doc10] 873tok 33.7s gold=90
+  [rdhold/fsm/doc11] 718tok 23.8s gold=24
+  [rdhold/fsm/doc12] 2962tok 128.1s gold=31
+  [rdhold/fsm/doc13] 2966tok 121.9s gold=22
+  [rdhold/fsm/doc14] 2974tok 127.8s gold=41
+  [rdhold/fsm/doc15] 694tok 23.6s gold=43
+  [rdhold/fsm/doc16] 798tok 28.7s gold=52
+  [rdhold/fsm/doc17] 1261tok 44.2s gold=33
+  [rdhold/fsm/doc18] 496tok 19.2s gold=46
+  [rdhold/fsm/doc19] 87tok 3.1s gold=6
+  [rdhold/fsm/doc20] 2968tok 127.0s gold=32
+  [rdhold/fsm/doc21] 2995tok 123.8s gold=8
+  [rdhold/fsm/doc22] 672tok 24.2s gold=62
+  [rdhold/fsm/doc23] 1185tok 44.6s gold=92
+  [rdhold/fsm/doc24] 1018tok 35.4s gold=48
+  [rdhold/fsm/doc25] 715tok 23.9s gold=43
+  [rdhold/fsm/doc26] 606tok 20.3s gold=44
+  [rdhold/fsm/doc27] 760tok 26.7s gold=40
+  [rdhold/fsm/doc28] 557tok 19.5s gold=22
+  [rdhold/fsm/doc29] 443tok 15.0s gold=57
+  [rdhold/fsm/doc30] 560tok 19.2s gold=16
+  [rdhold/fsm/doc31] 2968tok 120.7s gold=67
+  [rdhold/fsm/doc32] 2993tok 132.3s gold=38
+  [rdhold/fsm/doc33] 2990tok 130.3s gold=37
+  [rdhold/fsm/doc34] 2968tok 126.5s gold=28
+  [rdhold/fsm/doc35] 2976tok 124.6s gold=57
+  [rdhold/fsm/doc36] 686tok 23.5s gold=27
+  [rdhold/fsm/doc37] 2973tok 127.5s gold=24
+  [rdhold/fsm/doc38] 951tok 34.0s gold=24
+  [rdhold/fsm/doc39] 597tok 20.9s gold=18
+  [rdhold/fsm/doc40] 2994tok 127.5s gold=60
+  [rdhold/fsm/doc41] 2987tok 124.9s gold=38
+  [rdhold/fsm/doc42] 167tok 6.0s gold=22
+  [rdhold/fsm/doc43] 1091tok 38.6s gold=33
+  [rdhold/fsm/doc44] 2971tok 125.3s gold=51
+  [rdhold/fsm/doc45] 632tok 21.8s gold=22
+  [rdhold/fsm/doc46] 573tok 19.1s gold=39
+  [rdhold/fsm/doc47] 2984tok 132.5s gold=44
+  [rdhold/fsm/doc48] 688tok 23.8s gold=35
+  [rdhold/fsm/doc49] 2985tok 130.0s gold=55
+  [rdhold/fsm/doc50] 939tok 34.2s gold=35
+  [rdhold/fsm/doc51] 688tok 23.7s gold=26
+  [rdhold/fsm/doc52] 625tok 24.1s gold=73
+  [rdhold/fsm/doc53] 859tok 30.6s gold=32
+  [rdhold/fsm/doc54] 678tok 22.9s gold=39
+  [rdhold/fsm/doc55] 2994tok 121.2s gold=32
+  [rdhold/fsm/doc56] 2997tok 140.0s gold=27
+  [rdhold/fsm/doc57] 832tok 28.6s gold=48
+  [rdhold/fsm/doc58] 971tok 39.2s gold=52
+  [rdhold/fsm/doc59] 474tok 16.2s gold=27
+  [rdhold/fsm/doc60] 2979tok 128.9s gold=34
+  [rdhold/fsm/doc61] 689tok 23.7s gold=19
+  [rdhold/fsm/doc62] 521tok 17.3s gold=23
+  [rdhold/fsm/doc63] 2983tok 120.9s gold=29
+  [rdhold/fsm/doc64] 307tok 10.0s gold=20
+  [rdhold/fsm/doc65] 559tok 18.3s gold=22
+  [rdhold/fsm/doc66] 2989tok 124.1s gold=23
+  [rdhold/fsm/doc67] 588tok 20.8s gold=51
+  [rdhold/fsm/doc68] 1029tok 37.0s gold=42
+  [rdhold/fsm/doc69] 2972tok 122.4s gold=20
+  [rdhold/fsm/doc70] 704tok 25.7s gold=20
+  [rdhold/fsm/doc71] 2980tok 124.1s gold=27
+  [rdhold/fsm/doc72] 2993tok 125.5s gold=22
+  [rdhold/fsm/doc73] 2961tok 121.7s gold=44
+  [rdhold/fsm/doc74] 2992tok 134.9s gold=51
+  [rdhold/fsm/doc75] 734tok 25.0s gold=14
+  [rdhold/fsm/doc76] 2989tok 134.5s gold=50
+  [rdhold/fsm/doc77] 605tok 21.0s gold=40
+  [rdhold/fsm/doc78] 533tok 18.3s gold=29
+  [rdhold/fsm/doc79] 678tok 24.9s gold=132
+  [rdhold/fsm/doc80] 2966tok 125.8s gold=29
+  [rdhold/fsm/doc81] 2966tok 135.2s gold=24
+  [rdhold/fsm/doc82] 2988tok 125.6s gold=46
+  [rdhold/fsm/doc83] 617tok 22.0s gold=29
+  [rdhold/fsm/doc84] 802tok 27.8s gold=66
+  [rdhold/fsm/doc85] 975tok 37.0s gold=25
+  [rdhold/fsm/doc86] 2999tok 128.6s gold=46
+  [rdhold/fsm/doc87] 2991tok 127.7s gold=45
+  [rdhold/fsm/doc88] 2995tok 126.4s gold=29
+  [rdhold/fsm/doc89] 581tok 19.2s gold=34
+  [rdhold/fsm/doc90] 638tok 22.8s gold=5
+  [rdhold/fsm/doc91] 880tok 30.8s gold=39
+  [rdhold/fsm/doc92] 2964tok 127.3s gold=33
+  [rdhold/fsm/doc93] 2992tok 120.7s gold=21
+  [rdhold/fsm/doc94] 2969tok 132.4s gold=39
+  [rdhold/fsm/doc95] 2965tok 126.0s gold=33
+  [rdhold/fsm/doc96] 2990tok 124.5s gold=30
+  [rdhold/fsm/doc97] 403tok 13.5s gold=24
+  [rdhold/fsm/doc98] 600tok 20.5s gold=28
+  [rdhold/fsm/doc99] 527tok 18.1s gold=22
+[done] rdhold/fsm: +100 docs -> rdhold__fsm.jsonl
+===== Qwen2.5-7B/fsm: rc=0 in 1.92 h =====
+
+===== Qwen2.5-7B/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 69.84it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [rdhold/prompt-assertion/doc0] 997tok 38.7s gold=38
+  [rdhold/prompt-assertion/doc1] 3000tok 108.0s gold=53
+  [rdhold/prompt-assertion/doc2] 816tok 26.8s gold=19
+  [rdhold/prompt-assertion/doc3] 879tok 29.2s gold=41
+  [rdhold/prompt-assertion/doc4] 820tok 26.5s gold=16
+  [rdhold/prompt-assertion/doc5] 623tok 20.1s gold=46
+  [rdhold/prompt-assertion/doc6] 1246tok 42.1s gold=42
+  [rdhold/prompt-assertion/doc7] 496tok 16.1s gold=25
+  [rdhold/prompt-assertion/doc8] 881tok 34.3s gold=16
+  [rdhold/prompt-assertion/doc9] 1185tok 42.8s gold=57
+  [rdhold/prompt-assertion/doc10] 982tok 36.0s gold=90
+  [rdhold/prompt-assertion/doc11] 389tok 12.3s gold=24
+  [rdhold/prompt-assertion/doc12] 782tok 27.8s gold=31
+  [rdhold/prompt-assertion/doc13] 419tok 13.4s gold=22
+  [rdhold/prompt-assertion/doc14] 523tok 17.7s gold=41
+  [rdhold/prompt-assertion/doc15] 429tok 13.6s gold=43
+  [rdhold/prompt-assertion/doc16] 3000tok 112.3s gold=52
+  [rdhold/prompt-assertion/doc17] 1062tok 34.0s gold=33
+  [rdhold/prompt-assertion/doc18] 612tok 22.5s gold=46
+  [rdhold/prompt-assertion/doc19] 91tok 3.2s gold=6
+  [rdhold/prompt-assertion/doc20] 719tok 24.5s gold=32
+  [rdhold/prompt-assertion/doc21] 1200tok 39.9s gold=8
+  [rdhold/prompt-assertion/doc22] 3000tok 113.8s gold=62
+  [rdhold/prompt-assertion/doc23] 1045tok 36.3s gold=92
+  [rdhold/prompt-assertion/doc24] 962tok 30.9s gold=48
+  [rdhold/prompt-assertion/doc25] 641tok 20.4s gold=43
+  [rdhold/prompt-assertion/doc26] 643tok 20.3s gold=44
+  [rdhold/prompt-assertion/doc27] 895tok 29.6s gold=40
+  [rdhold/prompt-assertion/doc28] 687tok 23.0s gold=22
+  [rdhold/prompt-assertion/doc29] 691tok 22.3s gold=57
+  [rdhold/prompt-assertion/doc30] 576tok 18.8s gold=16
+  [rdhold/prompt-assertion/doc31] 765tok 24.1s gold=67
+  [rdhold/prompt-assertion/doc32] 1096tok 39.0s gold=38
+  [rdhold/prompt-assertion/doc33] 1301tok 46.7s gold=37
+  [rdhold/prompt-assertion/doc34] 635tok 20.7s gold=28
+  [rdhold/prompt-assertion/doc35] 850tok 27.8s gold=57
+  [rdhold/prompt-assertion/doc36] 617tok 19.3s gold=27
+  [rdhold/prompt-assertion/doc37] 719tok 24.1s gold=24
+  [rdhold/prompt-assertion/doc38] 1115tok 37.5s gold=24
+  [rdhold/prompt-assertion/doc39] 3000tok 109.4s gold=18
+  [rdhold/prompt-assertion/doc40] 668tok 22.8s gold=60
+  [rdhold/prompt-assertion/doc41] 3000tok 112.2s gold=38
+  [rdhold/prompt-assertion/doc42] 212tok 7.3s gold=22
+  [rdhold/prompt-assertion/doc43] 1164tok 38.0s gold=33
+  [rdhold/prompt-assertion/doc44] 370tok 12.3s gold=51
+  [rdhold/prompt-assertion/doc45] 946tok 31.5s gold=22
+  [rdhold/prompt-assertion/doc46] 978tok 31.4s gold=39
+  [rdhold/prompt-assertion/doc47] 3000tok 113.7s gold=44
+  [rdhold/prompt-assertion/doc48] 692tok 22.7s gold=35
+  [rdhold/prompt-assertion/doc49] 3000tok 113.4s gold=55
+  [rdhold/prompt-assertion/doc50] 3000tok 111.8s gold=35
+  [rdhold/prompt-assertion/doc51] 691tok 22.1s gold=26
+  [rdhold/prompt-assertion/doc52] 616tok 22.6s gold=73
+  [rdhold/prompt-assertion/doc53] 1049tok 34.8s gold=32
+  [rdhold/prompt-assertion/doc54] 691tok 21.8s gold=39
+  [rdhold/prompt-assertion/doc55] 477tok 15.3s gold=32
+  [rdhold/prompt-assertion/doc56] 1110tok 43.1s gold=27
+  [rdhold/prompt-assertion/doc57] 879tok 28.3s gold=48
+  [rdhold/prompt-assertion/doc58] 3000tok 123.3s gold=52
+  [rdhold/prompt-assertion/doc59] 531tok 17.3s gold=27
+  [rdhold/prompt-assertion/doc60] 859tok 29.8s gold=34
+  [rdhold/prompt-assertion/doc61] 658tok 21.3s gold=19
+  [rdhold/prompt-assertion/doc62] 665tok 20.8s gold=23
+  [rdhold/prompt-assertion/doc63] 583tok 18.7s gold=29
+  [rdhold/prompt-assertion/doc64] 275tok 8.5s gold=20
+  [rdhold/prompt-assertion/doc65] 704tok 22.6s gold=22
+  [rdhold/prompt-assertion/doc66] 1074tok 36.2s gold=23
+  [rdhold/prompt-assertion/doc67] 802tok 26.9s gold=51
+  [rdhold/prompt-assertion/doc68] 1102tok 37.1s gold=42
+  [rdhold/prompt-assertion/doc69] 1037tok 34.6s gold=20
+  [rdhold/prompt-assertion/doc70] 761tok 26.4s gold=20
+  [rdhold/prompt-assertion/doc71] 1009tok 33.4s gold=27
+  [rdhold/prompt-assertion/doc72] 909tok 30.3s gold=22
+  [rdhold/prompt-assertion/doc73] 826tok 27.2s gold=44
+  [rdhold/prompt-assertion/doc74] 1238tok 45.2s gold=51
+  [rdhold/prompt-assertion/doc75] 499tok 15.9s gold=14
+  [rdhold/prompt-assertion/doc76] 3000tok 118.2s gold=50
+  [rdhold/prompt-assertion/doc77] 620tok 20.5s gold=40
+  [rdhold/prompt-assertion/doc78] 776tok 25.3s gold=29
+  [rdhold/prompt-assertion/doc79] 1000tok 35.2s gold=132
+  [rdhold/prompt-assertion/doc80] 652tok 22.0s gold=29
+  [rdhold/prompt-assertion/doc81] 1067tok 39.1s gold=24
+  [rdhold/prompt-assertion/doc82] 1199tok 40.9s gold=46
+  [rdhold/prompt-assertion/doc83] 936tok 32.0s gold=29
+  [rdhold/prompt-assertion/doc84] 716tok 23.4s gold=66
+  [rdhold/prompt-assertion/doc85] 1132tok 40.2s gold=25
+  [rdhold/prompt-assertion/doc86] 723tok 24.8s gold=46
+  [rdhold/prompt-assertion/doc87] 3000tok 114.0s gold=45
+  [rdhold/prompt-assertion/doc88] 1142tok 39.2s gold=29
+  [rdhold/prompt-assertion/doc89] 758tok 24.2s gold=34
+  [rdhold/prompt-assertion/doc90] 1032tok 35.6s gold=5
+  [rdhold/prompt-assertion/doc91] 747tok 24.4s gold=39
+  [rdhold/prompt-assertion/doc92] 2131tok 76.5s gold=33
+  [rdhold/prompt-assertion/doc93] 536tok 17.4s gold=21
+  [rdhold/prompt-assertion/doc94] 3000tok 119.9s gold=39
+  [rdhold/prompt-assertion/doc95] 610tok 20.4s gold=33
+  [rdhold/prompt-assertion/doc96] 1045tok 34.8s gold=30
+  [rdhold/prompt-assertion/doc97] 449tok 14.3s gold=24
+  [rdhold/prompt-assertion/doc98] 670tok 21.4s gold=28
+  [rdhold/prompt-assertion/doc99] 985tok 32.5s gold=22
+[done] rdhold/prompt-assertion: +100 docs -> rdhold__prompt-assertion.jsonl
+  [rdhold/few-shot/doc0] 1430tok 55.8s gold=38
+  [rdhold/few-shot/doc1] 1067tok 35.6s gold=53
+  [rdhold/few-shot/doc2] 817tok 27.5s gold=19
+  [rdhold/few-shot/doc3] 2949tok 110.7s gold=41
+  [rdhold/few-shot/doc4] 847tok 28.2s gold=16
+  [rdhold/few-shot/doc5] 576tok 19.2s gold=46
+  [rdhold/few-shot/doc6] 3000tok 113.0s gold=42
+  [rdhold/few-shot/doc7] 452tok 14.9s gold=25
+  [rdhold/few-shot/doc8] 962tok 38.6s gold=16
+  [rdhold/few-shot/doc9] 1203tok 44.5s gold=57
+  [rdhold/few-shot/doc10] 933tok 34.9s gold=90
+  [rdhold/few-shot/doc11] 488tok 15.8s gold=24
+  [rdhold/few-shot/doc12] 842tok 30.5s gold=31
+  [rdhold/few-shot/doc13] 3000tok 110.4s gold=22
+  [rdhold/few-shot/doc14] 546tok 18.9s gold=41
+  [rdhold/few-shot/doc15] 622tok 20.7s gold=43
+  [rdhold/few-shot/doc16] 820tok 28.4s gold=52
+  [rdhold/few-shot/doc17] 712tok 23.1s gold=33
+  [rdhold/few-shot/doc18] 797tok 30.0s gold=46
+  [rdhold/few-shot/doc19] 130tok 4.6s gold=6
+  [rdhold/few-shot/doc20] 478tok 16.8s gold=32
+  [rdhold/few-shot/doc21] 2054tok 73.2s gold=8
+  [rdhold/few-shot/doc22] 693tok 24.6s gold=62
+  [rdhold/few-shot/doc23] 980tok 35.0s gold=92
+  [rdhold/few-shot/doc24] 1206tok 40.4s gold=48
+  [rdhold/few-shot/doc25] 838tok 27.7s gold=43
+  [rdhold/few-shot/doc26] 556tok 18.2s gold=44
+  [rdhold/few-shot/doc27] 827tok 28.1s gold=40
+  [rdhold/few-shot/doc28] 855tok 29.7s gold=22
+  [rdhold/few-shot/doc29] 639tok 21.3s gold=57
+  [rdhold/few-shot/doc30] 3000tok 112.6s gold=16
+  [rdhold/few-shot/doc31] 718tok 23.5s gold=67
+  [rdhold/few-shot/doc32] 802tok 29.0s gold=38
+  [rdhold/few-shot/doc33] 934tok 34.0s gold=37
+  [rdhold/few-shot/doc34] 814tok 27.5s gold=28
+  [rdhold/few-shot/doc35] 1179tok 40.3s gold=57
+  [rdhold/few-shot/doc36] 736tok 23.8s gold=27
+  [rdhold/few-shot/doc37] 636tok 22.1s gold=24
+  [rdhold/few-shot/doc38] 978tok 33.6s gold=24
+  [rdhold/few-shot/doc39] 3000tok 111.8s gold=18
+  [rdhold/few-shot/doc40] 873tok 30.7s gold=60
+  [rdhold/few-shot/doc41] 1348tok 47.7s gold=38
+  [rdhold/few-shot/doc42] 443tok 15.2s gold=22
+  [rdhold/few-shot/doc43] 1318tok 44.6s gold=33
+  [rdhold/few-shot/doc44] 837tok 28.7s gold=51
+  [rdhold/few-shot/doc45] 3000tok 113.6s gold=22
+  [rdhold/few-shot/doc46] 704tok 23.2s gold=39
+  [rdhold/few-shot/doc47] 1302tok 47.0s gold=44
+  [rdhold/few-shot/doc48] 783tok 26.4s gold=35
+  [rdhold/few-shot/doc49] 3000tok 116.1s gold=55
+  [rdhold/few-shot/doc50] 727tok 25.1s gold=35
+  [rdhold/few-shot/doc51] 719tok 23.9s gold=26
+  [rdhold/few-shot/doc52] 1571tok 60.4s gold=73
+  [rdhold/few-shot/doc53] 1139tok 39.0s gold=32
+  [rdhold/few-shot/doc54] 669tok 21.9s gold=39
+  [rdhold/few-shot/doc55] 824tok 27.5s gold=32
+  [rdhold/few-shot/doc56] 3000tok 127.7s gold=27
+  [rdhold/few-shot/doc57] 760tok 25.2s gold=48
+  [rdhold/few-shot/doc58] 3000tok 125.9s gold=52
+  [rdhold/few-shot/doc59] 668tok 22.4s gold=27
+  [rdhold/few-shot/doc60] 622tok 22.2s gold=34
+  [rdhold/few-shot/doc61] 2060tok 72.7s gold=19
+  [rdhold/few-shot/doc62] 512tok 16.4s gold=23
+  [rdhold/few-shot/doc63] 581tok 19.2s gold=29
+  [rdhold/few-shot/doc64] 502tok 16.1s gold=20
+  [rdhold/few-shot/doc65] 730tok 23.7s gold=22
+  [rdhold/few-shot/doc66] 898tok 30.9s gold=23
+  [rdhold/few-shot/doc67] 579tok 19.8s gold=51
+  [rdhold/few-shot/doc68] 1145tok 39.7s gold=42
+  [rdhold/few-shot/doc69] 1070tok 36.5s gold=20
+  [rdhold/few-shot/doc70] 639tok 22.7s gold=20
+  [rdhold/few-shot/doc71] 1097tok 37.4s gold=27
+  [rdhold/few-shot/doc72] 3000tok 112.8s gold=22
+  [rdhold/few-shot/doc73] 840tok 28.4s gold=44
+  [rdhold/few-shot/doc74] 3000tok 120.9s gold=51
+  [rdhold/few-shot/doc75] 558tok 18.6s gold=14
+  [rdhold/few-shot/doc76] 940tok 34.7s gold=50
+  [rdhold/few-shot/doc77] 675tok 23.1s gold=40
+  [rdhold/few-shot/doc78] 935tok 31.6s gold=29
+  [rdhold/few-shot/doc79] 1050tok 38.1s gold=132
+  [rdhold/few-shot/doc80] 1153tok 40.5s gold=29
+  [rdhold/few-shot/doc81] 1209tok 45.8s gold=24
+  [rdhold/few-shot/doc82] 1354tok 47.7s gold=46
+  [rdhold/few-shot/doc83] 632tok 22.2s gold=29
+  [rdhold/few-shot/doc84] 712tok 24.0s gold=66
+  [rdhold/few-shot/doc85] 1153tok 41.9s gold=25
+  [rdhold/few-shot/doc86] 3000tok 116.4s gold=46
+  [rdhold/few-shot/doc87] 477tok 16.9s gold=45
+  [rdhold/few-shot/doc88] 798tok 27.8s gold=29
+  [rdhold/few-shot/doc89] 3000tok 109.9s gold=34
+  [rdhold/few-shot/doc90] 1052tok 37.2s gold=5
+  [rdhold/few-shot/doc91] 785tok 26.4s gold=39
+  [rdhold/few-shot/doc92] 1602tok 57.5s gold=33
+  [rdhold/few-shot/doc93] 619tok 20.5s gold=21
+  [rdhold/few-shot/doc94] 1099tok 41.6s gold=39
+  [rdhold/few-shot/doc95] 3000tok 114.5s gold=33
+  [rdhold/few-shot/doc96] 966tok 33.0s gold=30
+  [rdhold/few-shot/doc97] 502tok 16.3s gold=24
+  [rdhold/few-shot/doc98] 613tok 20.2s gold=28
+  [rdhold/few-shot/doc99] 597tok 20.0s gold=22
+[done] rdhold/few-shot: +100 docs -> rdhold__few-shot.jsonl
+===== Qwen2.5-7B/PA+FS: rc=0 in 2.23 h =====
+
+===== Gemma3-4b/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  6.07it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  8.11it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/fsm/doc0] 1110tok 53.5s gold=38
+  [rdhold/fsm/doc1] 2985tok 137.6s gold=53
+  [rdhold/fsm/doc2] 840tok 36.8s gold=19
+  [rdhold/fsm/doc3] 2998tok 135.3s gold=41
+  [rdhold/fsm/doc4] 807tok 36.0s gold=16
+  [rdhold/fsm/doc5] 2988tok 143.2s gold=46
+  [rdhold/fsm/doc6] 548tok 25.8s gold=42
+  [rdhold/fsm/doc7] 454tok 21.4s gold=25
+  [rdhold/fsm/doc8] 1822tok 82.0s gold=16
+  [rdhold/fsm/doc9] 2285tok 102.6s gold=57
+  [rdhold/fsm/doc10] 1702tok 75.3s gold=90
+  [rdhold/fsm/doc11] 879tok 39.1s gold=24
+  [rdhold/fsm/doc12] 971tok 44.1s gold=31
+  [rdhold/fsm/doc13] 827tok 37.7s gold=22
+  [rdhold/fsm/doc14] 2990tok 139.6s gold=41
+  [rdhold/fsm/doc15] 414tok 18.2s gold=43
+  [rdhold/fsm/doc16] 833tok 36.7s gold=52
+  [rdhold/fsm/doc17] 864tok 38.1s gold=33
+  [rdhold/fsm/doc18] 2965tok 134.2s gold=46
+  [rdhold/fsm/doc19] 268tok 12.1s gold=6
+  [rdhold/fsm/doc20] 783tok 35.7s gold=32
+  [rdhold/fsm/doc21] 2064tok 96.0s gold=8
+  [rdhold/fsm/doc22] 243tok 11.7s gold=62
+  [rdhold/fsm/doc23] 1855tok 89.6s gold=92
+  [rdhold/fsm/doc24] 2991tok 139.2s gold=48
+  [rdhold/fsm/doc25] 844tok 37.1s gold=43
+  [rdhold/fsm/doc26] 574tok 25.2s gold=44
+  [rdhold/fsm/doc27] 850tok 37.7s gold=40
+  [rdhold/fsm/doc28] 701tok 31.6s gold=22
+  [rdhold/fsm/doc29] 2965tok 136.5s gold=57
+  [rdhold/fsm/doc30] 584tok 26.4s gold=16
+  [rdhold/fsm/doc31] 916tok 41.7s gold=67
+  [rdhold/fsm/doc32] 958tok 43.1s gold=38
+  [rdhold/fsm/doc33] 2988tok 135.6s gold=37
+  [rdhold/fsm/doc34] 2991tok 140.1s gold=28
+  [rdhold/fsm/doc35] 812tok 37.0s gold=57
+  [rdhold/fsm/doc36] 675tok 30.7s gold=27
+  [rdhold/fsm/doc37] 2985tok 142.1s gold=24
+  [rdhold/fsm/doc38] 1989tok 91.8s gold=24
+  [rdhold/fsm/doc39] 2970tok 136.1s gold=18
+  [rdhold/fsm/doc40] 3000tok 140.6s gold=60
+  [rdhold/fsm/doc41] 3000tok 140.0s gold=38
+  [rdhold/fsm/doc42] 323tok 14.3s gold=22
+  [rdhold/fsm/doc43] 1848tok 83.5s gold=33
+  [rdhold/fsm/doc44] 927tok 41.2s gold=51
+  [rdhold/fsm/doc45] 2996tok 138.7s gold=22
+  [rdhold/fsm/doc46] 2993tok 139.3s gold=39
+  [rdhold/fsm/doc47] 1176tok 53.6s gold=44
+  [rdhold/fsm/doc48] 813tok 36.3s gold=35
+  [rdhold/fsm/doc49] 2991tok 145.5s gold=55
+  [rdhold/fsm/doc50] 1027tok 52.6s gold=35
+  [rdhold/fsm/doc51] 1566tok 83.0s gold=26
+  [rdhold/fsm/doc52] 925tok 47.5s gold=73
+  [rdhold/fsm/doc53] 860tok 41.6s gold=32
+  [rdhold/fsm/doc54] 641tok 31.9s gold=39
+  [rdhold/fsm/doc55] 2961tok 165.4s gold=32
+  [rdhold/fsm/doc56] 1330tok 75.3s gold=27
+  [rdhold/fsm/doc57] 941tok 49.9s gold=48
+  [rdhold/fsm/doc58] 2988tok 147.1s gold=52
+  [rdhold/fsm/doc59] 513tok 24.5s gold=27
+  [rdhold/fsm/doc60] 2996tok 141.2s gold=34
+  [rdhold/fsm/doc61] 887tok 41.0s gold=19
+  [rdhold/fsm/doc62] 554tok 26.1s gold=23
+  [rdhold/fsm/doc63] 2968tok 152.5s gold=29
+  [rdhold/fsm/doc64] 321tok 16.3s gold=20
+  [rdhold/fsm/doc65] 453tok 22.1s gold=22
+  [rdhold/fsm/doc66] 1117tok 56.8s gold=23
+  [rdhold/fsm/doc67] 805tok 39.4s gold=51
+  [rdhold/fsm/doc68] 1155tok 58.2s gold=42
+  [rdhold/fsm/doc69] 998tok 48.6s gold=20
+  [rdhold/fsm/doc70] 2977tok 143.9s gold=20
+  [rdhold/fsm/doc71] 2981tok 143.7s gold=27
+  [rdhold/fsm/doc72] 1134tok 51.0s gold=22
+  [rdhold/fsm/doc73] 827tok 37.7s gold=44
+  [rdhold/fsm/doc74] 1596tok 75.3s gold=51
+  [rdhold/fsm/doc75] 2964tok 165.5s gold=14
+  [rdhold/fsm/doc76] 2962tok 149.4s gold=50
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    78492, C:\Users\luhao\anaconda3\envs\pytorch\python.exe
+[preflight] REFUSING to start (D17: one GPU experiment at a time on this WDDM machine). If it is a live run, wait for it; if a zombie, kill it first:
+  taskkill //PID <pid> //F
+(then re-check free memory). Or pass --allow-zombies to override for intentional parallel runs.
+===== Gemma3-4b/PA+FS: rc=2 in 0.00 h =====
+retrying once after 300 s
+
+===== Gemma3-4b/PA+FS (attempt 2) =====
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    78492, C:\Users\luhao\anaconda3\envs\pytorch\python.exe
+[preflight] REFUSING to start (D17: one GPU experiment at a time on this WDDM machine). If it is a live run, wait for it; if a zombie, kill it first:
+  taskkill //PID <pid> //F
+(then re-check free memory). Or pass --allow-zombies to override for intentional parallel runs.
+===== Gemma3-4b/PA+FS: rc=2 in 0.00 h =====
+STOPPED: needs human
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 45.35it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/prompt-assertion/doc38] 3000tok 128.2s gold=24
+  [rdhold/prompt-assertion/doc39] 568tok 23.9s gold=18
+  [rdhold/prompt-assertion/doc40] 2079tok 90.7s gold=60
+  [rdhold/prompt-assertion/doc41] 2514tok 107.0s gold=38
+  [rdhold/prompt-assertion/doc42] 395tok 17.0s gold=22
+  [rdhold/prompt-assertion/doc43] 1467tok 62.6s gold=33
+  [rdhold/prompt-assertion/doc44] 2182tok 91.8s gold=51
+  [rdhold/prompt-assertion/doc45] 774tok 33.6s gold=22
+  [rdhold/prompt-assertion/doc46] 3000tok 181.4s gold=39
+  [rdhold/prompt-assertion/doc47] 1373tok 102.2s gold=44
+  [rdhold/prompt-assertion/doc48] 3000tok 210.6s gold=35
+  [rdhold/prompt-assertion/doc49] 1237tok 95.7s gold=55
+  [rdhold/prompt-assertion/doc50] 920tok 71.4s gold=35
+  [rdhold/prompt-assertion/doc51] 2511tok 193.8s gold=26
+  [rdhold/prompt-assertion/doc52] 1082tok 84.4s gold=73
+  [rdhold/prompt-assertion/doc53] 935tok 72.4s gold=32
+  [rdhold/prompt-assertion/doc54] 562tok 45.3s gold=39
+  [rdhold/prompt-assertion/doc55] 3000tok 240.6s gold=32
+  [rdhold/prompt-assertion/doc56] 951tok 80.4s gold=27
+  [rdhold/prompt-assertion/doc57] 946tok 77.9s gold=48
+  [rdhold/prompt-assertion/doc58] 3000tok 177.2s gold=52
+  [rdhold/prompt-assertion/doc59] 641tok 37.3s gold=27
+  [rdhold/prompt-assertion/doc60] 3000tok 172.6s gold=34
+  [rdhold/prompt-assertion/doc61] 1939tok 111.0s gold=19
+  [rdhold/prompt-assertion/doc62] 588tok 34.0s gold=23
+  [rdhold/prompt-assertion/doc63] 1153tok 65.9s gold=29
+  [rdhold/prompt-assertion/doc64] 387tok 22.3s gold=20
+  [rdhold/prompt-assertion/doc65] 572tok 32.8s gold=22
+  [rdhold/prompt-assertion/doc66] 1640tok 94.1s gold=23
+  [rdhold/prompt-assertion/doc67] 1640tok 93.9s gold=51
+  [rdhold/prompt-assertion/doc68] 1255tok 72.0s gold=42
+  [rdhold/prompt-assertion/doc69] 1098tok 62.7s gold=20
+  [rdhold/prompt-assertion/doc70] 793tok 45.6s gold=20
+  [rdhold/prompt-assertion/doc71] 1111tok 64.0s gold=27
+  [rdhold/prompt-assertion/doc72] 1190tok 68.5s gold=22
+  [rdhold/prompt-assertion/doc73] 992tok 57.3s gold=44
+  [rdhold/prompt-assertion/doc74] 3000tok 173.2s gold=51
+  [rdhold/prompt-assertion/doc75] 940tok 54.3s gold=14
+  [rdhold/prompt-assertion/doc76] 3000tok 173.2s gold=50
+  [rdhold/prompt-assertion/doc77] 1493tok 85.6s gold=40
+  [rdhold/prompt-assertion/doc78] 883tok 50.8s gold=29
+C:\Users\luhao\anaconda3\envs\pytorch\python.exe: can't open file 'E:\\WorkBuddy\\参考文献解读\\paper2_constrained_decoding\\run_holdout_views.py': [Errno 2] No such file or directory
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.94it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.49it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.16it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/prompt-assertion/doc79] 3000tok 176.6s gold=132
+  [rdhold/prompt-assertion/doc80] 568tok 33.2s gold=29
+  [rdhold/prompt-assertion/doc81] 1759tok 103.1s gold=24
+  [rdhold/prompt-assertion/doc82] 913tok 53.2s gold=46
+  [rdhold/prompt-assertion/doc83] 818tok 47.9s gold=29
+  [rdhold/prompt-assertion/doc84] 830tok 48.0s gold=66
+  [rdhold/prompt-assertion/doc85] 3000tok 175.9s gold=25
+  [rdhold/prompt-assertion/doc86] 3000tok 175.1s gold=46
+  [rdhold/prompt-assertion/doc87] 3000tok 175.7s gold=45
+  [rdhold/prompt-assertion/doc88] 3000tok 175.3s gold=29
+  [rdhold/prompt-assertion/doc89] 779tok 45.6s gold=34
+  [rdhold/prompt-assertion/doc90] 904tok 53.0s gold=5
+  [rdhold/prompt-assertion/doc91] 877tok 51.3s gold=39
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.37it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.12it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.75it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/prompt-assertion/doc92] 3000tok 175.8s gold=33
+  [rdhold/prompt-assertion/doc93] 537tok 31.6s gold=21
+  [rdhold/prompt-assertion/doc94] 3000tok 176.8s gold=39
+  [rdhold/prompt-assertion/doc95] 1226tok 71.7s gold=33
+  [rdhold/prompt-assertion/doc96] 3000tok 174.6s gold=30
+  [rdhold/prompt-assertion/doc97] 611tok 35.7s gold=24
+  [rdhold/prompt-assertion/doc98] 794tok 46.4s gold=28
+  [rdhold/prompt-assertion/doc99] 3000tok 175.3s gold=22
+[done] rdhold/prompt-assertion: +8 docs -> rdhold__prompt-assertion.jsonl
+  [rdhold/few-shot/doc0] 1212tok 70.9s gold=38
+  [rdhold/few-shot/doc1] 1015tok 59.3s gold=53
+  [rdhold/few-shot/doc2] 868tok 50.6s gold=19
+  [rdhold/few-shot/doc3] 827tok 48.4s gold=41
+  [rdhold/few-shot/doc4] 941tok 55.0s gold=16
+  [rdhold/few-shot/doc5] 3000tok 174.9s gold=46
+  [rdhold/few-shot/doc6] 800tok 47.0s gold=42
+  [rdhold/few-shot/doc7] 483tok 28.5s gold=25
+  [rdhold/few-shot/doc8] 1182tok 69.4s gold=16
+  [rdhold/few-shot/doc9] 1032tok 60.6s gold=57
+  [rdhold/few-shot/doc10] 3000tok 176.7s gold=90
+  [rdhold/few-shot/doc11] 1255tok 72.8s gold=24
+  [rdhold/few-shot/doc12] 920tok 53.4s gold=31
+  [rdhold/few-shot/doc13] 3000tok 175.4s gold=22
+  [rdhold/few-shot/doc14] 3000tok 175.6s gold=41
+  [rdhold/few-shot/doc15] 1378tok 80.4s gold=43
+  [rdhold/few-shot/doc16] 3000tok 176.5s gold=52
+  [rdhold/few-shot/doc17] 959tok 56.1s gold=33
+  [rdhold/few-shot/doc18] 1202tok 70.9s gold=46
+  [rdhold/few-shot/doc19] 3000tok 174.2s gold=6
+  [rdhold/few-shot/doc20] 3000tok 176.1s gold=32
+  [rdhold/few-shot/doc21] 1221tok 71.2s gold=8
+  [rdhold/few-shot/doc22] 846tok 49.7s gold=62
+  [rdhold/few-shot/doc23] 1122tok 65.6s gold=92
+  [rdhold/few-shot/doc24] 1446tok 84.1s gold=48
+  [rdhold/few-shot/doc25] 894tok 52.0s gold=43
+  [rdhold/few-shot/doc26] 630tok 36.8s gold=44
+  [rdhold/few-shot/doc27] 933tok 54.2s gold=40
+  [rdhold/few-shot/doc28] 875tok 51.2s gold=22
+  [rdhold/few-shot/doc29] 3000tok 175.5s gold=57
+  [rdhold/few-shot/doc30] 634tok 37.1s gold=16
+  [rdhold/few-shot/doc31] 1546tok 89.8s gold=67
+  [rdhold/few-shot/doc32] 868tok 51.0s gold=38
+  [rdhold/few-shot/doc33] 1454tok 84.8s gold=37
+  [rdhold/few-shot/doc34] 3000tok 175.5s gold=28
+  [rdhold/few-shot/doc35] 852tok 50.2s gold=57
+  [rdhold/few-shot/doc36] 1652tok 96.2s gold=27
+  [rdhold/few-shot/doc37] 735tok 43.0s gold=24
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.65it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.34it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[done] rdhold/prompt-assertion: +0 docs -> rdhold__prompt-assertion.jsonl
+  [rdhold/few-shot/doc38] 3000tok 169.3s gold=24
+  [rdhold/few-shot/doc39] 3000tok 168.8s gold=18
+  [rdhold/few-shot/doc40] 3000tok 168.3s gold=60
+  [rdhold/few-shot/doc41] 3000tok 167.4s gold=38
+  [rdhold/few-shot/doc42] 3000tok 168.0s gold=22
+  [rdhold/few-shot/doc43] 3000tok 168.6s gold=33
+  [rdhold/few-shot/doc44] 1143tok 64.2s gold=51
+  [rdhold/few-shot/doc45] 909tok 51.1s gold=22
+  [rdhold/few-shot/doc46] 594tok 33.3s gold=39
+  [rdhold/few-shot/doc47] 1386tok 77.4s gold=44
+  [rdhold/few-shot/doc48] 3000tok 168.7s gold=35
+  [rdhold/few-shot/doc49] 1237tok 69.6s gold=55
+  [rdhold/few-shot/doc50] 969tok 53.9s gold=35
+  [rdhold/few-shot/doc51] 3000tok 166.0s gold=26
+  [rdhold/few-shot/doc52] 1018tok 56.8s gold=73
+  [rdhold/few-shot/doc53] 1043tok 58.1s gold=32
+  [rdhold/few-shot/doc54] 1337tok 74.2s gold=39
+  [rdhold/few-shot/doc55] 3000tok 167.7s gold=32
+  [rdhold/few-shot/doc56] 1071tok 60.0s gold=27
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+===== Gemma3-4b/PA+FS: rc=0 in 1.06 h =====
+
+===== Phi-4-mini/fsm (attempt 1) =====
+===== Phi-4-mini/fsm: rc=0 in 3.56 h =====
+
+===== Phi-4-mini/PA+FS (attempt 1) =====
+===== Phi-4-mini/PA+FS: rc=2 in 0.17 h =====
+retrying once after 300 s
+
+===== Phi-4-mini/PA+FS (attempt 2) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+
+===== Phi-4-mini/PA+FS (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+
+===== Phi-4-mini/PA+FS (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+
+===== Phi-4-mini/PA+FS (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+
+===== Phi-4-mini/PA+FS (attempt 1) =====
+===== Phi-4-mini/PA+FS: rc=0 in 0.16 h =====
+
+===== Falcon3-7B/fsm (attempt 1) =====
+===== Falcon3-7B/fsm: rc=0 in 3.65 h =====
+
+===== Falcon3-7B/PA+FS (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+[skip] Phi-4-mini/PA+FS: already complete
+[skip] Falcon3-7B/fsm: already complete
+
+===== Falcon3-7B/PA+FS (attempt 1) =====
+===== Falcon3-7B/PA+FS: rc=0 in 0.96 h =====
+
+===== deepseek-coder/fsm (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+[skip] Phi-4-mini/PA+FS: already complete
+[skip] Falcon3-7B/fsm: already complete
+[skip] Falcon3-7B/PA+FS: already complete
+
+===== deepseek-coder/fsm (attempt 1) =====
+===== deepseek-coder/fsm: rc=0 in 0.58 h =====
+
+===== deepseek-coder/PA+FS (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+[skip] Phi-4-mini/PA+FS: already complete
+[skip] Falcon3-7B/fsm: already complete
+[skip] Falcon3-7B/PA+FS: already complete
+[skip] deepseek-coder/fsm: already complete
+
+===== deepseek-coder/PA+FS (attempt 1) =====
+===== deepseek-coder/PA+FS: rc=0 in 0.83 h =====
+Traceback (most recent call last):
+  File "E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\src\run_holdout_views.py", line 106, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "E:\WorkBuddy\参考文献解读\paper2_constrained_decoding\src\run_holdout_views.py", line 89, in main
+    out = RESULTS / "Qwen2.5-7B-Instruct_t0.7_s%d" % seed / "rdhold__few-shot.jsonl"
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for %: 'WindowsPath' and 'int'
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+[skip] Phi-4-mini/PA+FS: already complete
+[skip] Falcon3-7B/fsm: already complete
+[skip] Falcon3-7B/PA+FS: already complete
+[skip] deepseek-coder/fsm: already complete
+[skip] deepseek-coder/PA+FS: already complete
+
+===== selfcons/seed1001 (attempt 1) =====
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+[skip] Gemma3-4b/PA+FS: already complete
+[skip] Phi-4-mini/fsm: already complete
+[skip] Phi-4-mini/PA+FS: already complete
+[skip] Falcon3-7B/fsm: already complete
+[skip] Falcon3-7B/PA+FS: already complete
+[skip] deepseek-coder/fsm: already complete
+[skip] deepseek-coder/PA+FS: already complete
+
+===== selfcons/seed1001 (attempt 1) =====
+===== selfcons/seed1001: rc=0 in 0.27 h =====
+
+===== selfcons/seed1002 (attempt 1) =====
+===== selfcons/seed1002: rc=0 in 3.42 h =====
+
+===== selfcons/seed1003 (attempt 1) =====

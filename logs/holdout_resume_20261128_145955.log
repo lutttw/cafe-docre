@@ -1,0 +1,43 @@
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+[skip] Gemma3-4b/fsm: already complete
+
+===== Gemma3-4b/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|¨€¨€¨€¨€¨€     | 1/2 [00:00<00:00,  6.07it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 2/2 [00:00<00:00,  7.57it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 2/2 [00:00<00:00,  7.29it/s]
+The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  [rdhold/prompt-assertion/doc9] 3000tok 128.6s gold=57
+  [rdhold/prompt-assertion/doc10] 1763tok 75.7s gold=90
+  [rdhold/prompt-assertion/doc11] 681tok 29.3s gold=24
+  [rdhold/prompt-assertion/doc12] 3000tok 130.9s gold=31
+  [rdhold/prompt-assertion/doc13] 3000tok 130.5s gold=22
+  [rdhold/prompt-assertion/doc14] 3000tok 127.1s gold=41
+  [rdhold/prompt-assertion/doc15] 635tok 26.5s gold=43
+  [rdhold/prompt-assertion/doc16] 3000tok 127.7s gold=52
+  [rdhold/prompt-assertion/doc17] 911tok 39.5s gold=33
+  [rdhold/prompt-assertion/doc18] 3000tok 130.5s gold=46
+  [rdhold/prompt-assertion/doc19] 3000tok 128.3s gold=6
+  [rdhold/prompt-assertion/doc20] 1332tok 56.1s gold=32
+  [rdhold/prompt-assertion/doc21] 1335tok 56.6s gold=8
+  [rdhold/prompt-assertion/doc22] 3000tok 131.5s gold=62
+  [rdhold/prompt-assertion/doc23] 3000tok 129.3s gold=92
+  [rdhold/prompt-assertion/doc24] 1272tok 53.6s gold=48
+  [rdhold/prompt-assertion/doc25] 884tok 37.3s gold=43
+  [rdhold/prompt-assertion/doc26] 624tok 26.4s gold=44
+  [rdhold/prompt-assertion/doc27] 924tok 38.6s gold=40
+  [rdhold/prompt-assertion/doc28] 3000tok 125.9s gold=22
+  [rdhold/prompt-assertion/doc29] 538tok 23.3s gold=57
+  [rdhold/prompt-assertion/doc30] 618tok 26.6s gold=16
+  [rdhold/prompt-assertion/doc31] 964tok 41.7s gold=67
+  [rdhold/prompt-assertion/doc32] 1678tok 71.9s gold=38
+  [rdhold/prompt-assertion/doc33] 2745tok 118.5s gold=37
+  [rdhold/prompt-assertion/doc34] 1844tok 78.0s gold=28
+  [rdhold/prompt-assertion/doc35] 858tok 36.4s gold=57
+  [rdhold/prompt-assertion/doc36] 1190tok 50.8s gold=27
+  [rdhold/prompt-assertion/doc37] 2665tok 116.0s gold=24

@@ -1,0 +1,155 @@
+{
+ "experiment": "E1 corroboration-model decomposition (post-hoc exploratory)",
+ "thresholds": {
+  "a": 0.6,
+  "b": 0.02,
+  "u_min": 1,
+  "f_min": 2,
+  "v_scored": 6,
+  "v_unscored": 10
+ },
+ "results": {
+  "rdhold2 (batch 2)": {
+   "label": "rdhold2 (batch 2)",
+   "dataset": "rdhold2",
+   "n_docs": 100,
+   "schema_selected_pre_mirror": 1417,
+   "branch_counts": {
+    "anchor": 1130,
+    "u_corr": 226,
+    "f_corr": 7,
+    "vote_scored": 52,
+    "vote_unscored": 2
+   },
+   "backbone_tp": 345,
+   "buckets": {
+    "1": {
+     "n": 135,
+     "tp": 31,
+     "fp": 104,
+     "precision": 0.2296
+    },
+    "2": {
+     "n": 44,
+     "tp": 12,
+     "fp": 32,
+     "precision": 0.2727
+    },
+    ">=3": {
+     "n": 108,
+     "tp": 52,
+     "fp": 56,
+     "precision": 0.4815
+    }
+   },
+   "net_tp_gain": {
+    "1": 31,
+    "2": 12,
+    ">=3": 52
+   },
+   "single_model_share_of_gain": 0.3263,
+   "pooled_precision_diff_multi_minus_single": 0.1914,
+   "paired_ci_95_multi_minus_single": [
+    0.1309,
+    0.4017
+   ],
+   "paired_n_docs_both_buckets": 51,
+   "note": "事后探索性；镜像增补不在分解内；分支判定已断言与 frozen_rule.select 等价"
+  },
+  "rdhold3 (batch 3)": {
+   "label": "rdhold3 (batch 3)",
+   "dataset": "rdhold3",
+   "n_docs": 145,
+   "schema_selected_pre_mirror": 1938,
+   "branch_counts": {
+    "anchor": 1491,
+    "u_corr": 322,
+    "f_corr": 27,
+    "vote_scored": 76,
+    "vote_unscored": 22
+   },
+   "backbone_tp": 481,
+   "buckets": {
+    "1": {
+     "n": 202,
+     "tp": 46,
+     "fp": 156,
+     "precision": 0.2277
+    },
+    "2": {
+     "n": 86,
+     "tp": 26,
+     "fp": 60,
+     "precision": 0.3023
+    },
+    ">=3": {
+     "n": 159,
+     "tp": 76,
+     "fp": 83,
+     "precision": 0.478
+    }
+   },
+   "net_tp_gain": {
+    "1": 46,
+    "2": 26,
+    ">=3": 76
+   },
+   "single_model_share_of_gain": 0.3108,
+   "pooled_precision_diff_multi_minus_single": 0.1886,
+   "paired_ci_95_multi_minus_single": [
+    0.0548,
+    0.258
+   ],
+   "paired_n_docs_both_buckets": 73,
+   "note": "事后探索性；镜像增补不在分解内；分支判定已断言与 frozen_rule.select 等价"
+  },
+  "redocred (design, SUB8)": {
+   "label": "redocred (design, SUB8)",
+   "dataset": "redocred",
+   "n_docs": 100,
+   "schema_selected_pre_mirror": 1413,
+   "branch_counts": {
+    "anchor": 1106,
+    "u_corr": 240,
+    "f_corr": 4,
+    "vote_scored": 57,
+    "vote_unscored": 6
+   },
+   "backbone_tp": 395,
+   "buckets": {
+    "1": {
+     "n": 136,
+     "tp": 40,
+     "fp": 96,
+     "precision": 0.2941
+    },
+    "2": {
+     "n": 57,
+     "tp": 25,
+     "fp": 32,
+     "precision": 0.4386
+    },
+    ">=3": {
+     "n": 114,
+     "tp": 48,
+     "fp": 66,
+     "precision": 0.4211
+    }
+   },
+   "net_tp_gain": {
+    "1": 40,
+    "2": 25,
+    ">=3": 48
+   },
+   "single_model_share_of_gain": 0.354,
+   "pooled_precision_diff_multi_minus_single": 0.1328,
+   "paired_ci_95_multi_minus_single": [
+    0.0367,
+    0.3167
+   ],
+   "paired_n_docs_both_buckets": 54,
+   "note": "事后探索性；镜像增补不在分解内；分支判定已断言与 frozen_rule.select 等价"
+  }
+ },
+ "script_sha256": "3177150be004c8c99cc4be0e96863359d1227d01d71c22d21110760b35c9d273"
+}

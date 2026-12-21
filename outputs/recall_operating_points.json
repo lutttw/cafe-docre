@@ -1,0 +1,305 @@
+{
+ "note": "post-hoc, exploratory; frozen rule shape with one/two parameters moved; cached views",
+ "sets": {
+  "rdhold2": {
+   "default": {
+    "P": 0.2882,
+    "R": 0.1494,
+    "F1_raw": 0.1967833491012299,
+    "F1": 0.1968,
+    "kept": 1804,
+    "correct": 520,
+    "readings_per_correct": 3.47,
+    "params": {
+     "a": 0.6,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 0.771,
+    "P_over_default": 1.0
+   },
+   "a=0.30": {
+    "P": 0.2258,
+    "R": 0.1873,
+    "F1_raw": 0.2047417176950856,
+    "F1": 0.2047,
+    "kept": 2888,
+    "correct": 652,
+    "readings_per_correct": 4.43,
+    "params": {
+     "a": 0.3,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 0.966,
+    "P_over_default": 0.783
+   },
+   "a=0.00": {
+    "P": 0.1372,
+    "R": 0.2376,
+    "F1_raw": 0.1739770695277164,
+    "F1": 0.174,
+    "kept": 6026,
+    "correct": 827,
+    "readings_per_correct": 7.29,
+    "params": {
+     "a": 0.0,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.225,
+    "P_over_default": 0.476
+   },
+   "mu=0": {
+    "P": 0.1372,
+    "R": 0.2376,
+    "F1_raw": 0.1739770695277164,
+    "F1": 0.174,
+    "kept": 6026,
+    "correct": 827,
+    "readings_per_correct": 7.29,
+    "params": {
+     "a": 0.6,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 0,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.225,
+    "P_over_default": 0.476
+   },
+   "kappa=3": {
+    "P": 0.2677,
+    "R": 0.1606,
+    "F1_raw": 0.20075417489674988,
+    "F1": 0.2008,
+    "kept": 2088,
+    "correct": 559,
+    "readings_per_correct": 3.74,
+    "params": {
+     "a": 0.6,
+     "b": 0.02,
+     "v_scored": 3,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 0.828,
+    "P_over_default": 0.929
+   },
+   "wide (a=0.30, kappa=3)": {
+    "P": 0.2178,
+    "R": 0.1985,
+    "F1_raw": 0.20772583796783406,
+    "F1": 0.2077,
+    "kept": 3172,
+    "correct": 691,
+    "readings_per_correct": 4.59,
+    "params": {
+     "a": 0.3,
+     "b": 0.02,
+     "v_scored": 3,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.024,
+    "P_over_default": 0.756
+   },
+   "widest (a=0, mu=0, kappa=3)": {
+    "P": 0.1372,
+    "R": 0.2488,
+    "F1_raw": 0.17689715044428556,
+    "F1": 0.1769,
+    "kept": 6310,
+    "correct": 866,
+    "readings_per_correct": 7.29,
+    "params": {
+     "a": 0.0,
+     "b": 0.02,
+     "v_scored": 3,
+     "f_min": 2,
+     "u_min": 0,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.283,
+    "P_over_default": 0.476
+   },
+   "GLiDRE@0.3 (extractor alone)": {
+    "P": 0.1423,
+    "R": 0.1939,
+    "F1": 0.1641
+   }
+  },
+  "rdhold3": {
+   "default": {
+    "P": 0.3106,
+    "R": 0.1522,
+    "F1_raw": 0.20429372350608505,
+    "F1": 0.2043,
+    "kept": 2405,
+    "correct": 747,
+    "readings_per_correct": 3.22,
+    "params": {
+     "a": 0.6,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 0.812,
+    "P_over_default": 1.0
+   },
+   "a=0.30": {
+    "P": 0.2232,
+    "R": 0.1828,
+    "F1_raw": 0.20098588393457317,
+    "F1": 0.201,
+    "kept": 4018,
+    "correct": 897,
+    "readings_per_correct": 4.48,
+    "params": {
+     "a": 0.3,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 0.975,
+    "P_over_default": 0.719
+   },
+   "a=0.00": {
+    "P": 0.1337,
+    "R": 0.2376,
+    "F1_raw": 0.17111828588200764,
+    "F1": 0.1711,
+    "kept": 8720,
+    "correct": 1166,
+    "readings_per_correct": 7.48,
+    "params": {
+     "a": 0.0,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.268,
+    "P_over_default": 0.43
+   },
+   "mu=0": {
+    "P": 0.1337,
+    "R": 0.2376,
+    "F1_raw": 0.17111828588200764,
+    "F1": 0.1711,
+    "kept": 8720,
+    "correct": 1166,
+    "readings_per_correct": 7.48,
+    "params": {
+     "a": 0.6,
+     "b": 0.02,
+     "v_scored": 6,
+     "f_min": 2,
+     "u_min": 0,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.268,
+    "P_over_default": 0.43
+   },
+   "kappa=3": {
+    "P": 0.286,
+    "R": 0.1665,
+    "F1_raw": 0.21043142305215712,
+    "F1": 0.2104,
+    "kept": 2857,
+    "correct": 817,
+    "readings_per_correct": 3.5,
+    "params": {
+     "a": 0.6,
+     "b": 0.02,
+     "v_scored": 3,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 0.888,
+    "P_over_default": 0.921
+   },
+   "wide (a=0.30, kappa=3)": {
+    "P": 0.216,
+    "R": 0.1966,
+    "F1_raw": 0.20584470989761092,
+    "F1": 0.2058,
+    "kept": 4468,
+    "correct": 965,
+    "readings_per_correct": 4.63,
+    "params": {
+     "a": 0.3,
+     "b": 0.02,
+     "v_scored": 3,
+     "f_min": 2,
+     "u_min": 1,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.049,
+    "P_over_default": 0.695
+   },
+   "widest (a=0, mu=0, kappa=3)": {
+    "P": 0.1345,
+    "R": 0.2512,
+    "F1_raw": 0.17520426287744228,
+    "F1": 0.1752,
+    "kept": 9167,
+    "correct": 1233,
+    "readings_per_correct": 7.43,
+    "params": {
+     "a": 0.0,
+     "b": 0.02,
+     "v_scored": 3,
+     "f_min": 2,
+     "u_min": 0,
+     "v_unscored": 10
+    },
+    "R_over_extractor": 1.34,
+    "P_over_default": 0.433
+   },
+   "GLiDRE@0.3 (extractor alone)": {
+    "P": 0.1376,
+    "R": 0.1874,
+    "F1": 0.1587
+   }
+  }
+ },
+ "summary": {
+  "rdhold2": {
+   "recall_pools_supported_by": [
+    "wide (a=0.30, kappa=3)"
+   ],
+   "best_R_point": [
+    "widest (a=0, mu=0, kappa=3)",
+    0.2488
+   ]
+  },
+  "rdhold3": {
+   "recall_pools_supported_by": [
+    "wide (a=0.30, kappa=3)"
+   ],
+   "best_R_point": [
+    "widest (a=0, mu=0, kappa=3)",
+    0.2512
+   ]
+  }
+ }
+}

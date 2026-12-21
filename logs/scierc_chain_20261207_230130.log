@@ -1,0 +1,122 @@
+[chain 2026-12-07 23:01:30] {'stage': 'smoke', 'state': 'running', 'time': '2026-12-07 23:01:30'}
+
+===== Qwen2.5-7B_sciercref/PA+FS (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    46856, E:\zcode\ICML\research\env_py312\python.exe
+    46652, E:\zcode\ICML\research\env_py312\python.exe
+[preflight] --allow-zombies given; starting anyway
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 4/4 [00:00<00:00, 151.44it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [sciercdev/few-shot/doc0] 828tok 25.2s gold=14
+  [sciercdev/few-shot/doc1] 475tok 14.1s gold=0
+  [sciercdev/few-shot/doc2] 441tok 13.2s gold=8
+  [sciercdev/few-shot/doc3] 363tok 10.9s gold=5
+  [sciercdev/few-shot/doc4] 231tok 7.1s gold=4
+  [sciercdev/few-shot/doc5] 314tok 9.5s gold=7
+  [sciercdev/few-shot/doc6] 203tok 6.2s gold=8
+  [sciercdev/few-shot/doc7] 317tok 9.7s gold=9
+  [sciercdev/few-shot/doc8] 49tok 1.6s gold=2
+  [sciercdev/few-shot/doc9] 393tok 11.9s gold=6
+  [sciercdev/few-shot/doc10] 290tok 8.9s gold=7
+  [sciercdev/few-shot/doc11] 749tok 22.6s gold=19
+  [sciercdev/few-shot/doc12] 322tok 9.7s gold=7
+  [sciercdev/few-shot/doc13] 339tok 10.2s gold=2
+  [sciercdev/few-shot/doc14] 561tok 16.9s gold=15
+  [sciercdev/few-shot/doc15] 982tok 29.5s gold=11
+  [sciercdev/few-shot/doc16] 553tok 16.4s gold=15
+  [sciercdev/few-shot/doc17] 535tok 15.8s gold=13
+  [sciercdev/few-shot/doc18] 366tok 10.8s gold=12
+  [sciercdev/few-shot/doc19] 263tok 7.9s gold=9
+[done] sciercdev/few-shot: +20 docs -> sciercdev__few-shot.jsonl
+  [sciercdev/prompt-assertion/doc0] 530tok 15.7s gold=14
+  [sciercdev/prompt-assertion/doc1] 254tok 7.6s gold=0
+  [sciercdev/prompt-assertion/doc2] 422tok 12.5s gold=8
+  [sciercdev/prompt-assertion/doc3] 439tok 12.9s gold=5
+  [sciercdev/prompt-assertion/doc4] 248tok 7.4s gold=4
+  [sciercdev/prompt-assertion/doc5] 396tok 11.8s gold=7
+  [sciercdev/prompt-assertion/doc6] 271tok 8.0s gold=8
+  [sciercdev/prompt-assertion/doc7] 412tok 12.3s gold=9
+  [sciercdev/prompt-assertion/doc8] 255tok 7.7s gold=2
+  [sciercdev/prompt-assertion/doc9] 432tok 12.9s gold=6
+  [sciercdev/prompt-assertion/doc10] 283tok 8.4s gold=7
+  [sciercdev/prompt-assertion/doc11] 541tok 16.0s gold=19
+  [sciercdev/prompt-assertion/doc12] 459tok 13.4s gold=7
+  [sciercdev/prompt-assertion/doc13] 145tok 4.4s gold=2
+  [sciercdev/prompt-assertion/doc14] 558tok 16.6s gold=15
+  [sciercdev/prompt-assertion/doc15] 653tok 19.4s gold=11
+  [sciercdev/prompt-assertion/doc16] 617tok 18.0s gold=15
+  [sciercdev/prompt-assertion/doc17] 526tok 15.9s gold=13
+  [sciercdev/prompt-assertion/doc18] 408tok 12.3s gold=12
+  [sciercdev/prompt-assertion/doc19] 302tok 9.1s gold=9
+[done] sciercdev/prompt-assertion: +20 docs -> sciercdev__prompt-assertion.jsonl
+===== Qwen2.5-7B_sciercref/PA+FS: rc=0 in 8.6 min =====
+
+===== Qwen2.5-7B_sciercref/fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    46856, E:\zcode\ICML\research\env_py312\python.exe
+    46652, E:\zcode\ICML\research\env_py312\python.exe
+[preflight] --allow-zombies given; starting anyway
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 4/4 [00:00<00:00, 161.34it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  [sciercdev/fsm/doc0] 463tok 15.9s gold=14
+  [sciercdev/fsm/doc1] 124tok 3.8s gold=0
+  [sciercdev/fsm/doc2] 427tok 13.1s gold=8
+  [sciercdev/fsm/doc3] 469tok 14.6s gold=5
+  [sciercdev/fsm/doc4] 197tok 6.2s gold=4
+  [sciercdev/fsm/doc5] 356tok 10.8s gold=7
+  [sciercdev/fsm/doc6] 230tok 6.9s gold=8
+  [sciercdev/fsm/doc7] 301tok 9.0s gold=9
+  [sciercdev/fsm/doc8] 168tok 5.1s gold=2
+  [sciercdev/fsm/doc9] 380tok 11.8s gold=6
+  [sciercdev/fsm/doc10] 288tok 9.0s gold=7
+  [sciercdev/fsm/doc11] 391tok 12.3s gold=19
+  [sciercdev/fsm/doc12] 314tok 9.9s gold=7
+  [sciercdev/fsm/doc13] 114tok 3.6s gold=2
+  [sciercdev/fsm/doc14] 537tok 17.1s gold=15
+  [sciercdev/fsm/doc15] 513tok 16.0s gold=11
+  [sciercdev/fsm/doc16] 649tok 20.3s gold=15
+  [sciercdev/fsm/doc17] 600tok 18.7s gold=13
+  [sciercdev/fsm/doc18] 332tok 10.5s gold=12
+  [sciercdev/fsm/doc19] 297tok 9.2s gold=9
+[done] sciercdev/fsm: +20 docs -> sciercdev__fsm.jsonl
+===== Qwen2.5-7B_sciercref/fsm: rc=0 in 4.0 min =====
+
+===== reference-set evaluation =====
+== reference-set check: Qwen2.5-7B_sciercref on sciercdev docs 0-19 | dev reference = results/Qwen2.5-7B/redocred__*.jsonl == 
+G1 prompts: PASS
+   prompt-assertion: dumped prompt identical to the independent reconstruction (1810 chars)
+   few-shot: dumped prompt identical to the independent reconstruction (2783 chars)
+   fsm: dumped prompt identical to the independent reconstruction (1810 chars)
+view rows n_pred   tp      P      R  docs>=1 mean/doc |  dev P  floor dev docs>=1 dev mean | verdict
+PA     20     88   17  0.193  0.098    18/20       4.4 |  0.163  0.082       94/100     13.0 | PASS
+FS     20     84   18  0.214  0.104    18/20       4.2 |  0.172  0.086       90/100     12.0 | PASS
+fsm    20    177   32  0.181  0.185    20/20       8.8 |  0.122  0.061      100/100     13.6 | PASS
+REFERENCE CHECK PASS (formal smoke gate)
+_smoke_scierc_gate.json written (with the sha256 of the pipeline files)
+SMOKE GATE PASS in 12.7 min
+[chain 2026-12-07 23:14:10] {'stage': 'views', 'state': 'running', 'time': '2026-12-07 23:14:10'}
+[skip] Qwen2.5-7B/ref:fsm: already complete
+[skip] Qwen2.5-7B/ref:PA+FS: already complete
+
+===== lane B Falcon3-1B/ref:fsm (launch 1) =====
+[refcheck] G1 prompts: PASS
+[refcheck]    prompt-assertion: dumped prompt identical to the independent reconstruction (1810 chars)
+[refcheck]    few-shot: dumped prompt identical to the independent reconstruction (2783 chars)
+[refcheck]    fsm: dumped prompt identical to the independent reconstruction (1810 chars)
+[refcheck] view rows n_pred   tp      P      R  docs>=1 mean/doc |  dev P  floor dev docs>=1 dev mean | verdict
+[refcheck] PA     20     88   17  0.193  0.098    18/20       4.4 |  0.163  0.082       94/100     13.0 | PASS
+[refcheck] FS     20     84   18  0.214  0.104    18/20       4.2 |  0.172  0.086       90/100     12.0 | PASS
+[refcheck] fsm    20    177   32  0.181  0.185    20/20       8.8 |  0.122  0.061      100/100     13.6 | PASS
+
+===== lane A Qwen2.5-7B/test:fsm (attempt 1) =====
+`torch_dtype` is deprecated! Use `dtype` instead!
+[preflight] python process(es) holding the GPU (live run or zombie) detected BEFORE start:
+    46856, E:\zcode\ICML\research\env_py312\python.exe
+    46652, E:\zcode\ICML\research\env_py312\python.exe
+[preflight] --allow-zombies given; starting anyway
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 4/4 [00:00<00:00, 173.44it/s]
+`torch_dtype` is deprecated! Use `dtype` instead!

@@ -1,0 +1,133 @@
+{
+ "batch": "rdhold3",
+ "n_docs": 145,
+ "n_gold": 4908,
+ "registered": {
+  "P": 0.324537,
+  "R": 0.167889,
+  "F1": 0.221297
+ },
+ "branches_registered": {
+  "R1_p131x2": {
+   "added": 116,
+   "correct": 73,
+   "precision": 0.6293
+  },
+  "R2a_p1376": {
+   "added": 2,
+   "correct": 2,
+   "precision": 1.0
+  },
+  "R2b_p36": {
+   "added": 6,
+   "correct": 0,
+   "precision": 0.0
+  },
+  "R3_p22": {
+   "added": 6,
+   "correct": 2,
+   "precision": 0.3333
+  },
+  "R4_p25": {
+   "added": 4,
+   "correct": 0,
+   "precision": 0.0
+  }
+ },
+ "branches_drop_p36": {
+  "R1_p131x2": {
+   "added": 116,
+   "correct": 73,
+   "precision": 0.6293
+  },
+  "R2a_p1376": {
+   "added": 2,
+   "correct": 2,
+   "precision": 1.0
+  },
+  "R3_p22": {
+   "added": 6,
+   "correct": 2,
+   "precision": 0.3333
+  },
+  "R4_p25": {
+   "added": 4,
+   "correct": 0,
+   "precision": 0.0
+  }
+ },
+ "branches_fix_p36": {
+  "R1_p131x2": {
+   "added": 116,
+   "correct": 73,
+   "precision": 0.6293
+  },
+  "R2a_p1376": {
+   "added": 2,
+   "correct": 2,
+   "precision": 1.0
+  },
+  "R2b_p36": {
+   "added": 6,
+   "correct": 2,
+   "precision": 0.3333
+  },
+  "R3_p22": {
+   "added": 6,
+   "correct": 2,
+   "precision": 0.3333
+  },
+  "R4_p25": {
+   "added": 4,
+   "correct": 0,
+   "precision": 0.0
+  }
+ },
+ "variants": {
+  "registered": {
+   "F1": 0.221297,
+   "diff_vs_v1_ci": [
+    0.009264736272470552,
+    0.027821416176845155
+   ],
+   "diff_vs_B1_ci": [
+    0.04633167117356607,
+    0.07953384437618029
+   ],
+   "diff_vs_B0_ci": [
+    0.03771884919318148,
+    0.06367937093701914
+   ]
+  },
+  "drop_p36": {
+   "F1": 0.221476,
+   "diff_vs_v1_ci": [
+    0.009362691858282566,
+    0.027914643851591966
+   ],
+   "diff_vs_B1_ci": [
+    0.04636140445759309,
+    0.0796048543425503
+   ],
+   "diff_vs_B0_ci": [
+    0.03777331670612177,
+    0.06383977121785869
+   ]
+  },
+  "fix_p36": {
+   "F1": 0.221834,
+   "diff_vs_v1_ci": [
+    0.009699728359901152,
+    0.028130005868861233
+   ],
+   "diff_vs_B1_ci": [
+    0.04694162371626216,
+    0.07989485665690171
+   ],
+   "diff_vs_B0_ci": [
+    0.03827540283589877,
+    0.06429216445538141
+   ]
+  }
+ }
+}

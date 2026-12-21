@@ -1,0 +1,16 @@
+[skip] Falcon3-1B/fsm: already complete
+[skip] Falcon3-1B/PA+FS: already complete
+[skip] Qwen2.5-0.5B/fsm: already complete
+[skip] Qwen2.5-0.5B/PA+FS: already complete
+[skip] Qwen2.5-1.5B/fsm: already complete
+[skip] Qwen2.5-1.5B/PA+FS: already complete
+[skip] Qwen2.5-7B/fsm: already complete
+[skip] Qwen2.5-7B/PA+FS: already complete
+
+===== Gemma3-4b/fsm (attempt 1) =====
+Traceback (most recent call last):
+  File "E:\WorkBuddy\╡н©╪ндов╫Б╤а\paper2_constrained_decoding\src\run_batch.py", line 19, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+===== Gemma3-4b/fsm: rc=1 in 0.00 h =====
+retrying once after 300 s

@@ -1,0 +1,21 @@
+self-check: 13 stored intervals + B4 F1 rebuilt from the per-doc counts; max abs difference 0.00e+00 -> PASS
+
+comparison                                                  observed               95% CI  boot se   MDE80  n_needed
+frozen rule (+mirror) - GLiDRE@0.3 (B1)                      +0.0327 [+0.0133, +0.0529]   0.0099  0.0277        73
+frozen rule (+mirror) - extractor backbone (B0)              +0.0265 [+0.0181, +0.0359]   0.0044  0.0124        22
+frozen rule (+mirror) - NLI judge rule (B4)                  +0.0037 [-0.0117, +0.0210]   0.0084  0.0235      4113
+frozen rule (+mirror) - frozen rule, no mirror (B6)          +0.0171 [+0.0085, +0.0265]   0.0046  0.0129        58
+frozen rule (+mirror) - GLiDRE@0.4 (B1b)                     +0.0306 [+0.0138, +0.0484]   0.0087  0.0243        64
+frozen rule (+mirror) - LLM-only vote>=3 (B2)                +0.0804 [+0.0557, +0.1085]   0.0136  0.0380        23
+frozen rule (+mirror) - Dawid-Skene evidence rule (B3)       +0.0500 [+0.0372, +0.0641]   0.0069  0.0194        16
+frozen rule + closure (v1.1) - frozen rule (+mirror)         +0.0175 [+0.0102, +0.0256]   0.0040  0.0111        41
+frozen rule + closure (v1.1) - GLiDRE@0.3 (B1)               +0.0502 [+0.0281, +0.0728]   0.0114  0.0320        41
+extractor backbone (B0) - GLiDRE@0.3 (B1)                    +0.0061 [-0.0148, +0.0276]   0.0107  0.0300      2394
+NLI judge rule (B4) - GLiDRE@0.3 (B1)                        +0.0290 [+0.0160, +0.0422]   0.0066  0.0186        42
+frozen rule, no mirror (B6) - GLiDRE@0.3 (B1)                +0.0156 [+0.0007, +0.0324]   0.0081  0.0227       213
+LLM-only vote>=3 (B2) - GLiDRE@0.3 (B1)                      -0.0477 [-0.0677, -0.0287]   0.0098  0.0276      None
+Dawid-Skene evidence rule (B3) - GLiDRE@0.3 (B1)             -0.0173 [-0.0321, -0.0024]   0.0077  0.0215      None
+frozen rule + closure (v1.1) - extractor backbone (B0)       +0.0441 [+0.0312, +0.0577]   0.0068  0.0191        19
+NLI judge rule (B4) - frozen rule (+mirror)                  -0.0037 [-0.0210, +0.0117]   0.0084  0.0235      None
+
+paper/fact_extra/holdout_power_analysis.json written

@@ -1,0 +1,160 @@
+{
+ "status": "POST-HOC / exploratory: not part of the preregistration; computed after the verdict (2026-12-07) from the same hold-out outputs, with the author's authorisation (2026-12-08)",
+ "batch": "rdhold2",
+ "n_docs": 100,
+ "n_gold": 3481,
+ "sanity": {
+  "frozen rule (+mirror)": 0.1968,
+  "frozen rule, no mirror (B6)": 0.1797,
+  "extractor backbone (B0)": 0.1702,
+  "GLiDRE@0.3 (B1)": 0.1641,
+  "frozen rule + closure (v1.1)": 0.2143
+ },
+ "model_curve": {
+  "k=1": {
+   "mean": 0.1763,
+   "min": 0.1702,
+   "max": 0.1838,
+   "n_subsets": 8
+  },
+  "k=2": {
+   "mean": 0.1808,
+   "min": 0.1702,
+   "max": 0.1895,
+   "n_subsets": 28
+  },
+  "k=4": {
+   "mean": 0.1872,
+   "min": 0.1787,
+   "max": 0.1952,
+   "n_subsets": 70
+  },
+  "k=8": {
+   "mean": 0.1968,
+   "min": 0.1968,
+   "max": 0.1968,
+   "n_subsets": 1
+  }
+ },
+ "thresholds": {
+  "a: 0.6 x0.5 -> 0.3": 0.2047,
+  "a: 0.6 x0.8 -> 0.48": 0.2017,
+  "a: 0.6 x1.25 -> 0.75": 0.1848,
+  "a: 0.6 x2.0 -> 1.2": 0.1602,
+  "b: 0.02 x0.5 -> 0.01": 0.1968,
+  "b: 0.02 x0.8 -> 0.016": 0.1968,
+  "b: 0.02 x1.25 -> 0.025": 0.1964,
+  "b: 0.02 x2.0 -> 0.04": 0.1964,
+  "v_scored: 6 x0.5 -> 3.0": 0.2008,
+  "v_scored: 6 x0.8 -> 4.8": 0.2001,
+  "v_scored: 6 x1.25 -> 7.5": 0.1938,
+  "v_scored: 6 x2.0 -> 12.0": 0.193,
+  "v_unscored: 10 x0.5 -> 5.0": 0.2011,
+  "v_unscored: 10 x0.8 -> 8.0": 0.1973,
+  "v_unscored: 10 x1.25 -> 12.5": 0.1965,
+  "v_unscored: 10 x2.0 -> 20.0": 0.1965,
+  "u_min: 1 -> 0": 0.174,
+  "u_min: 1 -> 2": 0.1911,
+  "u_min: 1 -> 3": 0.1892,
+  "f_min: 2 -> 1": 0.1979,
+  "f_min: 2 -> 3": 0.1956,
+  "f_min: 2 -> 4": 0.1956
+ },
+ "branches": {
+  "disable (i) score-anchored": 0.0481,
+  "disable (ii) scored + >=v_scored": 0.1927,
+  "disable (iii) unscored + >=v_unscored": 0.1965
+ },
+ "error_decomposition": {
+  "P": 0.28824833702882485,
+  "R": 0.14938236139040506,
+  "F1": 0.1967833491012299,
+  "n_pred": 1804,
+  "n_gold": 3481,
+  "tp": 520,
+  "fp": 1284,
+  "fn": 2961,
+  "misses": {
+   "A": {
+    "n": 265,
+    "share": 0.0895
+   },
+   "B": {
+    "n": 623,
+    "share": 0.2104
+   },
+   "C": {
+    "n": 210,
+    "share": 0.0709
+   },
+   "D": {
+    "n": 1863,
+    "share": 0.6292
+   }
+  },
+  "false_positives": {
+   "same_pair_wrong_relation": {
+    "n": 309,
+    "share": 0.2407
+   },
+   "reversed_pair": {
+    "n": 147,
+    "share": 0.1145
+   },
+   "wrong_entity_pair": {
+    "n": 828,
+    "share": 0.6449
+   }
+  },
+  "gold_score_bands": {
+   "s=0": 2137,
+   "(0,0.02)": 0,
+   "[0.02,0.1)": 387,
+   "[0.1,0.3)": 282,
+   "[0.3,0.6)": 277,
+   ">=0.6": 398
+  },
+  "gold_unscored_share": 0.6139,
+  "admission_conditions": {
+   "s>=a": {
+    "pred": 1130,
+    "gold": 345,
+    "precision": 0.3053
+   },
+   "unconstrained corroboration": {
+    "pred": 226,
+    "gold": 73,
+    "precision": 0.323
+   },
+   "constrained corroboration": {
+    "pred": 7,
+    "gold": 4,
+    "precision": 0.5714
+   },
+   "v>=kappa": {
+    "pred": 52,
+    "gold": 17,
+    "precision": 0.3269
+   },
+   "LLM-only>=kappa0": {
+    "pred": 2,
+    "gold": 1,
+    "precision": 0.5
+   },
+   "mirror-added": {
+    "pred": 387,
+    "gold": 80,
+    "precision": 0.2067
+   }
+  },
+  "ceiling": {
+   "pool_cov": 0.4479,
+   "scored_cov": 0.3861,
+   "top_cov": 0.1994,
+   "pair_cov": 0.6162,
+   "F1_perfect_over_pool": 0.6187,
+   "F1_perfect_relation_on_surfaced_pairs": 0.7625
+  }
+ },
+ "minutes": 0.1
+}

@@ -1,0 +1,123 @@
+{
+ "set": "SciERC TEST SET (100 docs)",
+ "dataset": "scierc2",
+ "n_docs": 100,
+ "n_gold": 959,
+ "a_recal": 0.7069599628448486,
+ "b1prime_threshold": 0.6,
+ "systems": {
+  "E-frozen (CAFE, a frozen)": {
+   "P": 0.1664626682986536,
+   "R": 0.28362877997914493,
+   "F1": 0.20979560354801385,
+   "diff_vs_GLiDRE@0.3 (extractor, default threshold)_ci": [
+    0.05264108862228992,
+    0.08922304966910768
+   ],
+   "diff_vs_GLiDRE@B1prime (dev-optimal threshold)_ci": [
+    0.03233933078739894,
+    0.06524751317273186
+   ],
+   "diff_vs_backbone (no LLM evidence, a frozen)_ci": [
+    0.0310128524961143,
+    0.06405932374302876
+   ],
+   "diff_vs_LLM-only vote>=3_ci": [
+    -0.029558296821927694,
+    0.024987304055342455
+   ],
+   "diff_vs_Dawid-Skene evidence rule_ci": [
+    -0.005571198370103357,
+    0.030771500672611904
+   ]
+  },
+  "E-frozen minus Phi-4-mini (7 models)": {
+   "P": 0.17079530638852672,
+   "R": 0.2732012513034411,
+   "F1": 0.21018852787805856,
+   "diff_vs_GLiDRE@0.3 (extractor, default threshold)_ci": [
+    0.051914038239902247,
+    0.09095647959604365
+   ],
+   "diff_vs_GLiDRE@B1prime (dev-optimal threshold)_ci": [
+    0.03388031816855835,
+    0.06553332233918183
+   ]
+  },
+  "E-recalibrated (a from train quantile)": {
+   "P": 0.1890909090909091,
+   "R": 0.2711157455683003,
+   "F1": 0.22279348757497858,
+   "diff_vs_GLiDRE@0.3 (extractor, default threshold)_ci": [
+    0.06314973255764707,
+    0.1045639990207418
+   ],
+   "diff_vs_GLiDRE@B1prime (dev-optimal threshold)_ci": [
+    0.043498538234604006,
+    0.07989872515862925
+   ],
+   "diff_vs_backbone (no LLM evidence, a recalibrated)_ci": [
+    0.04344385668985189,
+    0.08530949435458622
+   ],
+   "diff_vs_E-frozen (CAFE, a frozen)_ci": [
+    0.007293098160609569,
+    0.018852660871422657
+   ]
+  },
+  "backbone (no LLM evidence, a frozen)": {
+   "P": 0.16040609137055836,
+   "R": 0.16475495307612095,
+   "F1": 0.1625514403292181,
+   "diff_vs_GLiDRE@0.3 (extractor, default threshold)_ci": [
+    0.005908416487039186,
+    0.043203915029181854
+   ],
+   "diff_vs_GLiDRE@B1prime (dev-optimal threshold)_ci": [
+    -0.004562364598456932,
+    0.007058077511082225
+   ]
+  },
+  "backbone (no LLM evidence, a recalibrated)": {
+   "P": 0.19659442724458204,
+   "R": 0.132429614181439,
+   "F1": 0.15825545171339564
+  },
+  "GLiDRE@0.3 (extractor, default threshold)": {
+   "P": 0.0893233082706767,
+   "R": 0.3096976016684046,
+   "F1": 0.13865546218487396
+  },
+  "GLiDRE@B1prime (dev-optimal threshold)": {
+   "P": 0.1474414570685169,
+   "R": 0.1772679874869656,
+   "F1": 0.16098484848484848,
+   "diff_vs_GLiDRE@0.3 (extractor, default threshold)_ci": [
+    0.005183161255767065,
+    0.040130862134808494
+   ]
+  },
+  "LLM-only vote>=3": {
+   "P": 0.20055452865064696,
+   "R": 0.22627737226277372,
+   "F1": 0.212640862322391
+  },
+  "Dawid-Skene evidence rule": {
+   "P": 0.12678147268408552,
+   "R": 0.44525547445255476,
+   "F1": 0.1973653801710192
+  }
+ },
+ "time": "2026-12-09 08:23:07",
+ "code_sha256_pipeline": {
+  "src/run_batch.py": "5a0bbcab9094d0e0",
+  "src/constrained_generate.py": "1342a0481d865c04",
+  "src/trie_constrained.py": "68cff8562012adc0",
+  "src/evaluate.py": "12b33e6baaf30903",
+  "data/scierc/dl/train_sciercd_C.json": "11c04dc15c349948",
+  "data/scierc/dl/dev_sciercd_C.json": "673718c46972c348",
+  "data/scierc/dl/test_sciercd_C.json": "4405bfa3840405a3",
+  "data/schema/scierc_schema.json": "896ec0ca590ca529"
+ },
+ "code_sha256_frozen_rule": "4e62239597a374cb"
+}

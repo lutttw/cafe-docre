@@ -1,0 +1,78 @@
+{
+ "note": "deployment form (100 docs, GLiNER predicted entities); readings-per-correct = kept / correct; post-hoc descriptive; per-document counts captured from _eval_pred41.main --full100",
+ "n_docs": 100,
+ "systems": {
+  "frozen rule (+mirror)": {
+   "P": 0.2731,
+   "R": 0.0408,
+   "F1": 0.071,
+   "kept": 520,
+   "correct": 142,
+   "readings_per_correct": 3.66
+  },
+  "frozen rule, no mirror (B6)": {
+   "P": 0.3206,
+   "R": 0.0313,
+   "F1": 0.0571,
+   "kept": 340,
+   "correct": 109,
+   "readings_per_correct": 3.12
+  },
+  "extractor backbone (B0)": {
+   "P": 0.2459,
+   "R": 0.0259,
+   "F1": 0.0468,
+   "kept": 366,
+   "correct": 90,
+   "readings_per_correct": 4.07
+  },
+  "GLiDRE@0.3 (B1)": {
+   "P": 0.1517,
+   "R": 0.0457,
+   "F1": 0.0702,
+   "kept": 1048,
+   "correct": 159,
+   "readings_per_correct": 6.59
+  },
+  "GLiDRE@0.4 (B1b)": {
+   "P": 0.1866,
+   "R": 0.0391,
+   "F1": 0.0646,
+   "kept": 729,
+   "correct": 136,
+   "readings_per_correct": 5.36
+  },
+  "LLM-only vote>=3 (B2)": {
+   "P": 0.2731,
+   "R": 0.0204,
+   "F1": 0.038,
+   "kept": 260,
+   "correct": 71,
+   "readings_per_correct": 3.66
+  },
+  "Dawid-Skene evidence rule (B3)": {
+   "P": 0.1102,
+   "R": 0.0813,
+   "F1": 0.0936,
+   "kept": 2567,
+   "correct": 283,
+   "readings_per_correct": 9.07
+  },
+  "frozen rule + closure (v1.1)": {
+   "P": 0.2902,
+   "R": 0.0451,
+   "F1": 0.0781,
+   "kept": 541,
+   "correct": 157,
+   "readings_per_correct": 3.45
+  }
+ },
+ "reading_cost_ratio_cafe_over_bare": 0.555,
+ "precision_ratio_cafe_over_bare": 1.8,
+ "kept_ratio_cafe_over_bare": 0.496,
+ "kept_cafe_minus_bare_ci": [
+  -730.0,
+  -342.0
+ ],
+ "correct_cafe_minus_bare": -17
+}

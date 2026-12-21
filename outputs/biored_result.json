@@ -1,0 +1,47 @@
+{
+ "batch": "biored",
+ "systems": {
+  "GLiDRE@0.3 (B1)": {
+   "P": 0.039381,
+   "R": 0.024076,
+   "F1": 0.029883
+  },
+  "GLiDRE@0.02 (raw)": {
+   "P": 0.022336,
+   "R": 0.116079,
+   "F1": 0.037464
+  },
+  "extractor backbone (B0)": {
+   "P": 0.084848,
+   "R": 0.012038,
+   "F1": 0.021084
+  },
+  "frozen rule": {
+   "P": 0.147268,
+   "R": 0.05331,
+   "F1": 0.078283,
+   "diff_vs_GLiDRE@0.3 (B1)": {
+    "observed": 0.0484,
+    "ci": [
+     0.028473,
+     0.072042
+    ]
+   },
+   "diff_vs_extractor backbone (B0)": {
+    "observed": 0.057198,
+    "ci": [
+     0.037726,
+     0.079133
+    ]
+   },
+   "diff_vs_GLiDRE@0.02 (raw)": {
+    "observed": 0.040819,
+    "ci": [
+     0.016683,
+     0.066148
+    ]
+   }
+  },
+  "metric": "BioRED test 100 docs, zero-adaptation transfer of the frozen rule (thresholds inherited from Re-DocRED); mirror table and closure empty on this schema (no symmetric/inverse relations declared); post-hoc exploratory"
+ }
+}

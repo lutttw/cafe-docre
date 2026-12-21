@@ -1,0 +1,1055 @@
+{
+ "sets": {
+  "redocred": {
+   "Falcon3-1B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 5,
+     "mean_per_doc": 0.05,
+     "empty_raw_outputs": 99,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 12,
+     "mean_per_doc": 0.12,
+     "empty_raw_outputs": 94,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 0,
+     "mean_per_doc": 0.0,
+     "empty_raw_outputs": 90,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+     }
+    }
+   },
+   "Qwen2.5-0.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 905,
+     "mean_per_doc": 9.05,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0055,
+      "R": 0.0014,
+      "F1": 0.0022
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 150,
+     "mean_per_doc": 1.5,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 157,
+     "mean_per_doc": 1.57,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0382,
+      "R": 0.0016,
+      "F1": 0.0031
+     }
+    }
+   },
+   "Qwen2.5-1.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 707,
+     "mean_per_doc": 7.07,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0311,
+      "R": 0.006,
+      "F1": 0.0101
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 205,
+     "mean_per_doc": 2.05,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0195,
+      "R": 0.0011,
+      "F1": 0.0021
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 562,
+     "mean_per_doc": 5.62,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0676,
+      "R": 0.0104,
+      "F1": 0.018
+     }
+    }
+   },
+   "Qwen2.5-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1357,
+     "mean_per_doc": 13.57,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1216,
+      "R": 0.0451,
+      "F1": 0.0658
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1297,
+     "mean_per_doc": 12.97,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1635,
+      "R": 0.058,
+      "F1": 0.0856
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1197,
+     "mean_per_doc": 11.97,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1721,
+      "R": 0.0564,
+      "F1": 0.0849
+     }
+    }
+   },
+   "Gemma3-4b": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1519,
+     "mean_per_doc": 15.19,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1132,
+      "R": 0.0471,
+      "F1": 0.0665
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1274,
+     "mean_per_doc": 12.74,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1154,
+      "R": 0.0402,
+      "F1": 0.0596
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1243,
+     "mean_per_doc": 12.43,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1207,
+      "R": 0.041,
+      "F1": 0.0612
+     }
+    }
+   },
+   "Phi-4-mini": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1288,
+     "mean_per_doc": 12.88,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0396,
+      "R": 0.014,
+      "F1": 0.0206
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1049,
+     "mean_per_doc": 10.49,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0477,
+      "R": 0.0137,
+      "F1": 0.0213
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1223,
+     "mean_per_doc": 12.23,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0581,
+      "R": 0.0194,
+      "F1": 0.0291
+     }
+    }
+   },
+   "Falcon3-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 779,
+     "mean_per_doc": 7.79,
+     "empty_raw_outputs": 4,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0745,
+      "R": 0.0159,
+      "F1": 0.0262
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 633,
+     "mean_per_doc": 6.33,
+     "empty_raw_outputs": 4,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1359,
+      "R": 0.0235,
+      "F1": 0.0401
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 748,
+     "mean_per_doc": 7.48,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1631,
+      "R": 0.0334,
+      "F1": 0.0554
+     }
+    }
+   },
+   "deepseek-coder": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1542,
+     "mean_per_doc": 15.42,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0538,
+      "R": 0.0227,
+      "F1": 0.0319
+     }
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1394,
+     "mean_per_doc": 13.94,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.0789,
+      "R": 0.0301,
+      "F1": 0.0436
+     }
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 789,
+     "mean_per_doc": 7.89,
+     "empty_raw_outputs": 0,
+     "error_rows": 0,
+     "dev_vs_gold": {
+      "P": 0.1229,
+      "R": 0.0265,
+      "F1": 0.0437
+     }
+    }
+   }
+  },
+  "rdhold2": {
+   "Falcon3-1B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 0,
+     "mean_per_doc": 0.0,
+     "empty_raw_outputs": 100,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 13,
+     "mean_per_doc": 0.13,
+     "empty_raw_outputs": 88,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 0,
+     "mean_per_doc": 0.0,
+     "empty_raw_outputs": 83,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-0.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 994,
+     "mean_per_doc": 9.94,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 298,
+     "mean_per_doc": 2.98,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 215,
+     "mean_per_doc": 2.15,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-1.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 725,
+     "mean_per_doc": 7.25,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 324,
+     "mean_per_doc": 3.24,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 619,
+     "mean_per_doc": 6.19,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1326,
+     "mean_per_doc": 13.26,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1262,
+     "mean_per_doc": 12.62,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1162,
+     "mean_per_doc": 11.62,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Gemma3-4b": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1513,
+     "mean_per_doc": 15.13,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1296,
+     "mean_per_doc": 12.96,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1192,
+     "mean_per_doc": 11.92,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Phi-4-mini": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1411,
+     "mean_per_doc": 14.11,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1194,
+     "mean_per_doc": 11.94,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1173,
+     "mean_per_doc": 11.73,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Falcon3-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 728,
+     "mean_per_doc": 7.28,
+     "empty_raw_outputs": 2,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 565,
+     "mean_per_doc": 5.65,
+     "empty_raw_outputs": 2,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 679,
+     "mean_per_doc": 6.79,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "deepseek-coder": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1602,
+     "mean_per_doc": 16.02,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1400,
+     "mean_per_doc": 14.0,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 834,
+     "mean_per_doc": 8.34,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   }
+  },
+  "rdhold3": {
+   "Falcon3-1B": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 0,
+     "mean_per_doc": 0.0,
+     "empty_raw_outputs": 145,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 4,
+     "mean_per_doc": 0.03,
+     "empty_raw_outputs": 132,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 0,
+     "mean_per_doc": 0.0,
+     "empty_raw_outputs": 128,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-0.5B": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 1434,
+     "mean_per_doc": 9.89,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 348,
+     "mean_per_doc": 2.4,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 282,
+     "mean_per_doc": 1.94,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-1.5B": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 1138,
+     "mean_per_doc": 7.85,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 489,
+     "mean_per_doc": 3.37,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 945,
+     "mean_per_doc": 6.52,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-7B": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 2055,
+     "mean_per_doc": 14.17,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 1669,
+     "mean_per_doc": 11.51,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 1715,
+     "mean_per_doc": 11.83,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Gemma3-4b": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 2161,
+     "mean_per_doc": 14.9,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 1743,
+     "mean_per_doc": 12.02,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 1747,
+     "mean_per_doc": 12.05,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Phi-4-mini": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 1970,
+     "mean_per_doc": 13.59,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 1522,
+     "mean_per_doc": 10.5,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 1767,
+     "mean_per_doc": 12.19,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Falcon3-7B": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 975,
+     "mean_per_doc": 6.72,
+     "empty_raw_outputs": 4,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 898,
+     "mean_per_doc": 6.19,
+     "empty_raw_outputs": 4,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 1090,
+     "mean_per_doc": 7.52,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "deepseek-coder": {
+    "fsm": {
+     "docs_with_output": 145,
+     "triples": 2440,
+     "mean_per_doc": 16.83,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 145,
+     "triples": 1973,
+     "mean_per_doc": 13.61,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 145,
+     "triples": 1448,
+     "mean_per_doc": 9.99,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   }
+  },
+  "scierc2": {
+   "Falcon3-1B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 191,
+     "mean_per_doc": 1.91,
+     "empty_raw_outputs": 64,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 18,
+     "mean_per_doc": 0.18,
+     "empty_raw_outputs": 7,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 0,
+     "mean_per_doc": 0.0,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-0.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 754,
+     "mean_per_doc": 7.54,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 199,
+     "mean_per_doc": 1.99,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 72,
+     "mean_per_doc": 0.72,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-1.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 469,
+     "mean_per_doc": 4.69,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 241,
+     "mean_per_doc": 2.41,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 304,
+     "mean_per_doc": 3.04,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 893,
+     "mean_per_doc": 8.93,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 371,
+     "mean_per_doc": 3.71,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 404,
+     "mean_per_doc": 4.04,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Gemma3-4b": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1000,
+     "mean_per_doc": 10.0,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 711,
+     "mean_per_doc": 7.11,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 617,
+     "mean_per_doc": 6.17,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Phi-4-mini": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1463,
+     "mean_per_doc": 14.63,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1105,
+     "mean_per_doc": 11.05,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 765,
+     "mean_per_doc": 7.65,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Falcon3-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 856,
+     "mean_per_doc": 8.56,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 601,
+     "mean_per_doc": 6.01,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 566,
+     "mean_per_doc": 5.66,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "deepseek-coder": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1073,
+     "mean_per_doc": 10.73,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 686,
+     "mean_per_doc": 6.86,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 564,
+     "mean_per_doc": 5.64,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   }
+  },
+  "biored": {
+   "Falcon3-1B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 100,
+     "mean_per_doc": 1.0,
+     "empty_raw_outputs": 74,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 9,
+     "mean_per_doc": 0.09,
+     "empty_raw_outputs": 1,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 40,
+     "mean_per_doc": 0.4,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-0.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 442,
+     "mean_per_doc": 4.42,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 136,
+     "mean_per_doc": 1.36,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 87,
+     "mean_per_doc": 0.87,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-1.5B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 427,
+     "mean_per_doc": 4.27,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 348,
+     "mean_per_doc": 3.48,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 416,
+     "mean_per_doc": 4.16,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Qwen2.5-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 768,
+     "mean_per_doc": 7.68,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 464,
+     "mean_per_doc": 4.64,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 517,
+     "mean_per_doc": 5.17,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Gemma3-4b": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 674,
+     "mean_per_doc": 6.74,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 765,
+     "mean_per_doc": 7.65,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 809,
+     "mean_per_doc": 8.09,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Phi-4-mini": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 1265,
+     "mean_per_doc": 12.65,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 1190,
+     "mean_per_doc": 11.9,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 1312,
+     "mean_per_doc": 13.12,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "Falcon3-7B": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 406,
+     "mean_per_doc": 4.06,
+     "empty_raw_outputs": 3,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 416,
+     "mean_per_doc": 4.16,
+     "empty_raw_outputs": 3,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 483,
+     "mean_per_doc": 4.83,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   },
+   "deepseek-coder": {
+    "fsm": {
+     "docs_with_output": 100,
+     "triples": 810,
+     "mean_per_doc": 8.1,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "PA": {
+     "docs_with_output": 100,
+     "triples": 571,
+     "mean_per_doc": 5.71,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    },
+    "FS": {
+     "docs_with_output": 100,
+     "triples": 87,
+     "mean_per_doc": 0.87,
+     "empty_raw_outputs": 0,
+     "error_rows": 0
+    }
+   }
+  }
+ },
+ "dev_prf": {}
+}

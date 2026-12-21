@@ -1,0 +1,11 @@
+{
+ "source": "exp_baseline_nli_eval.py (NLI judge in the frozen-rule shape; dev; doc-wise; doc cross-fitting)",
+ "F1_cv": 0.20863373961443643,
+ "half": 0.000979843592794849,
+ "params": [
+  0.5,
+  0.02,
+  0.7,
+  0.95
+ ]
+}
