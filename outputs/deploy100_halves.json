@@ -1,0 +1,80 @@
+{
+ "note": "post hoc; deployment form (GLiNER predicted entities); half 1 pre-committed, half 2 added post hoc",
+ "halves": {
+  "first50": {
+   "frozen rule (+mirror)": {
+    "P": 0.244361,
+    "R": 0.034909,
+    "F1": 0.06109
+   },
+   "GLiDRE@0.3 (B1)": {
+    "P": 0.130909,
+    "R": 0.038668,
+    "F1": 0.059701
+   },
+   "extractor backbone (B0)": {
+    "P": 0.221053,
+    "R": 0.022556,
+    "F1": 0.040936
+   },
+   "_frozen_minus_B1_ci": [
+    -0.015054,
+    0.018222
+   ],
+   "_net_evidence_ci": [
+    0.008651,
+    0.034062
+   ]
+  },
+  "second50": {
+   "frozen rule (+mirror)": {
+    "P": 0.30315,
+    "R": 0.04756,
+    "F1": 0.082221
+   },
+   "GLiDRE@0.3 (B1)": {
+    "P": 0.174699,
+    "R": 0.053737,
+    "F1": 0.082192
+   },
+   "extractor backbone (B0)": {
+    "P": 0.272727,
+    "R": 0.029648,
+    "F1": 0.053482
+   },
+   "_frozen_minus_B1_ci": [
+    -0.013144,
+    0.015361
+   ],
+   "_net_evidence_ci": [
+    0.014945,
+    0.045409
+   ]
+  },
+  "all100": {
+   "frozen rule (+mirror)": {
+    "P": 0.273077,
+    "R": 0.040793,
+    "F1": 0.070982
+   },
+   "GLiDRE@0.3 (B1)": {
+    "P": 0.151718,
+    "R": 0.045677,
+    "F1": 0.070214
+   },
+   "extractor backbone (B0)": {
+    "P": 0.245902,
+    "R": 0.025855,
+    "F1": 0.04679
+   },
+   "_frozen_minus_B1_ci": [
+    -0.009561,
+    0.012421
+   ],
+   "_net_evidence_ci": [
+    0.014963,
+    0.034371
+   ]
+  }
+ }
+}

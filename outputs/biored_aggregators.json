@@ -1,0 +1,28 @@
+{
+ "note": "post hoc, exploratory; document-level paired percentile bootstrap, 2,000 resamples, seed 0",
+ "frozen_rule_F1": 0.078283,
+ "rows": {
+  "consensus-only (vote >= 3 of 24 views)": {
+   "P": 0.162771,
+   "R": 0.161651,
+   "F1": 0.162209,
+   "comparator_minus_frozen_point": 0.083926,
+   "comparator_minus_frozen_ci": [
+    0.05574,
+    0.111881
+   ],
+   "verdict": "above"
+  },
+  "view-level Dawid--Skene evidence rule": {
+   "P": 0.167266,
+   "R": 0.079966,
+   "F1": 0.108202,
+   "comparator_minus_frozen_point": 0.02992,
+   "comparator_minus_frozen_ci": [
+    0.009882,
+    0.05058
+   ],
+   "verdict": "above"
+  }
+ }
+}

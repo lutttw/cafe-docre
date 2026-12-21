@@ -1,0 +1,13 @@
+{
+ "note": "post hoc; wall_s sums over the view files, same metering as the holdout_gpu_hours table",
+ "predicted_entity_regeneration": {
+  "hours": 25.44,
+  "rows": 2400,
+  "rows_without_wall_s": 0
+ },
+ "biored_views": {
+  "hours": 15.71,
+  "rows": 2400,
+  "rows_without_wall_s": 0
+ }
+}

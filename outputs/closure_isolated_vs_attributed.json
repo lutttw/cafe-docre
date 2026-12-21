@@ -1,0 +1,110 @@
+{
+ "note": "post hoc recomputation; isolated = each rule applied alone to the frozen-rule output (the amendment-A protocol); attributed = first-branch attribution under the fixed order of Table J.1",
+ "amendment_A": "docs/validation_prereg_amendment_A_20261127.md lines 14-21",
+ "sets": {
+  "8 models": {
+   "n_docs": 100,
+   "base_F1": 0.225362,
+   "isolated": {
+    "R1": {
+     "added": 71,
+     "correct": 46,
+     "precision": 0.6479
+    },
+    "R2 capital (both arms)": {
+     "added": 16,
+     "correct": 5,
+     "precision": 0.3125
+    },
+    "R3 shared father": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714
+    },
+    "R4 shared mother": {
+     "added": 44,
+     "correct": 24,
+     "precision": 0.5455
+    }
+   },
+   "attributed": {
+    "R1_p131x2": {
+     "added": 71,
+     "correct": 46
+    },
+    "R2a_p1376": {
+     "added": 5,
+     "correct": 5
+    },
+    "R2b_p36": {
+     "added": 11,
+     "correct": 0
+    },
+    "R3_p22": {
+     "added": 42,
+     "correct": 24
+    },
+    "R4_p25": {
+     "added": 2,
+     "correct": 0
+    }
+   },
+   "attributed_total": {
+    "added": 131,
+    "correct": 75
+   }
+  },
+  "17 models": {
+   "n_docs": 100,
+   "base_F1": 0.255097,
+   "isolated": {
+    "R1": {
+     "added": 120,
+     "correct": 61,
+     "precision": 0.5083
+    },
+    "R2 capital (both arms)": {
+     "added": 24,
+     "correct": 7,
+     "precision": 0.2917
+    },
+    "R3 shared father": {
+     "added": 42,
+     "correct": 24,
+     "precision": 0.5714
+    },
+    "R4 shared mother": {
+     "added": 44,
+     "correct": 24,
+     "precision": 0.5455
+    }
+   },
+   "attributed": {
+    "R1_p131x2": {
+     "added": 120,
+     "correct": 61
+    },
+    "R2a_p1376": {
+     "added": 9,
+     "correct": 7
+    },
+    "R2b_p36": {
+     "added": 15,
+     "correct": 0
+    },
+    "R3_p22": {
+     "added": 42,
+     "correct": 24
+    },
+    "R4_p25": {
+     "added": 2,
+     "correct": 0
+    }
+   },
+   "attributed_total": {
+    "added": 188,
+    "correct": 92
+   }
+  }
+ }
+}

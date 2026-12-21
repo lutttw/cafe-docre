@@ -1,0 +1,51 @@
+{
+ "note": "post hoc, exploratory; document-level paired percentile bootstrap, 2,000 resamples, seed 0",
+ "unweighted_gate_check": {
+  "rdhold2": [
+   0.013322,
+   0.052891
+  ],
+  "rdhold3": [
+   0.031517,
+   0.059585
+  ]
+ },
+ "stratified": {
+  "rdhold2": {
+   "bounds": [
+    0.020843,
+    0.059809
+   ],
+   "n_strata": [
+    37,
+    30,
+    33
+   ]
+  },
+  "rdhold3": {
+   "bounds": [
+    0.039525,
+    0.06907
+   ],
+   "n_strata": [
+    53,
+    45,
+    47
+   ]
+  }
+ },
+ "reweighted": {
+  "rdhold2": {
+   "bounds": [
+    0.004262,
+    0.050195
+   ]
+  },
+  "rdhold3": {
+   "bounds": [
+    0.015088,
+    0.048136
+   ]
+  }
+ }
+}

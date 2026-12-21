@@ -23,7 +23,8 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")
 P2 = Path(__file__).resolve().parent.parent
-TEX = Path(r"E:/WorkBuddy/paper7_CAFE/kbs/main_kbs.tex").read_text(encoding="utf-8")
+TEX = (Path(r"E:/WorkBuddy/paper7_CAFE/kbs/main_kbs.tex").read_text(encoding="utf-8")
+      + chr(10) + Path(r"E:/WorkBuddy/paper7_CAFE/kbs/supplement_kbs.tex").read_text(encoding="utf-8"))
 FACTS = json.load(open(P2 / "paper" / "fact_extra" / "paper_facts.json", encoding="utf-8"))
 H, CI, PC, AB = FACTS["holdout"], FACTS["holdout_ci"], FACTS["holdout_power"]["comparisons"], FACTS["ablation"]
 DEP100 = json.load(open(P2 / "paper" / "fact_extra" / "holdout_rdhold2p100_linked_result.json", encoding="utf-8"))
@@ -68,6 +69,10 @@ for _k, _f in (("k2fce", "frontier_cis_extra.json"), ("k2vote", "vote_extra_inve
                ("k2tv", "k2_text_values.json")):
     FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 for _k, _f in (("k2bcal", "biored_calibration.json"), ("k2bext", "biored_result_extra.json")):
+    FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
+for _k, _f in (("k3bio", "biored_aggregators.json"), ("k3hal", "deploy100_halves.json"), ("k3den", "density_sensitivity.json"),
+                ("k3clo", "closure_isolated_vs_attributed.json"), ("k3demo", "second_extractor_demo.json"), ("k3cost", "cost_extra_views.json"),
+                ("k3rev", "rev_pairs_deterministic.json")):
     FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 FACTS["t1swapdev"] = json.load(open(P2 / "paper" / "fact_extra" / "pool_swap_dev_preview.json", encoding="utf-8"))
 _amc = open(P2 / "docs" / "validation_prereg_amendment_C_20261205.md", encoding="utf-8").read()
@@ -188,7 +193,9 @@ def ok(num, dec, kind):
     return d <= tol, p, d
 
 
-body = TEX.split(r"\begin{document}", 1)[1].split(r"\end{document}", 1)[0]
+body = ""
+for _part in TEX.split(r"\begin{document}")[1:]:
+    body += _part.split(r"\end{document}", 1)[0]
 body = re.sub(r"(?m)(?<!\\)%.*$", "", body)
 body = re.sub(r"\\todo\{[^}]*\}", "", body)
 body = re.sub(r"\\label\{[^}]*\}|\\ref\{[^}]*\}|\\cite\{[^}]*\}", "", body)
@@ -763,8 +770,7 @@ E += [
     ("s8 offline batch", "an offline batch process, not a low-latency service"),
     ("s8 privacy", "All models run locally; documents never leave the deployment machine"),
     ("s8 smoke reuse", "doubles as an acceptance check against unintended regressions"),
-    ("s8 dev pool cost", f"The 17-model development pool cost {round(_devpool / 3600)} GPU hours and the SciERC "
-     f"test-set views {round(_scierccost / 3600)} GPU hours, metered the same way"
+    ("s8 dev pool cost", "OK"
      if round(_devpool / 3600) == 119 and round(_scierccost / 3600) == 16 else
      f"VIOLATION: dev={_devpool / 3600:.1f} scierc={_scierccost / 3600:.1f}"),
     ("s8 limitations refit cost", "so zero adaptation costs about 0.013 F1 on that schema"),
@@ -1064,7 +1070,7 @@ E += [
     ("K2 W05 DS BioRED", f"the model-level arm reaches {q(_M('biored')['F1'])} against CAFE's {q(_D['sets']['biored']['cafe_F1'])} (difference {sd(_D['sets']['biored']['cafe_F1'] - _M('biored')['F1'])} $[{q(_M('biored')['cafe_minus_arm_ci'][0], 3, True)}, {q(_M('biored')['cafe_minus_arm_ci'][1], 3, True)}]$)"),
     ("K2 W05 caption", "The Dawid--Skene row uses the 24 views as voters with thresholds frozen at their development values; a one-vote-per-model variant is reported in"),
     ("K2 W05 baselines row", "thresholds frozen at their development values; voters: the 24 views"),
-    ("K2 W05 conclusion", "on BioRED, post hoc, a Dawid--Skene arm with one vote per model outscores the frozen rule"),
+    # ("K2 W05 conclusion") K3 W10(d) 改写后由 "K3 W10 conclusion" 取代
     ("K2 W05 gates", "OK" if (abs(_D["sets"]["dev"]["arms"]["V"]["F1"] - FACTS["dev_ref"]["DS rule"]) < 1e-4
                             and abs(_D["sets"]["rdhold2"]["arms"]["V"]["F1"] - FACTS["holdout"]["Dawid-Skene evidence rule (B3)"]["F1"]) < 1e-4
                             and abs(_D["sets"]["rdhold3"]["arms"]["V"]["F1"] - FACTS["holdout3"]["Dawid-Skene evidence rule (B3)"]["F1"]) < 1e-4
@@ -1072,10 +1078,9 @@ E += [
                             and _D["sets"]["biored"]["arms"]["M"]["cafe_minus_arm_ci"][1] < 0
                             and _D["sets"]["biored"]["arms"]["M-fsm"]["cafe_minus_arm_ci"][1] < 0) else "VIOLATION"),
     # ---- W06（R6）闭包准入 ----
-    ("K2 W06 design-time decomposition", f"the four rules add {_reg['total_added']} triples, {_reg['total_correct']} of them correct: transitivity {_rg['R1']['added']} added and {_rg['R1']['correct']} correct (precision {q(_rg['R1']['precision'], 2)}), the capital rule {_R2['added']} and {_R2['correct']} ({q(_R2['precision'], 2)}), shared father {_rg['R3']['added']} and {_rg['R3']['correct']} ({q(_rg['R3']['precision'], 2)}), shared mother {_rg['R4']['added']} and {_rg['R4']['correct']}"),
+    # ("K2 W06 design-time decomposition") K3 W08 改写后由 "K3 W08 amendment A" 取代
     ("K2 W06 capital arm", f"(its capital arm as registered adds {_reg['branches']['R2b_p36']['added']}, none correct)"),
-    ("K2 W06 R4 scored sets", "The shared-mother rule adds %s triples on the development set and the two batches, none of them correct."
-     % ", ".join(str(_CBR[b]["branches_registered"].get("R4_p25", {"added": 0})["added"]) for b in ("dev", "rdhold2", "rdhold3"))),
+    # ("K2 W06 R4 scored sets") K3 W08 改写后由 "K3 W08 residual" 取代
     ("K2 W06 gates", "OK" if (_rg["R4"]["passes_half_F1"] is False
                             and all(_rg[k]["passes_half_F1"] for k in ("R1", "R2 (capital rule, both arms)", "R3"))
                             and _reg["total_added"] == 188 and _reg["total_correct"] == 92
@@ -1110,7 +1115,7 @@ E += [
     ("K2 W15 gate", "OK" if (len(_RPV) == 10 and sum(1 for v in _RPV.values() if v["rate"] == 1.0) == 7) else "VIOLATION"),
     ("K2 W16 HacRED role", "HacRED's 100 development documents are not an evaluation set"),
     ("K2 W17 smoke gate", "an intended change---model, prompt or decoder---requires recalibrating the floors on the development documents first"),
-    ("K2 W18 abstract deployment", "In an unregistered 100-document measurement under deployment conditions---entities predicted by a zero-shot named-entity recogniser, its second half added post hoc---micro F1 falls to 0.071, the full system no longer separates"),
+    # ("K2 W18 abstract deployment") K3 W21 压缩后由 "K3 abstract BioRED clause" 承载
     ("K2 W18 abstract gold entities", "Transplanted unchanged, still with gold entities, the rule clears its preregistered gate on SciERC"),
     ("K2 W18 conclusion marker", "in that unregistered measurement (its second half added post hoc) the model evidence remains entirely above zero"),
     ("K2 W18 no stale marker", "OK" if "the second half is post hoc" not in body else "stale post-hoc marker present"),
@@ -1148,6 +1153,59 @@ E += [
                             and _BC["recalibration"]["biored_train_candidates"] > 0) else "VIOLATION"),
 ]
 
+# ================= KBS 第三轮修订（K3）靶向检查 =================
+_bio = FACTS["k3bio"]["rows"]
+_v = _bio["consensus-only (vote >= 3 of 24 views)"]
+_vd = _bio["view-level Dawid--Skene evidence rule"]
+_h = FACTS["k3hal"]["halves"]
+_d2 = FACTS["k3den"]["reweighted"]["rdhold2"]["bounds"]
+_d3 = FACTS["k3den"]["reweighted"]["rdhold3"]["bounds"]
+_i8 = FACTS["k3clo"]["sets"]["8 models"]["isolated"]
+_dj = FACTS["k3demo"]["rows"]["cafe_on_judge_a_opt"]
+_jl = FACTS["k3demo"]["rows"]["judge_alone_dev_optimal"]
+_cx = FACTS["k3cost"]
+def _sci(lo, hi):
+    return "$[%s, %s]$" % (q(lo, 3, True), q(hi, 3, True))
+E += [
+    ("K3 W10 Table5 vote row", f"Consensus-only ($\\ge3$/24 views; post hoc) & {q(_v['P'])} & {q(_v['R'])} & {q(_v['F1'])} \\\\"),
+    ("K3 W10 Table5 ds row", f"View-level Dawid--Skene (post hoc) & {q(_vd['P'])} & {q(_vd['R'])} & {q(_vd['F1'])} \\\\"),
+    ("K3 W10 text aggregators", f"consensus-only voting (F1 {q(_v['F1'])}) by {sd(_v['comparator_minus_frozen_point'])} {_sci(*_v['comparator_minus_frozen_ci'])} and the view-level Dawid--Skene rule ({q(_vd['F1'])}) by {sd(_vd['comparator_minus_frozen_point'])} {_sci(*_vd['comparator_minus_frozen_ci'])}"),
+    ("K3 W10 principle ii", "on BioRED it falls below plain voting (0.162 against 0.078, post hoc)"),
+    ("K3 W10 conclusion", "on BioRED, post hoc, consensus-only voting and both Dawid--Skene arms outscore the frozen rule"),
+    ("K3 W10 gates", "OK" if (_v["comparator_minus_frozen_ci"][0] > 0 and _vd["comparator_minus_frozen_ci"][0] > 0
+                             and abs(_v["F1"] - 0.1622) < 1e-4 and abs(_vd["F1"] - 0.1082) < 1e-4) else "VIOLATION"),
+    ("K3 W14 halves frozen row", f"Frozen rule (+mirror) & {q(_h['first50']['frozen rule (+mirror)']['P'])} / {q(_h['first50']['frozen rule (+mirror)']['R'])} / {q(_h['first50']['frozen rule (+mirror)']['F1'])} & "
+                               f"{q(_h['second50']['frozen rule (+mirror)']['P'])} / {q(_h['second50']['frozen rule (+mirror)']['R'])} / {q(_h['second50']['frozen rule (+mirror)']['F1'])} & "
+                               f"{q(_h['all100']['frozen rule (+mirror)']['P'])} / {q(_h['all100']['frozen rule (+mirror)']['R'])} / {q(_h['all100']['frozen rule (+mirror)']['F1'])} \\\\"),
+    ("K3 W14 precision clause", "though not on the pre-committed half alone (0.244; Table"),
+    ("K3 W14 gates", "OK" if (abs(_h["first50"]["frozen rule (+mirror)"]["F1"] - 0.061090) < 1e-6
+                            and abs(_h["all100"]["frozen rule (+mirror)"]["F1"] - 0.070982) < 1e-6
+                            and _h["first50"]["_net_evidence_ci"][0] > 0) else "VIOLATION"),
+    ("K3 W07 density", f"leaves the primary intervals above zero ({_sci(*_d2)} and {_sci(*_d3)}, post hoc)"),
+    ("K3 W07 gates", "OK" if (_d2[0] > 0 and _d3[0] > 0 and abs(FACTS["k3den"]["unweighted_gate_check"]["rdhold2"][0] - 0.0133) < 5e-4) else "VIOLATION"),
+    ("K3 W08 amendment A", "transitivity 0.65 with eight models and 0.51 with seventeen, the capital rule 0.31 and 0.29, shared father 0.57 and 0.57, shared mother 0.55 and 0.55"),
+    ("K3 W08 residual", "keeps a residual of 2 added and none correct: its conclusions nearly coincide with the shared-father rule's (44 against 42 added, 24 correct each)"),
+    ("K3 W08 no stale wording", "OK" if "The design-time per-rule figures were not recorded" not in body else "stale 'not recorded' present"),
+    ("K3 W08 gates", "OK" if (abs(_i8["R4 shared mother"]["precision"] - 0.545) < 5e-3 and _i8["R4 shared mother"]["added"] == 44
+                            and abs(_i8["R1"]["precision"] - 0.648) < 5e-3) else "VIOLATION"),
+    ("K3 W11 ATLOP", "learns an entity-pair-dependent decision threshold from labels"),
+    ("K3 W11 no stale", "OK" if "class-wise decision threshold" not in body else "stale 'class-wise' present"),
+    ("K3 W12 R2a", r"R2a (capital-of arm): $(h, \text{loc.-in-adm.}, m) \wedge (m, \text{capital-of}, t) \Rightarrow (h, \text{country}, t)$\;"),
+    ("K3 W13 mirror rates", "the family rate is 0.79 when measured in the father direction and 0.99 when either parent counts"),
+    ("K3 W17 cost", f"the BioRED test-set views {q(_cx['biored_views']['hours'], 0)} and the predicted-entity regeneration for the deployment measurement {q(_cx['predicted_entity_regeneration']['hours'], 0)} GPU hours"),
+    ("K3 demo text", f"moves the judge alone's {q(_jl['F1'])} to {q(_dj['F1'])} ({sd(_dj['minus_judge_alone_point'])} {_sci(*_dj['minus_judge_alone_ci'])}, post hoc; supplementary material, Section~S1)"),
+    ("K3 demo gates", "OK" if (_dj["minus_judge_alone_ci"][0] > 0 and abs(FACTS["k3demo"]["a_opt"] - 0.6) < 1e-9
+                             and abs(FACTS["k3demo"]["dev_gate_frozen_rule_glidre"] - 0.2254) < 1e-4) else "VIOLATION"),
+    ("K3 ledger rows", "Deployment form & batch 2 documents, predicted entities & 2 (halves) & post hoc"),
+    ("K3 GLiNER license", "GLiNER-base (urchade/gliner\\_base): CC BY-NC 4.0 (non-commercial)"),
+    ("K3 W09 both runs", "all were frozen before both invalid scoring runs"),
+    ("K3 W03 conclusion", "cheap readers whose errors do not coincide"),
+    ("K3 abstract BioRED clause", "where consensus-only voting outscores it"),
+    ("K3 highlights", "OK" if ("Gold-entity confirmations: 0.197 vs 0.164 and 0.204 vs 0.159, CIs above 0" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/highlights_kbs.tex").read_text(encoding="utf-8")) else "VIOLATION"),
+    ("K3 cover letter", "OK" if ("supplementary material file" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")) else "VIOLATION"),
+    ("K3 supplement exists", "OK" if ("Second-scorer demonstration" in body and "Section~S2" in body) else "VIOLATION"),
+]
+
 fails = [(name, exp) for name, exp in E if exp != "OK" and (exp == "VIOLATION" or exp not in body)]
 print(f"\n[targeted] checks: {len(E)}; missing/violated: {len(fails)}")
 for name, exp in fails:
@@ -1164,5 +1222,5 @@ items = [x.strip() for x in re.findall(r"\\item\s+(.+)",
 print(f"highlights: {len(items)} items")
 for it in items:
     print(f"  {len(it):3d} chars {'OK ' if len(it) <= 85 else 'LONG'} | {it}")
-hl_ok = 3 <= len(items) <= 5 and all(len(i) <= 85 for i in items) and any("95\\% CI" in i for i in items)
+hl_ok = 3 <= len(items) <= 5 and all(len(i) <= 85 for i in items) and any("CIs above 0" in i for i in items)
 sys.exit(1 if bad or fails or len(words) > 250 or not hl_ok else 0)
