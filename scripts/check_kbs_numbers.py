@@ -376,8 +376,8 @@ E += [
     ("abstract headline", f"{q(H[V1]['F1'])} against the extractor's {q(H[B1]['F1'])} "
                           f"(100 documents; 95\\% interval [{q(CI[V1]['diff_vs_B1_ci'][0])}, {q(CI[V1]['diff_vs_B1_ci'][1])}])"),
     ("abstract deployment", f"micro F1 falls to {q(DEPS[V1]['F1'])}, the full system no longer separates"),
-    ("abstract biored promise", "clears its gate on SciERC (0.210 against 0.139)"),
-    ("abstract closes gate", "where consensus-only voting matches it, and, post hoc, beats the extractor on BioRED (0.078 against 0.030)"),
+    ("abstract biored promise", "passes its preregistered gate on SciERC (0.210 against 0.139)"),
+    ("abstract closes gate", "where consensus-only matches it; on BioRED, an unregistered post-hoc transfer, it exceeds the default-threshold extractor (0.078 against 0.030)"),
     ("results primary", f"CAFE reaches {q(H[V1]['F1'])} document-wise micro F1 against {q(H[B1]['F1'])}"),
     ("results diff", f"The paired difference is {q(cmp(V1, B1)['observed'])} with a 95\\% interval of [{q(CI[V1]['diff_vs_B1_ci'][0])}, {q(CI[V1]['diff_vs_B1_ci'][1])}]"),
     ("results P/R", f"Precision doubles ({q(H[B1]['P'])} to {q(H[V1]['P'])}) while recall falls ({q(H[B1]['R'])} to {q(H[V1]['R'])})"),
@@ -551,9 +551,9 @@ E += [
     ("s4 scierc seven relations", "OK" if len(_scierc_rels) == 7 else f"VIOLATION: {len(_scierc_rels)}"),
     ("s4 scierc one-shot 100 docs", "OK" if FACTS["scierc_meta"]["n_docs"] == 100 else "VIOLATION"),
     # §5 前沿诚实段（E1）
-    ("frontier bests", f"reaches {q(max(r['best_top1_mirror']['F1'] for s, r in FRONT.items() if s != 'scierc2'), 3)} "
-     f"on the development documents, {q(FRONT['rdhold2']['best_top1_mirror']['F1'])} on the first batch and "
-     f"{q(FRONT['rdhold3']['best_top1_mirror']['F1'])} on the second"),
+    ("frontier bests", f"the best F1 is {q(max(r['best_top1_mirror']['F1'] for s, r in FRONT.items() if s != 'scierc2'), 3)} "
+     f"on the development documents, {q(FRONT['rdhold2']['best_top1_mirror']['F1'])} on batch 2 and "
+     f"{q(FRONT['rdhold3']['best_top1_mirror']['F1'])} on batch 3"),
     ("frontier batch-3 CIs", "OK" if all(FCM["rdhold3"][f"tau={t}"]["v1_minus_mirror_ci"][0] > 0 for t in (0.25, 0.3, 0.35, 0.4))
      else "VIOLATION"),
     ("frontier batch-2 indistinguishable", "OK" if all(FCM["rdhold2"][f"tau={t}"]["v1_minus_mirror_ci"][0] < 0 < FCM["rdhold2"][f"tau={t}"]["v1_minus_mirror_ci"][1]
@@ -700,10 +700,10 @@ _frontrow = lambda i: (f"{q(_tau4[i], 2, True).rstrip('+')} & "  # noqa: E731
 E += [
     # 摘要层（第三轮）
     ("abstract recall qualitative", "precision more than doubles while recall falls"),
-    ("abstract kappa0 clause", "unscored candidates need ten of twenty-four votes"),
+    ("abstract kappa0 clause", "unscored candidates need ten of the nominal twenty-four views"),
     ("abstract knowledge clause", "encodes schema knowledge explicitly"),
     # 结论层（#2/#11）
-    ("conclusion transfers biored", "transfers without adaptation to a second schema, SciERC, and, in a post-hoc extension, to a third, BioRED"),
+    ("conclusion transfers biored", "transfer without adaptation to SciERC and, post hoc, to BioRED"),
     ("conclusion frontier boundary", "the strongest variant without any language model is statistically indistinguishable from CAFE, and the separation appears only on the larger batch"),
     ("conclusion scierc tie", "on SciERC consensus-only voting matches the frozen rule"),
     ("conclusion refit", f"${q(_sci_recal['F1'] - SCI[SCIEF]['F1'], 3, True)}$ $[{q(_sci_refit_ci[0], 3, True)}$, ${q(_sci_refit_ci[1], 3, True)}]"),
@@ -725,8 +725,8 @@ E += [
     ("s5 closure b3 pair", f"(closure over CAFE $[{q(_clb3[0], 3, True)}$, ${q(_clb3[1], 3, True)}]$, "
      f"closure over the extractor $[{q(_clb3x[0], 3, True)}$, ${q(_clb3x[1], 3, True)}]$)"),
     # §5 前沿三件（#20）
-    ("s5 frontier four thresholds", "at the four thresholds 0.25, 0.30, 0.35 and 0.40 chosen after the fact"),
-    ("s5 frontier dev-transfer", f"gives {q(_dev03[0])}, {q(_dev03[1])}, {q(_dev03[2])} and {q(_dev03[3])} on the four document sets"),
+    ("s5 frontier four thresholds", "among the four reported thresholds (0.25, 0.30, 0.35 and 0.40)"),
+    ("s5 frontier dev-transfer", f"gives {q(_dev03[0])} on the development documents, {q(_dev03[1])} on batch 2, {q(_dev03[2])} on batch 3 and {q(_dev03[3])} on SciERC"),
     ("s5 frontier dev-transfer matches artefact", "OK" if
      (q(_dev03[0]) == "0.218" and q(_dev03[1]) == "0.199" and q(_dev03[2]) == "0.189" and q(_dev03[3]) == "0.151")
      else "VIOLATION"),
@@ -905,15 +905,15 @@ E += [
     ("T1 budget disclosure", "fixed before any validation result existed on a cost budget (about 32 GPU hours against about 119 for all seventeen)"),
     ("T1 budget values", "OK" if FACTS["t1budget"]["short8_h"] == 32 and FACTS["t1budget"]["all17_h"] == 119
      and abs(T1POOL["pool8_hours"] - 32.51) < 0.02 and abs(T1POOL["total_hours_all17"] - 118.95) < 0.02 else "VIOLATION"),
-    ("T1 ledger rule disclosure", "the released cost ledger reproduces the totals but not that rule as stated"),
+    ("T1 ledger rule disclosure", "the released cost ledger reproduces the totals but not that rule, and the exact selection criterion can no longer be reconstructed"),
     ("T1 ledger swaps", "OK" if T1POOL["swaps_17to8"] == {"in_pool_not_shortest8": ["deepseek-coder"],
      "shortest8_not_in_pool": ["GLM-4-9B"]} and
      T1POOL["swaps_16to8_given_glm_excluded"] == {"in_pool_not_shortest8_of_16": ["deepseek-coder"],
      "shortest8_of_16_not_in_pool": ["Llama-3.2-1B"]} else "VIOLATION"),
-    ("T1 live evidence", "the live evidence there is at most seven models and 21 views"),
+    ("T1 live evidence", "emit no triples on either confirmation batch, while its inventory view emits 13 and 4 triples"),
     ("T1 live views match", "OK" if _lv == 21 else "VIOLATION"),
-    ("T1 live percentages", "the vote thresholds correspond to 29\\% and 48\\% of the live views"),
-    ("T1 pool7 no change", "Removing the model changes no reported number"),
+    ("T1 live percentages", "equivalent to 29\\% and 48\\% of the 21-view sensitivity pool"),
+    ("T1 pool7 no change", "Removing Falcon3-1B changes no reported number"),
     ("T1 pool7 identical", "OK" if abs(T1C7["pool7_full"] - T1C7["pool8_full"]) == 0.0 else "VIOLATION"),
     ("T1 closure arm", "on the development documents its 11 added triples are all wrong"),
     # 分支分解表五行由工件重建（归属已确定性化：R1>R2a>R2b 再字典序）
@@ -921,7 +921,7 @@ E += [
         (lambda _c: ("%d & %d" % (_c["added"], _c["correct"])) if _c else "--- & ---")(T1CLB[_b]["branches_registered"].get(_arm))
         for _b in ("dev", "rdhold2", "rdhold3")) + " " + 2 * chr(92))
      for _arm, _lab in (("R1_p131x2", "R1 (loc.-in transitive)"), ("R2a_p1376", "R2a (capital-of arm)"),
-                        ("R2b_p36", "R2b (capital arm, reg.)"), ("R3_p22", "R3 (shared father)"),
+                        ("R2b_p36", "R2b ($\\mathrm{reg.}$ capital arm)"), ("R3_p22", "R3 (shared father)"),
                         ("R4_p25", "R4 (shared mother)"))]
 E += [
     ("T1 closure corrected", "a re-scoring with the corrected direction, which passes the same two gates (post hoc)"),
@@ -1124,7 +1124,7 @@ E += [
     ("K2 W16 HacRED role", "HacRED's 100 development documents are not an evaluation set"),
     ("K2 W17 smoke gate", "an intended change---model, prompt or decoder---requires recalibrating the floors on the development documents first"),
     # ("K2 W18 abstract deployment") K3 W21 压缩后由 "K3 abstract BioRED clause" 承载
-    ("K2 W18 abstract gold entities", "Transplanted unchanged, with gold entities, the rule clears its gate on SciERC"),
+    ("K2 W18 abstract gold entities", "Transplanted unchanged, with gold entities, the rule passes its preregistered gate on SciERC"),
     ("K2 W18 conclusion marker", "in that unregistered measurement (its second half added post hoc) the model evidence remains entirely above zero"),
     ("K2 W18 no stale marker", "OK" if "the second half is post hoc" not in body else "stale post-hoc marker present"),
     ("K2 W20 DocZSRE-SI", "selects the best-scoring label per entity pair and reports macro-averaged scores"),
@@ -1185,7 +1185,7 @@ E += [
     ("K3 W14 halves frozen row", f"Frozen rule (+mirror) & {q(_h['first50']['frozen rule (+mirror)']['P'])} / {q(_h['first50']['frozen rule (+mirror)']['R'])} / {q(_h['first50']['frozen rule (+mirror)']['F1'])} & "
                                f"{q(_h['second50']['frozen rule (+mirror)']['P'])} / {q(_h['second50']['frozen rule (+mirror)']['R'])} / {q(_h['second50']['frozen rule (+mirror)']['F1'])} & "
                                f"{q(_h['all100']['frozen rule (+mirror)']['P'])} / {q(_h['all100']['frozen rule (+mirror)']['R'])} / {q(_h['all100']['frozen rule (+mirror)']['F1'])} \\\\"),
-    ("K3 W14 precision clause", "though not on the pre-committed half alone (0.244; Table"),
+    ("K3 W14 precision clause", "though not on the first half alone (0.244; Table"),
     ("K3 W14 gates", "OK" if (abs(_h["first50"]["frozen rule (+mirror)"]["F1"] - 0.061090) < 1e-6
                             and abs(_h["all100"]["frozen rule (+mirror)"]["F1"] - 0.070982) < 1e-6
                             and _h["first50"]["_net_evidence_ci"][0] > 0) else "VIOLATION"),
@@ -1208,7 +1208,7 @@ E += [
     ("K3 GLiNER license", "GLiNER-base (urchade/gliner\\_base): CC BY-NC 4.0 (non-commercial)"),
     ("K3 W09 both runs", "all were frozen before both invalid scoring runs"),
     ("K3 W03 conclusion", "cheap readers whose errors do not coincide"),
-    ("K3 abstract BioRED clause", "where voting outscores it"),
+    ("K3 abstract BioRED clause", "while voting outscores it"),
     ("K3 highlights", "OK" if ("Gold-entity confirmations: 0.197 vs 0.164 and 0.204 vs 0.159, CIs above 0" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/highlights_kbs.tex").read_text(encoding="utf-8")) else "VIOLATION"),
     ("K3 cover letter", "OK" if ("supplementary material file" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")) else "VIOLATION"),
     ("K3 supplement exists", "OK" if ("Second-scorer demonstration" in body and "Section~S2" in body) else "VIOLATION"),
@@ -1227,9 +1227,9 @@ _abst = re.sub(r"(?m)(?<!\\)%.*$", "", _abst).replace(r"\par", " ")
 _abst_words = len([w for w in re.split(r"\s+", _abst) if re.search(r"[A-Za-z0-9]", w)])
 E += [
     # 摘要（C5 候选，249 词）
-    ("K4 abstract defects", "cost gate unmet; evidence-pool rule recorded as erratum"),
-    ("K4 abstract arm", "one closure arm is registered in the wrong direction"),
-    ("K4 abstract no-LLM", "The strongest language-model-free variant ties CAFE on the first batch"),
+    ("K4 abstract defects", "cost gate unmet; evidence-pool rule an erratum"),
+    ("K4 abstract arm", "one closure arm registered in the wrong direction"),
+    ("K4 abstract no-LLM", "The strongest language-model-free variant ties on the first batch"),
     ("K4 abstract words", "OK" if _abst_words <= 250 else "VIOLATION: abstract has %d words" % _abst_words),
     # §1 有界性 + R2b
     ("K4 s1 boundedness", "on a schema without mirror or closure conventions (SciERC and BioRED here) that layer is the rule and the protocol themselves"),
@@ -1239,17 +1239,17 @@ E += [
     ("K4 s34 rulelevel", "a rule-level test, not an arm-level one"),
     ("K4 s34 count", f"and {_r4sum} on the confirmation batches, none correct"),
     # §4.2
-    ("K4 s42 erratum", "sentence stands as an erratum"),
+    ("K4 s42 erratum", "description therefore remains an erratum"),
     ("K4 s42 seed", "resampled documents (seed 0; the implementation is"),
     ("K4 s42 ratify", "were ratified by the authors on 2026-12-22"),
     # §5.2
     ("K4 s52 gliner lic", "CC BY-NC 4.0, non-commercial, Appendix"),
     ("K4 s52 ceiling", f"both link, {_ctot['both_endpoint_covered']} of 3,481 or {q(_ceil['ceiling_triple_level'] * 100, 1)}\\%, "
      f"and the measured form reaches about {q(_ceil['fraction_of_ceiling'] * 100, 0)}\\% of that bound"),
-    ("K4 table6 note", "author-reported timing; no registrable record exists"),
-    ("K4 table6 logs", "the scoring logs of both halves are in the public repository"),
+    ("K4 table6 note", "The timing of the first 50 inventories is author-reported; no registrable record exists"),
+    ("K4 table6 logs", "The scoring logs of both halves are in the public repository"),
     # §6
-    ("K4 s6 claim", "its increment over plain voting is established on Re-DocRED only"),
+    ("K4 s6 claim", "the increment over plain voting is established on Re-DocRED only"),
     ("K4 s6 ceiling2", f"entity coverage bounds recall at {q(_ceil['ceiling_triple_level'])}, of which the measured form reaches 0.041"),
     ("K4 s6 scope", "(only GLiDRE was run"),
     ("K4 s6 nc licence", "is the one component under a non-commercial licence (CC BY-NC 4.0; Appendix"),
@@ -1259,7 +1259,7 @@ E += [
      f"{q(_cost['gpu_minutes_per_correct_triple'], 1)} GPU-minutes."),
     # Limitations / §7
     ("K4 limitations nc", "also rests on a non-commercial recogniser"),
-    ("K4 s7 gain", "while its gain over plain voting is shown on Re-DocRED only"),
+    ("K4 s7 gain", "while the gain over plain voting is established on Re-DocRED only"),
     ("K4 s7 arm line", "One closure-rule arm, as registered, infers in the wrong direction and is scored as registered"),
     # Table C.1 / I.1 / 许可工件
     ("K4 license cell", "Qwen2.5-3B (Qwen Research License)"),
@@ -1302,9 +1302,10 @@ E += [
     ("K5 T6 caption conditional", "Scored against gold triples; entities predicted (GLiNER) and linked"),
     ("K5 T6 no stale gold-entities", "OK" if "Micro F1 with gold entities" not in body else "VIOLATION: stale with-gold-entities caption"),
     # R5 归因句（29/5/7 从工件拼）
-    ("K5 worked attribution", f"and leaves 41 of the 51 gold triples missed---{_wk['missed_no_source']} of them "
-     f"proposed by no source, {_wk['missed_view_proposed_rejected']} proposed by a view but rejected by "
-     f"the rule, {_wk['missed_extractor_only']} scored only by the extractor"),
+    ("K5 worked attribution", f"and leaves 41 of the 51 gold triples missed---{_wk['missed_no_source']} were "
+     f"proposed by no source and therefore cannot be recovered by selecting among available candidates, while "
+     f"{_wk['missed_view_proposed_rejected']} were proposed by a view but rejected by the rule and "
+     f"{_wk['missed_extractor_only']} were scored only by the extractor"),
     ("K5 worked no stale", "OK" if "because no view proposed them" not in body else "VIOLATION: stale attribution"),
     # R7/R16 DS 句（模型级 + M-refit）
     ("K5 ds model dev", f"CAFE minus the model-level replacement is $+{q(FACTS['k2ds']['sets']['dev']['cafe_F1'] - _devM['F1'])}$ "
@@ -1316,8 +1317,8 @@ E += [
      f"on the development documents; ${q(_b2r['F1'])}$ and ${q(_b3r['F1'])}$ on the two batches, CAFE above "
      f"it by $[{q(_b2r['cafe_minus_arm_ci'][0])}, {q(_b2r['cafe_minus_arm_ci'][1])}]$ and $[{q(_b3r['cafe_minus_arm_ci'][0])}, {q(_b3r['cafe_minus_arm_ci'][1])}]$)"),
     # R8 erratum 有界序列 + 机器记录
-    ("K5 erratum bounded", f"the deviation is bounded at one position: the eighth slot by the stated "
-     f"rule would have gone to Llama-3.2-1B at {q(_ll, 2)} h, included instead was DeepSeek-Coder-6.7B at {q(_dp, 2)} h"),
+    ("K5 erratum bounded", "remains an erratum, with no claim that the mismatch is limited to one position "
+     "(full ledger and pool-swap sensitivity in supplementary material"),
     ("K5 machine records", "deployment\\_freeze\\_record.json"),
     ("K5 deploy log pointer", "deploy\\_scoring\\_20261222.log"),
     # R9 示例出处
@@ -1334,7 +1335,7 @@ E += [
     # R13 准入括注
     ("K5 admission qualifier", "unscored-branch admissions on the first batch; 52 scored candidates"),
     # R14 预承诺半结论
-    ("K5 precommitted half", "on the pre-committed first half alone it does not separate either ($0.061$ against $0.060$, $[-0.015, +0.018]$"),
+    ("K5 precommitted half", "on the first 50 alone it does not separate either ($0.061$ against $0.060$, $[-0.015, +0.018]$"),
     # R15 可移植
     ("K5 schema-migration wording", "the schema-migration obligations of Appendix"),
     ("K5 extractor-swap status", "not yet exercised; only GLiDRE was run"),
@@ -1352,7 +1353,7 @@ E += [
     ("K5 limitations posthoc", "resolved in CAFE's favour on the second batch, post hoc"),
     # S1/S3/S4
     ("K5 s1 plural", "admits wrong ones alongside the right"),
-    ("K5 abstract erratum wording", "cost gate unmet; evidence-pool rule recorded as erratum"),
+    ("K5 abstract erratum wording", "cost gate unmet; evidence-pool rule an erratum"),
     ("K5 s4 range label", "34.8 gold triples per document on the first confirmation batch"),
     # R3 Data availability 许可句
     ("K5 data license sentence", "the data files carry their source-dataset licenses (SciERC CC BY-SA, BioRED research-only"),
