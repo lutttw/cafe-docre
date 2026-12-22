@@ -1,0 +1,42 @@
+{
+  "note": "post hoc (KBS round-4 R9); linking = _eval_pred41.build_linkmaps verbatim (normalized-exact, ambiguous names skipped); ceiling = share of gold triples whose head AND tail link; entity-level coverage is the manuscript's 40.9%",
+  "halves": {
+    "first50": {
+      "entities_total": 965,
+      "entities_covered": 405,
+      "entities_distinct_names": 874,
+      "gold_triples": 1862,
+      "both_endpoint_covered": 419
+    },
+    "second50": {
+      "entities_total": 944,
+      "entities_covered": 375,
+      "entities_distinct_names": 849,
+      "gold_triples": 1619,
+      "both_endpoint_covered": 396
+    },
+    "all100": {
+      "entities_total": 1909,
+      "entities_covered": 780,
+      "entities_distinct_names": 1723,
+      "gold_triples": 3481,
+      "both_endpoint_covered": 815
+    }
+  },
+  "entity_coverage": 0.40859088528025145,
+  "ceiling_triple_level": 0.23412812410226946,
+  "achieved_recall": 0.04079287561045677,
+  "fraction_of_ceiling": 0.17423312883435585,
+  "two_factor": {
+    "coverage": 0.23412812410226946,
+    "recovery_among_covered": 0.17423312883435582,
+    "correct": 142,
+    "product": 0.04079287561045676
+  },
+  "gates": {
+    "pred_entities": 1251,
+    "linked": 981,
+    "entity_coverage_rounds_to": "40.9%",
+    "gold_triples": 3481
+  }
+}

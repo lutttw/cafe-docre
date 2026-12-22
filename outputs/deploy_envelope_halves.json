@@ -1,0 +1,33 @@
+{
+  "note": "post hoc (KBS round-4 S6); readings per correct = 1 / precision of the kept pool (whole-pool reading)",
+  "systems": {
+    "cafe": {
+      "first50": {
+        "precision": 0.244361,
+        "readings_per_correct": 4.09230605538527
+      },
+      "second50": {
+        "precision": 0.30315,
+        "readings_per_correct": 3.298697014679202
+      },
+      "all100": {
+        "precision": 0.273077,
+        "readings_per_correct": 3.661970799444845
+      }
+    },
+    "plain_extractor": {
+      "first50": {
+        "precision": 0.130909,
+        "readings_per_correct": 7.638894193676523
+      },
+      "second50": {
+        "precision": 0.174699,
+        "readings_per_correct": 5.724131219984087
+      },
+      "all100": {
+        "precision": 0.151718,
+        "readings_per_correct": 6.591175733927418
+      }
+    }
+  }
+}

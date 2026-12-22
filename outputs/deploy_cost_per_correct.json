@@ -1,0 +1,17 @@
+{
+  "note": "post hoc (KBS round-4 R10); deployment form metered on its own run (predicted-entity view regeneration); the manuscript's 13.1 divided gold-form minutes/doc by deployment correct/doc (cross-form mixture)",
+  "deployment_wall_s_sum": 91588.48999999989,
+  "rows": 2400,
+  "view_files": 48,
+  "gpu_hours": 25.44124722222219,
+  "minutes_per_document": 15.264748333333314,
+  "correct_per_document": 1.42,
+  "correct_total": 142,
+  "gpu_minutes_per_correct_triple": 10.749822769953038,
+  "old_cross_form_value": {
+    "minutes_per_document": 18.6,
+    "correct_per_document": 1.42,
+    "value": 13.098591549295776,
+    "note": "gold-form batch-2 metering divided by deployment yield; no longer used"
+  }
+}

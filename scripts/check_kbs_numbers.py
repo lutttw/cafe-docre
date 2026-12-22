@@ -74,6 +74,9 @@ for _k, _f in (("k3bio", "biored_aggregators.json"), ("k3hal", "deploy100_halves
                 ("k3clo", "closure_isolated_vs_attributed.json"), ("k3demo", "second_extractor_demo.json"), ("k3cost", "cost_extra_views.json"),
                 ("k3rev", "rev_pairs_deterministic.json")):
     FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
+for _k, _f in (("k4ceil", "deploy_ceiling.json"), ("k4cost", "deploy_cost_per_correct.json"),
+                ("k4env", "deploy_envelope_halves.json"), ("k4lic", "model_card_licenses.json")):
+    FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 FACTS["t1swapdev"] = json.load(open(P2 / "paper" / "fact_extra" / "pool_swap_dev_preview.json", encoding="utf-8"))
 _amc = open(P2 / "docs" / "validation_prereg_amendment_C_20261205.md", encoding="utf-8").read()
 FACTS["t1invalid"] = {"views_h": float(re.search(r"24 个视图文件 ([\d.]+) 小时", _amc).group(1)),
@@ -368,11 +371,11 @@ _sci_refit_key = [k for k in _sci_recal if k.startswith("diff_vs_E-frozen") and 
 _sci_refit_ci = _sci_recal[_sci_refit_key]
 N_DOCS = FACTS["holdout_power"]["n_docs"]
 E += [
-    ("abstract headline", f"{q(H[V1]['F1'])} against {q(H[B1]['F1'])} for the extractor alone "
+    ("abstract headline", f"{q(H[V1]['F1'])} against the extractor's {q(H[B1]['F1'])} "
                           f"(100 documents; 95\\% interval [{q(CI[V1]['diff_vs_B1_ci'][0])}, {q(CI[V1]['diff_vs_B1_ci'][1])}])"),
     ("abstract deployment", f"micro F1 falls to {q(DEPS[V1]['F1'])}, the full system no longer separates"),
-    ("abstract biored promise", "clears its preregistered gate on SciERC (0.210 against 0.139)"),
-    ("abstract closes gate", "where consensus-only voting matches it; post hoc it beats the extractor on BioRED (0.078 against 0.030)"),
+    ("abstract biored promise", "clears its gate on SciERC (0.210 against 0.139)"),
+    ("abstract closes gate", "where consensus-only voting matches it, and, post hoc, beats the extractor on BioRED (0.078 against 0.030)"),
     ("results primary", f"CAFE reaches {q(H[V1]['F1'])} document-wise micro F1 against {q(H[B1]['F1'])}"),
     ("results diff", f"The paired difference is {q(cmp(V1, B1)['observed'])} with a 95\\% interval of [{q(CI[V1]['diff_vs_B1_ci'][0])}, {q(CI[V1]['diff_vs_B1_ci'][1])}]"),
     ("results P/R", f"Precision doubles ({q(H[B1]['P'])} to {q(H[V1]['P'])}) while recall falls ({q(H[B1]['R'])} to {q(H[V1]['R'])})"),
@@ -695,7 +698,7 @@ _frontrow = lambda i: (f"{q(_tau4[i], 2, True).rstrip('+')} & "  # noqa: E731
 E += [
     # 摘要层（第三轮）
     ("abstract recall qualitative", "precision more than doubles while recall falls"),
-    ("abstract kappa0 clause", "unscored candidates need ten of twenty-four votes (twenty-one live on Re-DocRED)"),
+    ("abstract kappa0 clause", "unscored candidates need ten of twenty-four votes"),
     ("abstract knowledge clause", "encodes schema knowledge explicitly"),
     # 结论层（#2/#11）
     ("conclusion transfers biored", "transfers without adaptation to a second schema, SciERC, and, in a post-hoc extension, to a third, BioRED"),
@@ -704,7 +707,7 @@ E += [
     ("conclusion refit", f"${q(_sci_recal['F1'] - SCI[SCIEF]['F1'], 3, True)}$ $[{q(_sci_refit_ci[0], 3, True)}$, ${q(_sci_refit_ci[1], 3, True)}]"),
     # §4 审计链（#5/#6）
     ("s4 amendment pointer", "lists every amendment with its scope"),
-    ("s4 DA statement", "No gate, threshold or system component was changed on the strength of the invalid runs"),
+    ("s4 DA statement", "No statistical gate, threshold or system component was changed on the strength of the invalid runs"),
     ("s4 batch mapping", "is the invalidated first attempt (official indices 100--199)"),
     ("s4 ledger batch2 row", "official 200--317; 16 exposed + 2 exemplar docs removed (100 docs)"),
     ("s4 ledger batch3 row", "official 318--499; 37 exposed docs removed (145 docs)"),
@@ -955,7 +958,10 @@ E += [
     ("T1 SWAP paragraph", "Pool-swap sensitivity (post hoc)"),
     # ---- KBS R1：R5 部署对照（从 deploy100_comparator.json 重建）----
     ("K1 R5 deploy bare kept", f"The plain extractor under the same predicted entities keeps 1,048 triples at a precision of {q(K1DEP['systems']['GLiDRE@0.3 (B1)']['P'])} ({q(K1DEP['systems']['GLiDRE@0.3 (B1)']['readings_per_correct'], 1)} readings per correct triple)"),
-    ("K1 R5 deploy cafe", f"the frozen rule keeps {K1DEP['systems']['frozen rule (+mirror)']['kept']} at {q(K1DEP['systems']['frozen rule (+mirror)']['P'])} ({q(K1DEP['systems']['frozen rule (+mirror)']['readings_per_correct'], 1)})"),
+    ("K1 R5 deploy cafe", f"the frozen rule keeps {K1DEP['systems']['frozen rule (+mirror)']['kept']} at {q(K1DEP['systems']['frozen rule (+mirror)']['P'])} "
+     f"({q(K1DEP['systems']['frozen rule (+mirror)']['readings_per_correct'], 1)}; {q(FACTS['k4env']['systems']['cafe']['first50']['readings_per_correct'], 1)} on the first half "
+     f"and {q(FACTS['k4env']['systems']['cafe']['second50']['readings_per_correct'], 1)} on the second, against {q(FACTS['k4env']['systems']['plain_extractor']['first50']['readings_per_correct'], 1)} "
+     f"and {q(FACTS['k4env']['systems']['plain_extractor']['second50']['readings_per_correct'], 1)} for the plain extractor)"),
     ("K1 R5 trade count", f"trading {K1DEP['systems']['GLiDRE@0.3 (B1)']['correct'] - K1DEP['systems']['frozen rule (+mirror)']['correct']} correct triples for about half the reading"),
     ("K1 R5 s6 ratio", f"readings per correct triple against {q(K1DEP['systems']['GLiDRE@0.3 (B1)']['readings_per_correct'], 1)} for the plain extractor"),
     # ("K1 R5 savings pct") 2026-12-22 删除：原检查拿阅读节省率核对"正确三元组减少比例"，量的对象错了；由下面的 K2 W07 取代
@@ -984,7 +990,7 @@ E += [
     ("ST wide both contain zero", "OK" if all(FACTS["stWIDE"]["batches"][b]["paired_ci_variant_minus_frozen"][0] < 0 < FACTS["stWIDE"]["batches"][b]["paired_ci_variant_minus_frozen"][1]
                                                for b in ("rdhold2", "rdhold3")) else "VIOLATION"),
     ("ST I6 ceiling sentence", "a type-feasibility gate that reads no annotation recovers only about 0.003 F1"),
-    ("K1 R7 deploy gpu", f"{q(K1COST['points']['CAFE default (deployment, NER)']['gpu_minutes_per_correct'], 1)} GPU-minutes. The method therefore"),
+    ("K1 R7 deploy gpu", f"{q(FACTS['k4cost']['gpu_minutes_per_correct_triple'], 1)} GPU-minutes. The method therefore"),
     ("T1 SWAP headline", f"CAFE reaches {q(T1SW['rdhold2']['frozen rule (+mirror)']['F1'])} and "
                           f"{q(T1SW['rdhold3']['frozen rule (+mirror)']['F1'])} against the registered 0.197 and 0.204"),
     ("T1 SWAP gates", "OK" if T1SW["rdhold2"]["frozen rule (+mirror)"]["diff_vs_B1_ci"][0] > 0
@@ -1116,7 +1122,7 @@ E += [
     ("K2 W16 HacRED role", "HacRED's 100 development documents are not an evaluation set"),
     ("K2 W17 smoke gate", "an intended change---model, prompt or decoder---requires recalibrating the floors on the development documents first"),
     # ("K2 W18 abstract deployment") K3 W21 压缩后由 "K3 abstract BioRED clause" 承载
-    ("K2 W18 abstract gold entities", "Transplanted unchanged, still with gold entities, the rule clears its preregistered gate on SciERC"),
+    ("K2 W18 abstract gold entities", "Transplanted unchanged, still with gold entities, the rule clears its gate on SciERC"),
     ("K2 W18 conclusion marker", "in that unregistered measurement (its second half added post hoc) the model evidence remains entirely above zero"),
     ("K2 W18 no stale marker", "OK" if "the second half is post hoc" not in body else "stale post-hoc marker present"),
     ("K2 W20 DocZSRE-SI", "selects the best-scoring label per entity pair and reports macro-averaged scores"),
@@ -1200,11 +1206,77 @@ E += [
     ("K3 GLiNER license", "GLiNER-base (urchade/gliner\\_base): CC BY-NC 4.0 (non-commercial)"),
     ("K3 W09 both runs", "all were frozen before both invalid scoring runs"),
     ("K3 W03 conclusion", "cheap readers whose errors do not coincide"),
-    ("K3 abstract BioRED clause", "where consensus-only voting outscores it"),
+    ("K3 abstract BioRED clause", "where voting outscores it"),
     ("K3 highlights", "OK" if ("Gold-entity confirmations: 0.197 vs 0.164 and 0.204 vs 0.159, CIs above 0" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/highlights_kbs.tex").read_text(encoding="utf-8")) else "VIOLATION"),
     ("K3 cover letter", "OK" if ("supplementary material file" in Path(r"E:/WorkBuddy/paper7_CAFE/kbs/cover_letter_kbs.md").read_text(encoding="utf-8")) else "VIOLATION"),
     ("K3 supplement exists", "OK" if ("Second-scorer demonstration" in body and "Section~S2" in body) else "VIOLATION"),
 ]
+
+# ================= KBS 第四轮修订（K4）靶向检查 =================
+_ceil = FACTS["k4ceil"]
+_ctot = _ceil["halves"]["all100"]
+_cost = FACTS["k4cost"]
+_env = FACTS["k4env"]["systems"]
+_cb = json.load(open(P2 / "paper" / "fact_extra" / "closure_branches.json", encoding="utf-8"))
+_r4sum = sum(_cb[b]["branches_registered"].get("R4_p25", {}).get("added", 0) for b in ("rdhold2", "rdhold3"))
+_lic = {r["requested"]: r for r in FACTS["k4lic"]["rows"]}
+_abst = TEX.split(r"\begin{abstract}", 1)[1].split(r"\end{abstract}", 1)[0]
+_abst = re.sub(r"(?m)(?<!\\)%.*$", "", _abst).replace(r"\par", " ")
+_abst_words = len([w for w in re.split(r"\s+", _abst) if re.search(r"[A-Za-z0-9]", w)])
+E += [
+    # 摘要（C5 候选，249 词）
+    ("K4 abstract defects", "two disclosed preregistration defects: cost gate unmet; evidence-pool rule not reconstructible"),
+    ("K4 abstract arm", "one closure arm is registered in the wrong direction"),
+    ("K4 abstract no-LLM", "The strongest language-model-free variant is indistinguishable from CAFE on the first batch"),
+    ("K4 abstract words", "OK" if _abst_words <= 250 else "VIOLATION: abstract has %d words" % _abst_words),
+    # §1 有界性 + R2b
+    ("K4 s1 boundedness", "on a schema without mirror or closure conventions (SciERC and BioRED here) that layer is the rule and the protocol themselves"),
+    ("K4 s1 arm", "one closure arm was registered with the wrong direction and is scored as registered"),
+    # §3.3 双镜像 / §3.4 规则级 + 计数
+    ("K4 s33 mirrors", "takes both mirrors, \\emph{father} and \\emph{mother}, in the reference implementation"),
+    ("K4 s34 rulelevel", "a rule-level test, not an arm-level one"),
+    ("K4 s34 count", f"and {_r4sum} on the confirmation batches, none correct"),
+    # §4.2
+    ("K4 s42 erratum", "sentence stands as an erratum"),
+    ("K4 s42 seed", "resampled documents (seed 0; the implementation is"),
+    ("K4 s42 ratify", "were ratified by the authors on 2026-12-22"),
+    # §5.2
+    ("K4 s52 gliner lic", "CC BY-NC 4.0, non-commercial, Appendix"),
+    ("K4 s52 ceiling", f"both link, {_ctot['both_endpoint_covered']} of 3,481 or {q(_ceil['ceiling_triple_level'] * 100, 1)}\\%, "
+     f"and the measured form reaches about {q(_ceil['fraction_of_ceiling'] * 100, 0)}\\% of that bound"),
+    ("K4 table6 note", "author-reported timing; no registrable record exists"),
+    ("K4 table6 logs", "the scoring logs of both halves are in the public repository"),
+    # §6
+    ("K4 s6 claim", "its increment over plain voting is established on Re-DocRED only"),
+    ("K4 s6 ceiling2", f"entity coverage bounds recall at {q(_ceil['ceiling_triple_level'])}, of which the measured form reaches 0.041"),
+    ("K4 s6 scope", "(only GLiDRE was run"),
+    ("K4 s6 nc licence", "is the one component under a non-commercial licence (CC BY-NC 4.0; Appendix"),
+    ("K4 s6 nc consequence", "which changes the 40.9\\% coverage and every downstream number"),
+    ("K4 s6 cost", f"In deployment, on the deployment run's own metering ({q(_cost['minutes_per_document'], 1)} minutes per document, "
+     f"{q(_cost['correct_per_document'], 2)} correct triples per document), the machine cost per correct triple is "
+     f"{q(_cost['gpu_minutes_per_correct_triple'], 1)} GPU-minutes."),
+    # Limitations / §7
+    ("K4 limitations nc", "also rests on a non-commercial recogniser"),
+    ("K4 s7 gain", "while its gain over plain voting is shown on Re-DocRED only"),
+    ("K4 s7 arm line", "One closure-rule arm, as registered, infers in the wrong direction and is scored as registered"),
+    # Table C.1 / I.1 / 许可工件
+    ("K4 license cell", "Qwen2.5-3B (Qwen Research License)"),
+    ("K4 license caption", "the model-card fields are recorded in"),
+    ("K4 I1 row", "Fusion increment over plain voting & --- & measure on the new schema before claiming transfer"),
+    ("K4 license gates", "OK" if (_lic["urchade/gliner_base"]["license"] == "cc-by-nc-4.0"
+                                  and _lic["Qwen/Qwen2.5-3B"]["license"] == "other"
+                                  and _lic["Qwen/Qwen2.5-3B"]["license_name"] == "qwen-research"
+                                  and _lic["microsoft/Phi-4-mini-instruct"]["license"] == "mit"
+                                  and _lic["zai-org/glm-4-9b-chat"]["license_name"] == "glm-4"
+                                  and len(FACTS["k4lic"]["rows"]) == 18) else "VIOLATION"),
+    # 负向断言：被替换的旧表述不得残留
+    ("K4 no stale ceiling", "OK" if ("is the hard ceiling" not in body and "caps recall at" not in body) else "VIOLATION: stale ceiling wording"),
+    ("K4 no stale cost", "OK" if "13.1" not in body else "VIOLATION: stale 13.1"),
+    ("K4 no stale count", "OK" if "6 on the confirmation" not in body else "VIOLATION: stale count"),
+    ("K4 no stale inverse", "OK" if "unique inverse" not in body else "VIOLATION: stale unique inverse"),
+    ("K4 no stale live", "OK" if "twenty-one live" not in body else "VIOLATION: stale live-views parenthesis"),
+]
+
 
 fails = [(name, exp) for name, exp in E if exp != "OK" and (exp == "VIOLATION" or exp not in body)]
 print(f"\n[targeted] checks: {len(E)}; missing/violated: {len(fails)}")

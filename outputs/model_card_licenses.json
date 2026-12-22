@@ -1,0 +1,258 @@
+{
+  "note": "post hoc (KBS round-4 R1); Hugging Face Hub model-card fields via the public API (curl -L follows the THUDM/* -> zai-org/* redirect); Table C.1 cells must match license/license_name here",
+  "checked_at": "2026-12-22 10:07:58",
+  "rows": [
+    {
+      "repo_id": "Qwen/Qwen2.5-0.5B",
+      "requested": "Qwen/Qwen2.5-0.5B",
+      "sha": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "last_modified": "2024-09-25T12:32:36.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "license_link": "https://huggingface.co/Qwen/Qwen2.5-0.5B/blob/main/LICENSE",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "Qwen/Qwen2.5-1.5B",
+      "requested": "Qwen/Qwen2.5-1.5B",
+      "sha": "8faed761d45a263340a0528343f099c05c9a4323",
+      "last_modified": "2024-10-08T10:56:50.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "license_link": "https://huggingface.co/Qwen/Qwen2.5-1.5B/blob/main/LICENSE",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "Qwen/Qwen2.5-7B",
+      "requested": "Qwen/Qwen2.5-7B",
+      "sha": "d149729398750b98c0af14eb82c78cfe92750796",
+      "last_modified": "2024-09-25T12:32:32.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "license_link": "https://huggingface.co/Qwen/Qwen2.5-7B/blob/main/LICENSE",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "Qwen/Qwen2.5-3B",
+      "requested": "Qwen/Qwen2.5-3B",
+      "sha": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+      "last_modified": "2024-09-20T07:58:00.000Z",
+      "license": "other",
+      "license_name": "qwen-research",
+      "license_link": "https://huggingface.co/Qwen/Qwen2.5-3B/blob/main/LICENSE",
+      "license_tags": [
+        "license:other"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "Qwen/Qwen3-8B",
+      "requested": "Qwen/Qwen3-8B",
+      "sha": "b968826d9c46dd6066d109eabc6255188de91218",
+      "last_modified": "2025-07-26T03:49:13.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "license_link": "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "microsoft/Phi-4-mini-instruct",
+      "requested": "microsoft/Phi-4-mini-instruct",
+      "sha": "cfbefacb99257ffa30c83adab238a50856ac3083",
+      "last_modified": "2025-12-10T20:24:40.000Z",
+      "license": "mit",
+      "license_name": null,
+      "license_link": "https://huggingface.co/microsoft/Phi-4-mini-instruct/resolve/main/LICENSE",
+      "license_tags": [
+        "license:mit"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "google/gemma-3-4b-it",
+      "requested": "google/gemma-3-4b-it",
+      "sha": "093f9f388b31de276ce2de164bdc2081324b9767",
+      "last_modified": "2025-03-21T20:20:53.000Z",
+      "license": "gemma",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:gemma"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "google/gemma-3-1b-it",
+      "requested": "google/gemma-3-1b-it",
+      "sha": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+      "last_modified": "2025-04-04T13:12:40.000Z",
+      "license": "gemma",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:gemma"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "tiiuae/Falcon3-1B-Instruct",
+      "requested": "tiiuae/Falcon3-1B-Instruct",
+      "sha": "28ba2251970a01dd1edc7ba7dad2eb71216ccfdf",
+      "last_modified": "2025-01-10T06:58:42.000Z",
+      "license": "other",
+      "license_name": "falcon-llm-license",
+      "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+      "license_tags": [
+        "license:other"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "tiiuae/Falcon3-7B-Instruct",
+      "requested": "tiiuae/Falcon3-7B-Instruct",
+      "sha": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+      "last_modified": "2025-05-31T08:24:41.000Z",
+      "license": "other",
+      "license_name": "falcon-llm-license",
+      "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+      "license_tags": [
+        "license:other"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "tiiuae/Falcon3-3B-Instruct",
+      "requested": "tiiuae/Falcon3-3B-Instruct",
+      "sha": "411bb94318f94f7a5735b77109f456b1e74b42a1",
+      "last_modified": "2025-01-10T06:58:36.000Z",
+      "license": "other",
+      "license_name": "falcon-llm-license",
+      "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+      "license_tags": [
+        "license:other"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "requested": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "sha": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+      "last_modified": "2024-02-02T03:02:26.000Z",
+      "license": "other",
+      "license_name": "deepseek",
+      "license_link": "LICENSE",
+      "license_tags": [
+        "license:other"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "requested": "mistralai/Mistral-Nemo-Instruct-2407",
+      "sha": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+      "last_modified": "2025-07-28T17:16:02.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "requested": "meta-llama/Llama-3.1-8B-Instruct",
+      "sha": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "last_modified": "2024-09-25T17:00:57.000Z",
+      "license": "llama3.1",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:llama3.1"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "meta-llama/Llama-3.2-1B-Instruct",
+      "requested": "meta-llama/Llama-3.2-1B-Instruct",
+      "sha": "9213176726f574b556790deb65791e0c5aa438b6",
+      "last_modified": "2024-10-24T15:07:51.000Z",
+      "license": "llama3.2",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:llama3.2"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "meta-llama/Llama-3.2-3B-Instruct",
+      "requested": "meta-llama/Llama-3.2-3B-Instruct",
+      "sha": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "last_modified": "2024-10-24T15:07:29.000Z",
+      "license": "llama3.2",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:llama3.2"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "zai-org/glm-4-9b-chat",
+      "requested": "zai-org/glm-4-9b-chat",
+      "sha": "bd8234fe5e0c09c48637a92abb0c797cb5fa0e73",
+      "last_modified": "2025-03-13T15:48:14.000Z",
+      "license": "other",
+      "license_name": "glm-4",
+      "license_link": "https://huggingface.co/THUDM/glm-4-9b-chat/blob/main/LICENSE",
+      "license_tags": [
+        "license:other"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    },
+    {
+      "repo_id": "urchade/gliner_base",
+      "requested": "urchade/gliner_base",
+      "sha": "b448aaf209de45614018f9733f778f8300c494ad",
+      "last_modified": "2024-04-10T10:10:19.000Z",
+      "license": "cc-by-nc-4.0",
+      "license_name": null,
+      "license_link": null,
+      "license_tags": [
+        "license:cc-by-nc-4.0"
+      ],
+      "via": "https://hf-mirror.com",
+      "attempt": 0
+    }
+  ]
+}
