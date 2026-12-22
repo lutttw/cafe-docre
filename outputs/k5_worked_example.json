@@ -1,0 +1,14 @@
+{
+  "note": "post hoc (KBS round-5 R5); attribution of the 41 missed gold triples on the worked development document, computed with the authors' own loaders (docwise_lib.family views + CODE_OF-mapped extractor candidates); gate-verified",
+  "doc": 1,
+  "gold": 51,
+  "kept": 19,
+  "found": 10,
+  "missed": 41,
+  "views_loaded": 24,
+  "extractor_candidates": 286,
+  "missed_no_source": 29,
+  "missed_view_proposed_rejected": 5,
+  "missed_extractor_only": 7,
+  "missed_proposed_any_view": 12
+}

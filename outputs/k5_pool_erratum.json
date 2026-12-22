@@ -1,0 +1,135 @@
+{
+  "note": "post hoc (KBS round-5 R8); bounded candidate sequence for the evidence-pool selection erratum: counterfactual = the eight shortest available (GLM-4-9B excluded as unavailable) per the registered rule; actual = the preregistered eight",
+  "ledger_sorted_by_hours": [
+    {
+      "rank": 1,
+      "model": "Falcon3-1B",
+      "hours": 0.25,
+      "selected": true
+    },
+    {
+      "rank": 2,
+      "model": "Qwen2.5-0.5B",
+      "hours": 1.97,
+      "selected": true
+    },
+    {
+      "rank": 3,
+      "model": "Qwen2.5-1.5B",
+      "hours": 2.16,
+      "selected": true
+    },
+    {
+      "rank": 4,
+      "model": "Qwen2.5-7B",
+      "hours": 3.61,
+      "selected": true
+    },
+    {
+      "rank": 5,
+      "model": "GLM-4-9B",
+      "hours": 4.13,
+      "selected": false
+    },
+    {
+      "rank": 6,
+      "model": "Gemma3-4b",
+      "hours": 5.28,
+      "selected": true
+    },
+    {
+      "rank": 7,
+      "model": "Phi-4-mini",
+      "hours": 5.45,
+      "selected": true
+    },
+    {
+      "rank": 8,
+      "model": "Falcon3-7B",
+      "hours": 6.29,
+      "selected": true
+    },
+    {
+      "rank": 9,
+      "model": "Llama-3.2-1B",
+      "hours": 6.78,
+      "selected": false
+    },
+    {
+      "rank": 10,
+      "model": "Llama-3.1-8B",
+      "hours": 7.26,
+      "selected": false
+    },
+    {
+      "rank": 11,
+      "model": "deepseek-coder",
+      "hours": 7.5,
+      "selected": true
+    },
+    {
+      "rank": 12,
+      "model": "Qwen2.5-3B",
+      "hours": 8.46,
+      "selected": false
+    },
+    {
+      "rank": 13,
+      "model": "Qwen3-8B",
+      "hours": 9.09,
+      "selected": false
+    },
+    {
+      "rank": 14,
+      "model": "Falcon3-3B",
+      "hours": 9.12,
+      "selected": false
+    },
+    {
+      "rank": 15,
+      "model": "Gemma3-1b",
+      "hours": 10.52,
+      "selected": false
+    },
+    {
+      "rank": 16,
+      "model": "Llama-3.2-3B",
+      "hours": 15.34,
+      "selected": false
+    },
+    {
+      "rank": 17,
+      "model": "Mistral-Nemo",
+      "hours": 15.74,
+      "selected": false
+    }
+  ],
+  "counterfactual_eight": [
+    "Falcon3-1B",
+    "Qwen2.5-0.5B",
+    "Qwen2.5-1.5B",
+    "Qwen2.5-7B",
+    "Gemma3-4b",
+    "Phi-4-mini",
+    "Falcon3-7B",
+    "Llama-3.2-1B"
+  ],
+  "actual_eight": [
+    "Falcon3-1B",
+    "Qwen2.5-0.5B",
+    "Qwen2.5-1.5B",
+    "Qwen2.5-7B",
+    "Gemma3-4b",
+    "Phi-4-mini",
+    "Falcon3-7B",
+    "deepseek-coder"
+  ],
+  "deviation": {
+    "swapped_out": "Llama-3.2-1B",
+    "swapped_in": "deepseek-coder",
+    "positions": 1,
+    "unavailable_excluded": [
+      "GLM-4-9B"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "post hoc (KBS round-5 R17); hardware-portability normalization for the cost account: mean generated tokens per document per view family, batches 2+3, eight-model confirmation pool",
+  "rows": 5880,
+  "rows_missing_tokens": 0,
+  "rows_missing_wall_s": 0,
+  "wall_s_gpu_hours": 82.95855555555555,
+  "tokens_per_document_by_view_family": {
+    "constrained": {
+      "tokens_per_document": 93.05859790491539,
+      "rows": 1960,
+      "mean_tokens_per_row": 1473.0321428571428
+    },
+    "unconstrained (PA)": {
+      "tokens_per_document": 70.19219983883964,
+      "rows": 1960,
+      "mean_tokens_per_row": 1111.0780612244898
+    },
+    "unconstrained (FS)": {
+      "tokens_per_document": 62.62526994359388,
+      "rows": 1960,
+      "mean_tokens_per_row": 991.3005102040817
+    }
+  },
+  "total_tokens": 7007805,
+  "gate_note": "wall_s sum over the 48 confirmation-pool view files (batches 2+3)"
+}

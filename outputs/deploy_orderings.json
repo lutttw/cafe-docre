@@ -1,0 +1,112 @@
+{
+  "note": "post hoc (KBS round-5 R19); precision-at-k of the deployment kept pool (520, 142 correct) under rule-available orderings (votes = 24-view vote count; proposer_models = distinct proposing models) vs extractor-score order; pool & extractor scores from triage_precision_at_k.rebuild_pred41",
+  "pool": {
+    "kept": 520,
+    "correct": 142
+  },
+  "extractor_score_order": [
+    {
+      "k_frac": 0.05,
+      "n": 26,
+      "precision": 0.038461538461538464
+    },
+    {
+      "k_frac": 0.1,
+      "n": 52,
+      "precision": 0.07692307692307693
+    },
+    {
+      "k_frac": 0.25,
+      "n": 130,
+      "precision": 0.16153846153846155
+    },
+    {
+      "k_frac": 0.5,
+      "n": 260,
+      "precision": 0.25384615384615383
+    },
+    {
+      "k_frac": 0.75,
+      "n": 390,
+      "precision": 0.30512820512820515
+    },
+    {
+      "k_frac": 1.0,
+      "n": 520,
+      "precision": 0.27307692307692305
+    }
+  ],
+  "votes_order": [
+    {
+      "k_frac": 0.05,
+      "n": 26,
+      "precision": 0.6923076923076923
+    },
+    {
+      "k_frac": 0.1,
+      "n": 52,
+      "precision": 0.6346153846153846
+    },
+    {
+      "k_frac": 0.25,
+      "n": 130,
+      "precision": 0.5230769230769231
+    },
+    {
+      "k_frac": 0.5,
+      "n": 260,
+      "precision": 0.38461538461538464
+    },
+    {
+      "k_frac": 0.75,
+      "n": 390,
+      "precision": 0.3128205128205128
+    },
+    {
+      "k_frac": 1.0,
+      "n": 520,
+      "precision": 0.27307692307692305
+    }
+  ],
+  "proposer_models_order": [
+    {
+      "k_frac": 0.05,
+      "n": 26,
+      "precision": 0.6923076923076923
+    },
+    {
+      "k_frac": 0.1,
+      "n": 52,
+      "precision": 0.6346153846153846
+    },
+    {
+      "k_frac": 0.25,
+      "n": 130,
+      "precision": 0.5769230769230769
+    },
+    {
+      "k_frac": 0.5,
+      "n": 260,
+      "precision": 0.38461538461538464
+    },
+    {
+      "k_frac": 0.75,
+      "n": 390,
+      "precision": 0.3076923076923077
+    },
+    {
+      "k_frac": 1.0,
+      "n": 520,
+      "precision": 0.27307692307692305
+    }
+  ],
+  "decision_rule": "best top-10% precision decides the intended-use wording",
+  "best_top10": {
+    "ordering": "votes",
+    "precision": 0.6346153846153846
+  },
+  "gates": {
+    "extractor_top5": 0.038461538461538464,
+    "extractor_top10": 0.07692307692307693
+  }
+}

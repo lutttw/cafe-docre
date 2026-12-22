@@ -75,7 +75,9 @@ for _k, _f in (("k3bio", "biored_aggregators.json"), ("k3hal", "deploy100_halves
                 ("k3rev", "rev_pairs_deterministic.json")):
     FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 for _k, _f in (("k4ceil", "deploy_ceiling.json"), ("k4cost", "deploy_cost_per_correct.json"),
-                ("k4env", "deploy_envelope_halves.json"), ("k4lic", "model_card_licenses.json")):
+                ("k4env", "deploy_envelope_halves.json"), ("k4lic", "model_card_licenses.json"),
+                ("k5wk", "k5_worked_example.json"), ("k5ord", "deploy_orderings.json"),
+                ("k5tok", "k5_cost_tokens.json"), ("k5err", "k5_pool_erratum.json")):
     FACTS[_k] = json.load(open(P2 / "paper" / "fact_extra" / _f, encoding="utf-8"))
 FACTS["t1swapdev"] = json.load(open(P2 / "paper" / "fact_extra" / "pool_swap_dev_preview.json", encoding="utf-8"))
 _amc = open(P2 / "docs" / "validation_prereg_amendment_C_20261205.md", encoding="utf-8").read()
@@ -1047,7 +1049,7 @@ E += [
     # ---- W01（R1）第三腿 ----
     ("K2 W01 dev sentence", f"the interval at the variant's best threshold contains zero (difference {sd(_d30['v1_minus_variant_point'])} $[{q(_d30['v1_minus_variant_ci'][0], 3, True)}, {q(_d30['v1_minus_variant_ci'][1], 3, True)}]$ at $\\tau = 0.30$"),
     ("K2 W01 SciERC sentence", f"against CAFE's 0.210 (difference {sd(_s50['v1_minus_variant_point'])} $[{q(_s50['v1_minus_variant_ci'][0], 3, True)}, {q(_s50['v1_minus_variant_ci'][1], 3, True)}]$), every interval lies above zero"),
-    ("K2 W01 two of four", "on two of the four document sets and level with it on the development documents by point estimate"),
+    ("K2 W01 two of four", "on two of the four document sets and statistically level with it on the development documents"),
     ("K2 W01 gates", "OK" if (_F["dev"]["variant_best_tau"] == 0.30 and _d30["v1_minus_variant_ci"][0] < 0 < _d30["v1_minus_variant_ci"][1]
                             and _F["dev"]["by_tau"]["tau=0.25"]["v1_minus_variant_ci"][0] < 0
                             and _F["scierc"]["variant_best_tau"] == 0.50
@@ -1122,7 +1124,7 @@ E += [
     ("K2 W16 HacRED role", "HacRED's 100 development documents are not an evaluation set"),
     ("K2 W17 smoke gate", "an intended change---model, prompt or decoder---requires recalibrating the floors on the development documents first"),
     # ("K2 W18 abstract deployment") K3 W21 压缩后由 "K3 abstract BioRED clause" 承载
-    ("K2 W18 abstract gold entities", "Transplanted unchanged, still with gold entities, the rule clears its gate on SciERC"),
+    ("K2 W18 abstract gold entities", "Transplanted unchanged, with gold entities, the rule clears its gate on SciERC"),
     ("K2 W18 conclusion marker", "in that unregistered measurement (its second half added post hoc) the model evidence remains entirely above zero"),
     ("K2 W18 no stale marker", "OK" if "the second half is post hoc" not in body else "stale post-hoc marker present"),
     ("K2 W20 DocZSRE-SI", "selects the best-scoring label per entity pair and reports macro-averaged scores"),
@@ -1225,9 +1227,9 @@ _abst = re.sub(r"(?m)(?<!\\)%.*$", "", _abst).replace(r"\par", " ")
 _abst_words = len([w for w in re.split(r"\s+", _abst) if re.search(r"[A-Za-z0-9]", w)])
 E += [
     # 摘要（C5 候选，249 词）
-    ("K4 abstract defects", "two disclosed preregistration defects: cost gate unmet; evidence-pool rule not reconstructible"),
+    ("K4 abstract defects", "cost gate unmet; evidence-pool rule recorded as erratum"),
     ("K4 abstract arm", "one closure arm is registered in the wrong direction"),
-    ("K4 abstract no-LLM", "The strongest language-model-free variant is indistinguishable from CAFE on the first batch"),
+    ("K4 abstract no-LLM", "The strongest language-model-free variant ties CAFE on the first batch"),
     ("K4 abstract words", "OK" if _abst_words <= 250 else "VIOLATION: abstract has %d words" % _abst_words),
     # §1 有界性 + R2b
     ("K4 s1 boundedness", "on a schema without mirror or closure conventions (SciERC and BioRED here) that layer is the rule and the protocol themselves"),
@@ -1275,6 +1277,89 @@ E += [
     ("K4 no stale count", "OK" if "6 on the confirmation" not in body else "VIOLATION: stale count"),
     ("K4 no stale inverse", "OK" if "unique inverse" not in body else "VIOLATION: stale unique inverse"),
     ("K4 no stale live", "OK" if "twenty-one live" not in body else "VIOLATION: stale live-views parenthesis"),
+]
+
+
+# ================= KBS 第五轮修订（K5）靶向检查 =================
+_wk = FACTS["k5wk"]
+_ord = FACTS["k5ord"]
+_err = FACTS["k5err"]
+_tok = FACTS["k5tok"]["tokens_per_document_by_view_family"]
+_devM = FACTS["k2ds"]["sets"]["dev"]["arms"]["M"]
+_sciM = FACTS["k2ds"]["sets"]["scierc"]["arms"]["M"]
+_b2r = FACTS["k2ds"]["sets"]["rdhold2"]["arms"]["M-refit"]
+_b3r = FACTS["k2ds"]["sets"]["rdhold3"]["arms"]["M-refit"]
+_e10 = next(p for p in _ord["votes_order"] if p["k_frac"] == 0.10)
+_e5 = next(p for p in _ord["votes_order"] if p["k_frac"] == 0.05)
+_ll = [r for r in _err["ledger_sorted_by_hours"] if r["model"] == "Llama-3.2-1B"][0]["hours"]
+_dp = [r for r in _err["ledger_sorted_by_hours"] if r["model"] == "deepseek-coder"][0]["hours"]
+E += [
+    # R1 题注方向（同句式扫描：方向词必须与差值定义一致）
+    ("K5 T3 caption above", "so a negative value means the system is above CAFE"),
+    ("K5 T3 no stale direction", "OK" if "the system is below CAFE" not in body else "VIOLATION: stale below-CAFE"),
+    ("K5 T4 caption direction", "so a negative value means the system is above the frozen rule"),
+    # R2 Table 6 题注条件性
+    ("K5 T6 caption conditional", "Scored against gold triples; entities predicted (GLiNER) and linked"),
+    ("K5 T6 no stale gold-entities", "OK" if "Micro F1 with gold entities" not in body else "VIOLATION: stale with-gold-entities caption"),
+    # R5 归因句（29/5/7 从工件拼）
+    ("K5 worked attribution", f"and leaves 41 of the 51 gold triples missed---{_wk['missed_no_source']} of them "
+     f"proposed by no source, {_wk['missed_view_proposed_rejected']} proposed by a view but rejected by "
+     f"the rule, {_wk['missed_extractor_only']} scored only by the extractor"),
+    ("K5 worked no stale", "OK" if "because no view proposed them" not in body else "VIOLATION: stale attribution"),
+    # R7/R16 DS 句（模型级 + M-refit）
+    ("K5 ds model dev", f"CAFE minus the model-level replacement is $+{q(FACTS['k2ds']['sets']['dev']['cafe_F1'] - _devM['F1'])}$ "
+     f"$[{q(_devM['cafe_minus_arm_ci'][0])}, {q(_devM['cafe_minus_arm_ci'][1])}]$ on the development documents"),
+    ("K5 ds model scierc", f"and $+{q(FACTS['k2ds']['sets']['scierc']['cafe_F1'] - _sciM['F1'])}$ "
+     f"$[{q(_sciM['cafe_minus_arm_ci'][0])}, {q(_sciM['cafe_minus_arm_ci'][1])}]$ on SciERC"),
+    ("K5 ds no stale granularity", "OK" if "the same holds on the development documents and on SciERC" not in body else "VIOLATION: stale granularity sentence"),
+    ("K5 mrefit", f"a threshold-refitted model-level variant does not close the gap either (${q(FACTS['k2ds']['refit_dev_F1'])}$ "
+     f"on the development documents; ${q(_b2r['F1'])}$ and ${q(_b3r['F1'])}$ on the two batches, CAFE above "
+     f"it by $[{q(_b2r['cafe_minus_arm_ci'][0])}, {q(_b2r['cafe_minus_arm_ci'][1])}]$ and $[{q(_b3r['cafe_minus_arm_ci'][0])}, {q(_b3r['cafe_minus_arm_ci'][1])}]$)"),
+    # R8 erratum 有界序列 + 机器记录
+    ("K5 erratum bounded", f"the deviation is bounded at one position: the eighth slot by the stated "
+     f"rule would have gone to Llama-3.2-1B at {q(_ll, 2)} h, included instead was DeepSeek-Coder-6.7B at {q(_dp, 2)} h"),
+    ("K5 machine records", "deployment\\_freeze\\_record.json"),
+    ("K5 deploy log pointer", "deploy\\_scoring\\_20261222.log"),
+    # R9 示例出处
+    ("K5 exemplar provenance", "are re-selected by the registered rule from each new schema's training gold: SciERC training documents 0, 5 and 9"),
+    ("K5 biored exemplar", "BioRED uses the Re-DocRED development documents 190, 202 and 204"),
+    ("K5 exemplar no stale", "OK" if "used as-is on SciERC" not in body else "VIOLATION: stale as-is"),
+    ("K5 I1 exemplar row", "Prompt templates \\& exemplar rule & verbatim & re-select exemplars from new-schema training gold"),
+    # R10 label-free 限定
+    ("K5 abstract qualifier", "without annotation on evaluated documents"),
+    ("K5 s1 qualifier", "without any labelled document from the target corpus"),
+    # R12 frontier 句
+    ("K5 frontier honest", "statistically level with it on the development documents (the point estimate favours CAFE"),
+    ("K5 frontier no stale", "OK" if "level with it on the development documents by point estimate" not in body else "VIOLATION: stale level-by-point"),
+    # R13 准入括注
+    ("K5 admission qualifier", "unscored-branch admissions on the first batch; 52 scored candidates"),
+    # R14 预承诺半结论
+    ("K5 precommitted half", "on the pre-committed first half alone it does not separate either ($0.061$ against $0.060$, $[-0.015, +0.018]$"),
+    # R15 可移植
+    ("K5 schema-migration wording", "the schema-migration obligations of Appendix"),
+    ("K5 extractor-swap status", "not yet exercised; only GLiDRE was run"),
+    ("K5 supplement scorer reword", "accepts a second scoring function on the same candidate pool"),
+    # R17 token 归一
+    ("K5 tokens normalized", f"the constrained views generate about {round(_tok['constrained']['tokens_per_document'])} tokens and the "
+     f"unconstrained ones {round(_tok['unconstrained (PA)']['tokens_per_document'])} and {round(_tok['unconstrained (FS)']['tokens_per_document'])}"),
+    # R18 动机-成本闭合
+    ("K5 motivation closure", "the conclusion anticipates the verdict---the route is justified by label-free selection and auditability, not by machine cost"),
+    # R19 intended-use 曲线句
+    ("K5 vote ordering", f"ordering the same pool by vote count does work---the top 5\\% reaches a precision of {q(_e5['precision'], 2)} "
+     f"and the top 10\\% {q(_e10['precision'], 2)}, against {q(_ord['gates']['extractor_top5'], 2)} and {q(_ord['gates']['extractor_top10'], 2)} under extractor-score order"),
+    # R20 post hoc 两处
+    ("K5 s7 posthoc", "and the separation appears only on the larger batch, post hoc;"),
+    ("K5 limitations posthoc", "resolved in CAFE's favour on the second batch, post hoc"),
+    # S1/S3/S4
+    ("K5 s1 plural", "admits wrong ones alongside the right"),
+    ("K5 abstract erratum wording", "cost gate unmet; evidence-pool rule recorded as erratum"),
+    ("K5 s4 range label", "34.8 gold triples per document on the first confirmation batch"),
+    # R3 Data availability 许可句
+    ("K5 data license sentence", "the data files carry their source-dataset licenses (SciERC CC BY-SA, BioRED research-only"),
+    # R11 双引
+    ("K5 ratner dual cite", "OK" if "ratner2016dataprogramming" in TEX else "VIOLATION: dual cite missing"),
+    # 负向断言：S4 之外不得再有裸 34.8
+    ("K5 s2 appendix H", "reads the kept pool in extractor-score order"),
 ]
 
 

@@ -1,0 +1,20 @@
+{
+  "note": "post hoc (KBS round-5 R8/R14): machine record for the deployment-form measurement — sha256+mtime of the two predicted-entity inventories (pre-committed first half generated before any predicted-entity view existed, per author report) and a deterministic scoring rerun archived at logs/deploy_scoring_20261222.log",
+  "inventories": {
+    "val200up_pred50.json": {
+      "sha256": "8a8a753f1802b57ec4d1913c0de446a3008a86715bf6a0b002ab10b34a704114",
+      "bytes": 132953,
+      "mtime": "2026-12-16 09:21:48"
+    },
+    "val200up_pred50b.json": {
+      "sha256": "a07b78d7e230e268cf2eb8daa5391a3a3c30f314ab03932499e2f2117b84a8bd",
+      "bytes": 149605,
+      "mtime": "2026-12-19 07:04:41"
+    }
+  },
+  "scoring_rerun": {
+    "log": "logs/deploy_scoring_20261222.log",
+    "gate": "output identical to holdout_rdhold2p100_linked_result.json",
+    "date": "2026-12-22 12:38:24"
+  }
+}
