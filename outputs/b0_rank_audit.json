@@ -1,0 +1,350 @@
+{
+ "meta": {
+  "plan": "refine-logs/EXPERIMENT_PLAN.md B0",
+  "boot": 10000,
+  "hashseed": "<random>",
+  "note": "audit of cached ranking signals; all additions post hoc; no rule/threshold changes"
+ },
+ "tracks": {
+  "deployment": {
+   "pool": {
+    "kept": 520,
+    "correct": 142,
+    "total_gold": 3481
+   },
+   "orderings": {
+    "extractor_score": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "P": 0.038462
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "P": 0.076923
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "P": 0.161538
+     }
+    ],
+    "votes24": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "P": 0.692308
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "P": 0.634615
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "P": 0.523077
+     }
+    ],
+    "proposer_models": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "P": 0.653846
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "P": 0.634615
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "P": 0.569231
+     }
+    ],
+    "votes_model": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "P": 0.692308
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "P": 0.615385
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "P": 0.492308
+     }
+    ]
+   },
+   "audit_ext": {
+    "boot10k_P@5_ci": [
+     0.0,
+     0.1429
+    ],
+    "macro_P@5": 0.3425,
+    "hit_rate@5": 0.3425,
+    "macro_docs": 73,
+    "macro_P@10": 0.3425,
+    "hit_rate@10": 0.3425,
+    "R@25": {
+     "n": 130,
+     "queue_recall": 0.1479,
+     "absolute_recall": 0.006,
+     "pool_correct": 142,
+     "total_gold": 3481
+    },
+    "random_P@5": 0.1538,
+    "base_rate": 0.2731
+   },
+   "audit_votes24": {
+    "boot10k_P@5_ci": [
+     0.4783,
+     0.8846
+    ],
+    "macro_P@5": 0.5616,
+    "hit_rate@5": 0.5616,
+    "macro_docs": 73,
+    "macro_P@10": 0.5685,
+    "hit_rate@10": 0.589,
+    "R@25": {
+     "n": 130,
+     "queue_recall": 0.4789,
+     "absolute_recall": 0.0195,
+     "pool_correct": 142,
+     "total_gold": 3481
+    },
+    "random_P@5": 0.1923,
+    "base_rate": 0.2731
+   },
+   "audit_votes_model": {
+    "boot10k_P@5_ci": [
+     0.4667,
+     0.8846
+    ],
+    "macro_P@5": 0.5616,
+    "hit_rate@5": 0.5616,
+    "macro_docs": 73,
+    "macro_P@10": 0.5731,
+    "hit_rate@10": 0.6027,
+    "R@25": {
+     "n": 130,
+     "queue_recall": 0.4507,
+     "absolute_recall": 0.0184,
+     "pool_correct": 142,
+     "total_gold": 3481
+    },
+    "random_P@5": 0.3462,
+    "base_rate": 0.2731
+   },
+   "tie_sensitivity_votes24_P@5": {
+    "k5_key": 0.692308,
+    "canonical_key": 0.692308,
+    "delta": 0.0
+   },
+   "tie_policy_votes_model_P@5": {
+    "ordering_signals_orig_policy(votes-only stable argsort)": 0.653846,
+    "canonical(score tie-break)": 0.692308,
+    "printed": 0.653846,
+    "note": "delta vs printed = 1 boundary item (1/26); canonical key = registered definition for B1+ (plan §5 freezes canonical ties)"
+   },
+   "reproduction_vs_printed": {
+    "extractor_score": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "recomputed": 0.038462,
+      "printed": 0.038462,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "recomputed": 0.076923,
+      "printed": 0.076923,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "recomputed": 0.161538,
+      "printed": 0.161538,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     }
+    ],
+    "votes24": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "recomputed": 0.692308,
+      "printed": 0.692308,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "recomputed": 0.634615,
+      "printed": 0.634615,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "recomputed": 0.523077,
+      "printed": 0.523077,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     }
+    ],
+    "proposer_models": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "recomputed": 0.653846,
+      "printed": 0.692308,
+      "delta": 0.038462,
+      "verdict": "TIE_OK"
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "recomputed": 0.634615,
+      "printed": 0.634615,
+      "delta": 0.0,
+      "verdict": "EXACT"
+     },
+     {
+      "k": 0.25,
+      "n": 130,
+      "recomputed": 0.569231,
+      "printed": 0.576923,
+      "delta": 0.007692,
+      "verdict": "TIE_OK"
+     }
+    ],
+    "votes_model": [
+     {
+      "k": 0.05,
+      "n": 26,
+      "recomputed": 0.692308,
+      "printed": 0.653846,
+      "delta": 0.038462,
+      "verdict": "TIE_OK"
+     },
+     {
+      "k": 0.1,
+      "n": 52,
+      "recomputed": 0.615385,
+      "printed": 0.634615,
+      "delta": 0.019231,
+      "verdict": "TIE_OK"
+     }
+    ]
+   }
+  },
+  "gold_entity": {
+   "pool": {
+    "kept": 1804,
+    "correct": 520,
+    "total_gold": 3481
+   },
+   "orderings": {
+    "score": [
+     {
+      "k": 0.05,
+      "n": 90,
+      "P": 0.733333
+     },
+     {
+      "k": 0.1,
+      "n": 180,
+      "P": 0.6
+     },
+     {
+      "k": 0.25,
+      "n": 451,
+      "P": 0.414634
+     }
+    ],
+    "votes_model": [
+     {
+      "k": 0.05,
+      "n": 90,
+      "P": 0.6
+     },
+     {
+      "k": 0.1,
+      "n": 180,
+      "P": 0.672222
+     },
+     {
+      "k": 0.25,
+      "n": 451,
+      "P": 0.603104
+     }
+    ]
+   },
+   "audit_boot10k_P@5_score_ci": [
+    0.5604,
+    0.8602
+   ],
+   "audit_boot10k_P@5_votes_ci": [
+    0.5052,
+    0.7561
+   ],
+   "macro_P@5_score": 0.465,
+   "hit_rate@5_score": 0.47,
+   "macro_docs": 100,
+   "macro_P@5_votes": 0.605,
+   "hit_rate@5_votes": 0.62,
+   "R@25_score": {
+    "n": 451,
+    "queue_recall": 0.3596,
+    "absolute_recall": 0.0537
+   },
+   "R@25_votes": {
+    "queue_recall": 0.5231,
+    "absolute_recall": 0.0781
+   },
+   "random_P@5": 0.2111,
+   "base_rate": 0.2882,
+   "reproduction": {
+    "score_P@5": {
+     "recomputed": 0.733333,
+     "printed": 0.7333,
+     "delta": 3.3e-05,
+     "verdict": "EXACT"
+    },
+    "votes_P@5": {
+     "recomputed": 0.6,
+     "printed": 0.588889,
+     "delta": 0.011111,
+     "verdict": "TIE_OK"
+    }
+   },
+   "tie_policy_votes_P@5": {
+    "ordering_signals_orig_policy(votes-only stable argsort)": 0.588889,
+    "canonical(score tie-break)": 0.6,
+    "printed": 0.588889,
+    "note": "same one-boundary-item sensitivity as deployment track; canonical key is the registered definition for B1+"
+   }
+  }
+ },
+ "verdict": {
+  "reproduction_mismatches": [],
+  "reproduction": "PASS",
+  "predicted_entity_direction_same": true,
+  "b1_gate": "PASS -> proceed to B1 protocol freeze",
+  "elapsed_min": 0.0
+ }
+}

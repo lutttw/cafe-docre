@@ -1,0 +1,240 @@
+{
+ "track": "r2",
+ "config": {
+  "gold": [
+   "rdhold2p50r2_gold.json",
+   null
+  ],
+  "pred": [
+   "val200up_pred50r2.json"
+  ],
+  "raw": [
+   [
+    "rdhold2p50r2_100_raw.json",
+    0
+   ]
+  ],
+  "views": [
+   "rdhold2p50r2"
+  ]
+ },
+ "pool": {
+  "n": 299,
+  "correct": 76,
+  "base_rate": 0.254181,
+  "k5": 15
+ },
+ "pooled": {
+  "votes24": {
+   "5%": {
+    "P": 0.8,
+    "k": 15
+   },
+   "10%": {
+    "P": 0.7333333333333333,
+    "k": 30
+   },
+   "25%": {
+    "P": 0.52,
+    "k": 75
+   },
+   "R@25": {
+    "queue_recall": 0.5131578947368421,
+    "tp25": 39,
+    "k25": 75
+   },
+   "macro_P@5": 0.43103448275862066,
+   "hit_rate@5": 0.43103448275862066
+  },
+  "score": {
+   "5%": {
+    "P": 0.26666666666666666,
+    "k": 15
+   },
+   "10%": {
+    "P": 0.2,
+    "k": 30
+   },
+   "25%": {
+    "P": 0.24,
+    "k": 75
+   },
+   "R@25": {
+    "queue_recall": 0.23684210526315788,
+    "tp25": 18,
+    "k25": 75
+   },
+   "macro_P@5": 0.2413793103448276,
+   "hit_rate@5": 0.2413793103448276
+  },
+  "proposer_models": {
+   "5%": {
+    "P": 0.8,
+    "k": 15
+   },
+   "10%": {
+    "P": 0.7333333333333333,
+    "k": 30
+   },
+   "25%": {
+    "P": 0.52,
+    "k": 75
+   },
+   "R@25": {
+    "queue_recall": 0.5131578947368421,
+    "tp25": 39,
+    "k25": 75
+   },
+   "macro_P@5": 0.43103448275862066,
+   "hit_rate@5": 0.43103448275862066
+  },
+  "votes_model": {
+   "5%": {
+    "P": 0.7333333333333333,
+    "k": 15
+   },
+   "10%": {
+    "P": 0.7333333333333333,
+    "k": 30
+   },
+   "25%": {
+    "P": 0.49333333333333335,
+    "k": 75
+   },
+   "R@25": {
+    "queue_recall": 0.4868421052631579,
+    "tp25": 37,
+    "k25": 75
+   },
+   "macro_P@5": 0.41379310344827586,
+   "hit_rate@5": 0.41379310344827586
+  },
+  "random": {
+   "5%": {
+    "P": 0.26666666666666666,
+    "k": 15
+   }
+  }
+ },
+ "paired_bootstrap": {
+  "n_boot": 10000,
+  "seed": 0,
+  "unit": "document",
+  "5%": {
+   "diff_votes24_minus_score": 0.533333,
+   "ci95": [
+    0.166667,
+    0.833333
+   ],
+   "boot_mean": 0.511307
+  },
+  "10%": {
+   "diff_votes24_minus_score": 0.533333,
+   "ci95": [
+    0.26087,
+    0.722222
+   ],
+   "boot_mean": 0.507192
+  },
+  "25%": {
+   "diff_votes24_minus_score": 0.28,
+   "ci95": [
+    0.15,
+    0.410959
+   ],
+   "boot_mean": 0.280035
+  }
+ },
+ "verdict": {
+  "verdict": "PASS",
+  "delta_P5": 0.533333,
+  "ci95": [
+   0.166667,
+   0.833333
+  ],
+  "secondary_same_direction": true,
+  "low_resolution_k5_lt_10": false
+ },
+ "linking": {
+  "linkable_pred_entities": 615,
+  "pred_entities": 816,
+  "linked_share": 0.7537,
+  "ambiguous_dropped": 0,
+  "triples_before_mapping": 819
+ },
+ "entity_coverage": {
+  "gold_entities": 1909,
+  "gold_entities_covered": 428,
+  "gold_coverage": 0.2242
+ },
+ "deployment": {
+  "systems": {
+   "frozen rule (+mirror)": {
+    "P": 0.25418060200668896,
+    "R": 0.021832806664751507,
+    "F1": 0.040211640211640205,
+    "n_pred": 299,
+    "diff_vs_B1_observed": 0.0034,
+    "diff_vs_B1_ci": [
+     -0.003560130503510033,
+     0.01099448433913032
+    ],
+    "diff_vs_B0_observed": 0.0142,
+    "diff_vs_B0_ci": [
+     0.00848254799349724,
+     0.020624856671662622
+    ]
+   },
+   "frozen rule + closure (v1.1)": {
+    "P": 0.2715654952076677,
+    "R": 0.024418270611893136,
+    "F1": 0.04480759093305219,
+    "n_pred": 313,
+    "diff_vs_B1_observed": 0.008,
+    "diff_vs_B1_ci": [
+     -0.0006056879191467983,
+     0.017780447912853808
+    ]
+   },
+   "extractor backbone (B0)": {
+    "P": 0.22325581395348837,
+    "R": 0.013789141051422005,
+    "F1": 0.025974025974025972,
+    "n_pred": 215
+   },
+   "GLiDRE@0.3 (B1)": {
+    "P": 0.10891089108910891,
+    "R": 0.02212008043665613,
+    "F1": 0.03677172874880611,
+    "n_pred": 707
+   },
+   "LLM-only vote>=3 (B2)": {
+    "P": 0.2330508474576271,
+    "R": 0.01580005745475438,
+    "F1": 0.029593758407317726,
+    "n_pred": 236,
+    "diff_vs_B1_observed": -0.0072,
+    "diff_vs_B1_ci": [
+     -0.0152624558336904,
+     0.00038791845265901683
+    ]
+   }
+  },
+  "linking": {
+   "triple_drops": {
+    "frozen rule (+mirror)": 290,
+    "frozen rule + closure (v1.1)": 297,
+    "extractor backbone (B0)": 238,
+    "GLiDRE@0.3 (B1)": 928,
+    "LLM-only vote>=3 (B2)": 139
+   },
+   "triples_before_mapping": {
+    "frozen rule (+mirror)": 819,
+    "frozen rule + closure (v1.1)": 856,
+    "extractor backbone (B0)": 657,
+    "GLiDRE@0.3 (B1)": 2326,
+    "LLM-only vote>=3 (B2)": 388
+   }
+  }
+ }
+}

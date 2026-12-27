@@ -1,0 +1,26 @@
+{
+ "note": "Supervision-tier context anchors on Re-DocRED, all non-CAFE numbers quoted verbatim from Armingaud & Besancon (GLiDRE, ICDAR 2026; arXiv 2508.00757v2): low-resource supervised = their Table 1 (micro F1 on Re-DocRED test, mean over 5 seeds, 100 train documents); fully supervised = their Table 3 (test F1; DocRE-model rows as compiled there following Gao et al. 2024); zero-shot LLM and zero-shot GLiDRE = their Table 4 (dev/test F1). CAFE rows are this paper's registered confirmation batches (Re-DocRED dev documents 200-317 and 318-499, micro F1, gold entities) - a different split from GLiDRE's rows, so the table is orientation, not comparison.",
+ "tiers": [
+  {"tier": "full supervision", "train_labels": "3,053 train documents", "rows": [
+    {"system": "ATLOP", "f1_test": 77.81},
+    {"system": "DREEAM", "f1_test": 80.20}
+  ]},
+  {"tier": "few-shot (100 documents)", "train_labels": "100 train documents", "rows": [
+    {"system": "ATLOP", "f1_test": 57.17},
+    {"system": "GLiDRE (fine-tuned)", "f1_test": 60.04}
+  ]},
+  {"tier": "zero-shot LLM prompting", "train_labels": "none (14B-123B instruct models)", "rows": [
+    {"system": "Mistral-Small 24B", "f1_dev": 14.39, "f1_test": 14.38},
+    {"system": "Qwen2.5 72B", "f1_dev": 18.24, "f1_test": 18.00},
+    {"system": "Mistral-Large 123B", "f1_dev": 18.49, "f1_test": 18.61}
+  ]},
+  {"tier": "zero-shot GLiDRE", "train_labels": "none target-side (136,404 synthetic-pretrained documents)", "rows": [
+    {"system": "GLiDRE (zero-shot)", "f1_dev": 16.72, "f1_test": 17.32}
+  ]},
+  {"tier": "zero-annotation selection (this paper)", "train_labels": "none; selection layer over the zero-shot GLiDRE extractor", "rows": [
+    {"system": "extractor alone (GLiDRE@0.3)", "f1_batch2": 0.164, "f1_batch3": 0.159},
+    {"system": "CAFE (frozen rule)", "f1_batch2": 0.197, "f1_batch3": 0.204}
+  ]}
+ ],
+ "cafe_gate": {"batch2_diff": "+0.033 [+0.013, +0.053]", "batch3_diff": "+0.046 [+0.032, +0.060]"}
+}

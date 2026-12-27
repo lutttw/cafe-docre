@@ -1,0 +1,33 @@
+{
+ "note": "Timing audit 2026-12-23: GitHub facts verified live via api.github.com/repos/lutttw/cafe-docre (repo + commits endpoints) on this date; local timestamps read from file mtimes on the workstation. Purpose: honest three-layer timing account (local -> ratification -> public archive) replacing the earlier claim that the public commit history proves pre-run registration.",
+ "github": {
+  "repo_created_utc": "2026-12-21T15:14:34Z",
+  "first_commit": {"sha16": "c49731c7", "utc": "2026-12-21T15:14:27Z", "note": "initial commit; preregistration documents A-F archived here retrospectively"},
+  "amendment_G_commit": {"sha16": "32ca2264", "utc": "2026-12-22T08:54:11Z", "beijing": "2026-12-22 16:54"},
+  "n_commits": 8,
+  "last_push_utc": "2026-12-22T08:54:19Z"
+ },
+ "local_mtimes": {
+  "validation_prereg_20261126.md": "2026-11-26 21:56",
+  "amendment_C_20261205.md": "2026-12-05 09:59",
+  "amendment_D_20261205.md": "2026-12-05 17:15",
+  "amendment_E_20261207.md": "2026-12-22 10:08 (ratified late; execution-log additions allowed)",
+  "amendment_F_20261208.md": "2026-12-14 06:28 (mtime precedes events recorded inside the file: write-back/sync caveat)",
+  "amendment_G_20261222.md": "2026-12-22 17:46 (file updated with execution logs after the push)",
+  "amendment_H_20261223.md": "2026-12-23 11:53 (local only)",
+  "amendment_H1_20261223.md": "2026-12-23 12:40 (local only)"
+ },
+ "runs_for_context": {
+  "batch2_scoring_log": "2026-12-07",
+  "scierc_runs_from": "2026-12-07",
+  "batch3_scoring": "2026-12-14",
+  "glirel_calibrated": "2026-12-22 17:44 (glirel_calibration.json mtime)",
+  "glirel_batch_raw": "2026-12-22 17:28-17:43 (rdhold2/rdhold3/redocred raw mtimes)"
+ },
+ "verdicts": {
+  "A_F_public_archival": "retrospective (first push 2026-12-21/22, after the runs they govern)",
+  "G_registration": "the one amendment whose public server timestamp (2026-12-22 16:54 Beijing) precedes the runs it governs (GLiREL calibration 17:44, batch raw 17:28-17:43)",
+  "H_H1": "local files only; pushed with real push time when the author approves",
+  "positioning": "pre-specified protocol, publicly archived retrospectively on 2026-12-21/22; credibility rests on frozen-rule hashes, run logs, and design/confirmation separation"
+ }
+}

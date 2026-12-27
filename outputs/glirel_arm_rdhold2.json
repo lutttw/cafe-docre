@@ -1,0 +1,13 @@
+{
+ "batch": "rdhold2",
+ "n": 100,
+ "tau_star": 0.5,
+ "a_refit": 0.7,
+ "glirel_alone_F1": 0.0401,
+ "glirel_fused_F1": 0.0956,
+ "paired_ci": [
+  0.0443,
+  0.0673
+ ],
+ "gate_G1": "PASS"
+}
